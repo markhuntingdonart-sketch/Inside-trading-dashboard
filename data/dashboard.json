@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:34:07.823223+00:00",
+  "updated_at": "2026-12-02T05:54:37.508388+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -54,6 +54,46 @@
     "PLD"
   ],
   "transactions": [
+    {
+      "id": "0001140361-26-046128-0",
+      "ticker": "AAPL",
+      "insider": "Khan Sabih",
+      "role": "COO",
+      "side": "sell",
+      "shares": 55000.0,
+      "price_per_share": 349.38,
+      "value": 19215900.0,
+      "transaction_date": "2026-11-25",
+      "filed_at": "2026-11-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was executed in multiple trades at prices ranging from $349.31 to $349.62; the price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide full information regarding the number of shares and prices at which the transactions were effected upon request to the SEC staff, Apple, or a security holder of Apple."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001140361-26-046128-1",
+      "ticker": "AAPL",
+      "insider": "Khan Sabih",
+      "role": "COO",
+      "side": "sell",
+      "shares": 55000.0,
+      "price_per_share": 356.26,
+      "value": 19594300.0,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-11-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/form4.xml",
+      "footnotes": [
+        {
+          "id": "F2",
+          "text": "This transaction was executed in multiple trades at prices ranging from $356.19 to $356.43; the price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide full information regarding the number of shares and prices at which the transactions were effected upon request to the SEC staff, Apple, or a security holder of Apple."
+        }
+      ],
+      "plan_10b5_1": null
+    },
     {
       "id": "0001140361-26-045775-0",
       "ticker": "AAPL",
@@ -9240,6 +9280,30 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0000804328-26-000141-0",
+      "ticker": "QCOM",
+      "insider": "Grech Patricia Y",
+      "role": "SVP, Chief Accounting Officer, Officer",
+      "side": "sell",
+      "shares": 209.0,
+      "price_per_share": 173.5,
+      "value": 36261.5,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-11-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000141/edgardoc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 11, 2025."
+        },
+        {
+          "id": "F2",
+          "text": "Shares held by the reporting person's family trust, for which the reporting person and her spouse are trustees. Members of the reporting person's immediate family are the sole beneficiaries of the trust."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0000804328-26-000135-6",
       "ticker": "QCOM",
       "insider": "Grech Patricia Y",
@@ -12961,6 +13025,60 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001628280-26-076314-1",
+      "ticker": "DIS",
+      "insider": "WOODFORD BRENT",
+      "role": "EVP, Control, Fin Plan & Tax, Officer",
+      "side": "sell",
+      "shares": 2400.0,
+      "price_per_share": 125.095,
+      "value": 300228.0,
+      "transaction_date": "2026-11-25",
+      "filed_at": "2026-11-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026076314/wk-form4_1796083684.xml",
+      "footnotes": [],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0001628280-26-076314-3",
+      "ticker": "DIS",
+      "insider": "WOODFORD BRENT",
+      "role": "EVP, Control, Fin Plan & Tax, Officer",
+      "side": "sell",
+      "shares": 2400.0,
+      "price_per_share": 126.95,
+      "value": 304680.0,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-11-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026076314/wk-form4_1796083684.xml",
+      "footnotes": [],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0001628280-26-076313-0",
+      "ticker": "DIS",
+      "insider": "Coleman Sonia L",
+      "role": "Sr. EVP & Chief People Officer, Officer",
+      "side": "sell",
+      "shares": 3759.0,
+      "price_per_share": 125.88,
+      "value": 473182.92,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-11-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026076313/wk-form4_1796083670.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "Total includes dividend equivalents distributed with respect to previously vested restricted stock units."
+        },
+        {
+          "id": "F2",
+          "text": "The transaction reported on this Form 4 was made pursuant to a contract, instruction, or written plan intended to satisfy the affirmative defense conditions of Rule 10b5-1(c) previously adopted by the reporting person on August 27, 2026."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0001628280-26-075329-0",
       "ticker": "DIS",
       "insider": "Gutierrez Horacio E",
@@ -15203,6 +15321,26 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001781198-26-000010-0",
+      "ticker": "WMT",
+      "insider": "Kumar Suresh",
+      "role": "Chief Technology Officer, Officer",
+      "side": "sell",
+      "shares": 33268.0,
+      "price_per_share": 131.86,
+      "value": 4386718.48,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-12-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/wk-form4_1796160851.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 8-K on March 27, 2026."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0002110643-26-000023-0",
       "ticker": "WMT",
       "insider": "Milum Dwayne M",
@@ -16260,6 +16398,54 @@
         }
       ],
       "plan_10b5_1": false
+    },
+    {
+      "id": "0000021344-26-000179-1",
+      "ticker": "KO",
+      "insider": "Braun Henrique",
+      "role": "CEO, Officer",
+      "side": "sell",
+      "shares": 38387.0,
+      "price_per_share": 97.1277,
+      "value": 3728441.02,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-12-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan established by the reporting person on August 28, 2026."
+        },
+        {
+          "id": "F2",
+          "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $97.00 to $97.31. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000021344-26-000179-3",
+      "ticker": "KO",
+      "insider": "Braun Henrique",
+      "role": "CEO, Officer",
+      "side": "sell",
+      "shares": 55500.0,
+      "price_per_share": 97.3928,
+      "value": 5405300.4,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-12-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan established by the reporting person on August 28, 2026."
+        },
+        {
+          "id": "F3",
+          "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $96.59 to $97.80. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
+        }
+      ],
+      "plan_10b5_1": true
     },
     {
       "id": "0000021344-26-000177-1",
@@ -18946,6 +19132,46 @@
       "plan_10b5_1": false
     },
     {
+      "id": "0001910388-26-000018-0",
+      "ticker": "GS",
+      "insider": "LESLIE ERICKA T",
+      "role": "Chief Administrative Officer, Officer",
+      "side": "sell",
+      "shares": 279.0,
+      "price_per_share": 812.28,
+      "value": 226626.12,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-12-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/wk-form4_1796159003.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "Reflects a weighted average sale price of $812.28 per share, at prices ranging from $811.87 to $812.73 per share. The Reporting Person will provide, upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate price."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0001910388-26-000018-1",
+      "ticker": "GS",
+      "insider": "LESLIE ERICKA T",
+      "role": "Chief Administrative Officer, Officer",
+      "side": "sell",
+      "shares": 21.0,
+      "price_per_share": 812.88,
+      "value": 17070.48,
+      "transaction_date": "2026-11-27",
+      "filed_at": "2026-12-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/wk-form4_1796159003.xml",
+      "footnotes": [
+        {
+          "id": "F2",
+          "text": "Reflects a weighted average sale price of $812.88 per share, at prices ranging from $812.88 to $812.89 per share. The Reporting Person will provide, upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate price."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
       "id": "0001910388-26-000015-0",
       "ticker": "GS",
       "insider": "LESLIE ERICKA T",
@@ -21265,6 +21491,26 @@
       "plan_10b5_1": null
     },
     {
+      "id": "0000087347-26-000134-0",
+      "ticker": "SLB",
+      "insider": "Le Peuch Olivier",
+      "role": "Chief Executive Officer, Officer, Director",
+      "side": "sell",
+      "shares": 25000.0,
+      "price_per_share": 50.29,
+      "value": 1257250.0,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/87347/000008734726000134/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 27, 2026."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0000087347-26-000132-0",
       "ticker": "SLB",
       "insider": "Le Peuch Olivier",
@@ -22567,10 +22813,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-01",
-        "close": 306.31
-      },
-      {
         "date": "2026-06-02",
         "close": 315.2
       },
@@ -23073,13 +23315,13 @@
       {
         "date": "2026-11-30",
         "close": 354.0
+      },
+      {
+        "date": "2026-12-01",
+        "close": 351.19
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-01",
-        "close": 460.52
-      },
       {
         "date": "2026-06-02",
         "close": 441.31
@@ -23583,13 +23825,13 @@
       {
         "date": "2026-11-30",
         "close": 487.2
+      },
+      {
+        "date": "2026-12-01",
+        "close": 475.46
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-01",
-        "close": 224.36
-      },
       {
         "date": "2026-06-02",
         "close": 222.82
@@ -24093,13 +24335,13 @@
       {
         "date": "2026-11-30",
         "close": 152.55
+      },
+      {
+        "date": "2026-12-01",
+        "close": 156.67
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-01",
-        "close": 510.13
-      },
       {
         "date": "2026-06-02",
         "close": 521.54
@@ -24603,13 +24845,13 @@
       {
         "date": "2026-11-30",
         "close": 427.78
+      },
+      {
+        "date": "2026-12-01",
+        "close": 463.7
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-01",
-        "close": 109.33
-      },
       {
         "date": "2026-06-02",
         "close": 107.93
@@ -25113,13 +25355,13 @@
       {
         "date": "2026-11-30",
         "close": 59.2
+      },
+      {
+        "date": "2026-12-01",
+        "close": 62.54
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-01",
-        "close": 459.97
-      },
       {
         "date": "2026-06-02",
         "close": 481.57
@@ -25623,13 +25865,13 @@
       {
         "date": "2026-11-30",
         "close": 324.3
+      },
+      {
+        "date": "2026-12-01",
+        "close": 341.86
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-01",
-        "close": 248.15
-      },
       {
         "date": "2026-06-02",
         "close": 244.58
@@ -26133,13 +26375,13 @@
       {
         "date": "2026-11-30",
         "close": 110.44
+      },
+      {
+        "date": "2026-12-01",
+        "close": 109.23
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-01",
-        "close": 209.6
-      },
       {
         "date": "2026-06-02",
         "close": 200.84
@@ -26643,13 +26885,13 @@
       {
         "date": "2026-11-30",
         "close": 193.56
+      },
+      {
+        "date": "2026-12-01",
+        "close": 194.49
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-01",
-        "close": 274.03
-      },
       {
         "date": "2026-06-02",
         "close": 262.11
@@ -27153,13 +27395,13 @@
       {
         "date": "2026-11-30",
         "close": 226.43
+      },
+      {
+        "date": "2026-12-01",
+        "close": 223.14
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-01",
-        "close": 160.65
-      },
       {
         "date": "2026-06-02",
         "close": 152.17
@@ -27663,13 +27905,13 @@
       {
         "date": "2026-11-30",
         "close": 168.39
+      },
+      {
+        "date": "2026-12-01",
+        "close": 180.55
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-01",
-        "close": 228.99
-      },
       {
         "date": "2026-06-02",
         "close": 240.84
@@ -28173,13 +28415,13 @@
       {
         "date": "2026-11-30",
         "close": 170.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 170.67
       }
     ],
     "META": [
-      {
-        "date": "2026-06-01",
-        "close": 600.47
-      },
       {
         "date": "2026-06-02",
         "close": 597.63
@@ -28683,13 +28925,13 @@
       {
         "date": "2026-11-30",
         "close": 633.47
+      },
+      {
+        "date": "2026-12-01",
+        "close": 647.97
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-01",
-        "close": 376.37
-      },
       {
         "date": "2026-06-02",
         "close": 361.85
@@ -29193,13 +29435,13 @@
       {
         "date": "2026-11-30",
         "close": 295.16
+      },
+      {
+        "date": "2026-12-01",
+        "close": 299.98
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-01",
-        "close": 85.85
-      },
       {
         "date": "2026-06-02",
         "close": 83.33
@@ -29703,13 +29945,13 @@
       {
         "date": "2026-11-30",
         "close": 61.58
+      },
+      {
+        "date": "2026-12-01",
+        "close": 61.02
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-01",
-        "close": 102.85
-      },
       {
         "date": "2026-06-02",
         "close": 101.41
@@ -30213,13 +30455,13 @@
       {
         "date": "2026-11-30",
         "close": 128.59
+      },
+      {
+        "date": "2026-12-01",
+        "close": 130.98
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-01",
-        "close": 186.74
-      },
       {
         "date": "2026-06-02",
         "close": 188.83
@@ -30723,13 +30965,13 @@
       {
         "date": "2026-11-30",
         "close": 169.1
+      },
+      {
+        "date": "2026-12-01",
+        "close": 170.31
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-01",
-        "close": 261.26
-      },
       {
         "date": "2026-06-02",
         "close": 256.52
@@ -31233,13 +31475,13 @@
       {
         "date": "2026-11-30",
         "close": 258.74
+      },
+      {
+        "date": "2026-12-01",
+        "close": 262.48
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-01",
-        "close": 415.88
-      },
       {
         "date": "2026-06-02",
         "close": 423.74
@@ -31743,13 +31985,13 @@
       {
         "date": "2026-11-30",
         "close": 413.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 424.46
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-01",
-        "close": 310.69
-      },
       {
         "date": "2026-06-02",
         "close": 311.52
@@ -32253,13 +32495,13 @@
       {
         "date": "2026-11-30",
         "close": 355.29
+      },
+      {
+        "date": "2026-12-01",
+        "close": 355.28
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-01",
-        "close": 276.11
-      },
       {
         "date": "2026-06-02",
         "close": 276.36
@@ -32763,13 +33005,13 @@
       {
         "date": "2026-11-30",
         "close": 278.42
+      },
+      {
+        "date": "2026-12-01",
+        "close": 271.82
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-01",
-        "close": 45.93
-      },
       {
         "date": "2026-06-02",
         "close": 43.73
@@ -33273,13 +33515,13 @@
       {
         "date": "2026-11-30",
         "close": 36.27
+      },
+      {
+        "date": "2026-12-01",
+        "close": 35.36
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-01",
-        "close": 114.6
-      },
       {
         "date": "2026-06-02",
         "close": 113.06
@@ -33783,13 +34025,13 @@
       {
         "date": "2026-11-30",
         "close": 130.03
+      },
+      {
+        "date": "2026-12-01",
+        "close": 127.35
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-01",
-        "close": 946.11
-      },
       {
         "date": "2026-06-02",
         "close": 954.27
@@ -34293,13 +34535,13 @@
       {
         "date": "2026-11-30",
         "close": 1079.73
+      },
+      {
+        "date": "2026-12-01",
+        "close": 1077.0601
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-01",
-        "close": 140.28
-      },
       {
         "date": "2026-06-02",
         "close": 140.82
@@ -34803,13 +35045,13 @@
       {
         "date": "2026-11-30",
         "close": 172.96
+      },
+      {
+        "date": "2026-12-01",
+        "close": 172.02
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-01",
-        "close": 78.64
-      },
       {
         "date": "2026-06-02",
         "close": 78.41
@@ -35313,13 +35555,13 @@
       {
         "date": "2026-11-30",
         "close": 95.94
+      },
+      {
+        "date": "2026-12-01",
+        "close": 93.98
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-01",
-        "close": 296.58
-      },
       {
         "date": "2026-06-02",
         "close": 300.96
@@ -35823,13 +36065,13 @@
       {
         "date": "2026-11-30",
         "close": 322.31
+      },
+      {
+        "date": "2026-12-01",
+        "close": 324.11
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-01",
-        "close": 51.51
-      },
       {
         "date": "2026-06-02",
         "close": 52.48
@@ -36333,13 +36575,13 @@
       {
         "date": "2026-11-30",
         "close": 48.64
+      },
+      {
+        "date": "2026-12-01",
+        "close": 48.7
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-01",
-        "close": 1048.58
-      },
       {
         "date": "2026-06-02",
         "close": 1064.58
@@ -36843,13 +37085,13 @@
       {
         "date": "2026-11-30",
         "close": 830.53
+      },
+      {
+        "date": "2026-12-01",
+        "close": 849.02
       }
     ],
     "V": [
-      {
-        "date": "2026-06-01",
-        "close": 322.77
-      },
       {
         "date": "2026-06-02",
         "close": 317.32
@@ -37353,13 +37595,13 @@
       {
         "date": "2026-11-30",
         "close": 428.75
+      },
+      {
+        "date": "2026-12-01",
+        "close": 424.97
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-01",
-        "close": 495.25
-      },
       {
         "date": "2026-06-02",
         "close": 477.68
@@ -37863,13 +38105,13 @@
       {
         "date": "2026-11-30",
         "close": 663.77
+      },
+      {
+        "date": "2026-12-01",
+        "close": 661.42
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-01",
-        "close": 470.29
-      },
       {
         "date": "2026-06-02",
         "close": 471.51
@@ -38373,13 +38615,13 @@
       {
         "date": "2026-11-30",
         "close": 574.12
+      },
+      {
+        "date": "2026-12-01",
+        "close": 573.72
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-01",
-        "close": 379.86
-      },
       {
         "date": "2026-06-02",
         "close": 377.92
@@ -38883,13 +39125,13 @@
       {
         "date": "2026-11-30",
         "close": 355.13
+      },
+      {
+        "date": "2026-12-01",
+        "close": 350.6
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-01",
-        "close": 223.51
-      },
       {
         "date": "2026-06-02",
         "close": 222.89
@@ -39393,13 +39635,13 @@
       {
         "date": "2026-11-30",
         "close": 270.96
+      },
+      {
+        "date": "2026-12-01",
+        "close": 265.81
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-01",
-        "close": 1082.2
-      },
       {
         "date": "2026-06-02",
         "close": 1064.15
@@ -39903,13 +40145,13 @@
       {
         "date": "2026-11-30",
         "close": 1394.3199
+      },
+      {
+        "date": "2026-12-01",
+        "close": 1376.9399
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-01",
-        "close": 212.93
-      },
       {
         "date": "2026-06-02",
         "close": 215.4
@@ -40413,13 +40655,13 @@
       {
         "date": "2026-11-30",
         "close": 291.1
+      },
+      {
+        "date": "2026-12-01",
+        "close": 284.83
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-01",
-        "close": 115.17
-      },
       {
         "date": "2026-06-02",
         "close": 115.65
@@ -40923,13 +41165,13 @@
       {
         "date": "2026-11-30",
         "close": 142.16
+      },
+      {
+        "date": "2026-12-01",
+        "close": 141.1
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-01",
-        "close": 25.63
-      },
       {
         "date": "2026-06-02",
         "close": 25.55
@@ -41433,13 +41675,13 @@
       {
         "date": "2026-11-30",
         "close": 28.59
+      },
+      {
+        "date": "2026-12-01",
+        "close": 28.27
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-01",
-        "close": 149.38
-      },
       {
         "date": "2026-06-02",
         "close": 149.56
@@ -41943,13 +42185,13 @@
       {
         "date": "2026-11-30",
         "close": 161.5
+      },
+      {
+        "date": "2026-12-01",
+        "close": 162.11
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-01",
-        "close": 185.83
-      },
       {
         "date": "2026-06-02",
         "close": 187.55
@@ -42453,13 +42695,13 @@
       {
         "date": "2026-11-30",
         "close": 211.99
+      },
+      {
+        "date": "2026-12-01",
+        "close": 213.61
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-01",
-        "close": 115.58
-      },
       {
         "date": "2026-06-02",
         "close": 116.87
@@ -42963,13 +43205,13 @@
       {
         "date": "2026-11-30",
         "close": 138.48
+      },
+      {
+        "date": "2026-12-01",
+        "close": 140.0
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-01",
-        "close": 54.75
-      },
       {
         "date": "2026-06-02",
         "close": 56.56
@@ -43473,13 +43715,13 @@
       {
         "date": "2026-11-30",
         "close": 49.42
+      },
+      {
+        "date": "2026-12-01",
+        "close": 49.58
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-01",
-        "close": 865.36
-      },
       {
         "date": "2026-06-02",
         "close": 909.81
@@ -43983,13 +44225,13 @@
       {
         "date": "2026-11-30",
         "close": 572.28
+      },
+      {
+        "date": "2026-12-01",
+        "close": 590.01
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-01",
-        "close": 324.6
-      },
       {
         "date": "2026-06-02",
         "close": 317.72
@@ -44493,13 +44735,13 @@
       {
         "date": "2026-11-30",
         "close": 331.7
+      },
+      {
+        "date": "2026-12-01",
+        "close": 337.01
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-01",
-        "close": 248.0755
-      },
       {
         "date": "2026-06-02",
         "close": 246.7016
@@ -45003,13 +45245,13 @@
       {
         "date": "2026-11-30",
         "close": 228.18
+      },
+      {
+        "date": "2026-12-01",
+        "close": 233.86
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-01",
-        "close": 224.3
-      },
       {
         "date": "2026-06-02",
         "close": 217.7
@@ -45513,13 +45755,13 @@
       {
         "date": "2026-11-30",
         "close": 171.02
+      },
+      {
+        "date": "2026-12-01",
+        "close": 173.57
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-01",
-        "close": 83.66
-      },
       {
         "date": "2026-06-02",
         "close": 85.68
@@ -46023,13 +46265,13 @@
       {
         "date": "2026-11-30",
         "close": 85.0
+      },
+      {
+        "date": "2026-12-01",
+        "close": 85.73
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-01",
-        "close": 119.89
-      },
       {
         "date": "2026-06-02",
         "close": 121.09
@@ -46533,13 +46775,13 @@
       {
         "date": "2026-11-30",
         "close": 130.88
+      },
+      {
+        "date": "2026-12-01",
+        "close": 130.44
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-01",
-        "close": 497.41
-      },
       {
         "date": "2026-06-02",
         "close": 495.91
@@ -47043,13 +47285,13 @@
       {
         "date": "2026-11-30",
         "close": 530.34
+      },
+      {
+        "date": "2026-12-01",
+        "close": 523.75
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-01",
-        "close": 67.04
-      },
       {
         "date": "2026-06-02",
         "close": 71.72
@@ -47553,13 +47795,13 @@
       {
         "date": "2026-11-30",
         "close": 50.71
+      },
+      {
+        "date": "2026-12-01",
+        "close": 52.42
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-01",
-        "close": 187.53
-      },
       {
         "date": "2026-06-02",
         "close": 185.53
@@ -48063,13 +48305,13 @@
       {
         "date": "2026-11-30",
         "close": 184.57
+      },
+      {
+        "date": "2026-12-01",
+        "close": 182.17
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-01",
-        "close": 139.02
-      },
       {
         "date": "2026-06-02",
         "close": 140.41
@@ -48573,6 +48815,10 @@
       {
         "date": "2026-11-30",
         "close": 126.68
+      },
+      {
+        "date": "2026-12-01",
+        "close": 128.1
       }
     ]
   }
