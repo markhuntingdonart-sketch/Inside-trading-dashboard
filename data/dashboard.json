@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T05:54:37.508388+00:00",
+  "updated_at": "2026-12-03T10:25:09.076691+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -8900,386 +8900,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0001705189-26-000015-0",
-      "ticker": "PLTR",
-      "insider": "Buckley Jeffrey",
-      "role": "See Remarks, Officer",
-      "side": "sell",
-      "shares": 58.0,
-      "price_per_share": 172.6542,
-      "value": 10013.94,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000015/wk-form4_1787616201.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction represents an automatic sale of shares to cover required tax withholding obligations in connection with the vesting of restricted stock units. All sales were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F2",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $172.19 to $173.13. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (2) through (6) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001705189-26-000015-1",
-      "ticker": "PLTR",
-      "insider": "Buckley Jeffrey",
-      "role": "See Remarks, Officer",
-      "side": "sell",
-      "shares": 100.0,
-      "price_per_share": 173.7864,
-      "value": 17378.64,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000015/wk-form4_1787616201.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction represents an automatic sale of shares to cover required tax withholding obligations in connection with the vesting of restricted stock units. All sales were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F3",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $173.21 to $174.20. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (2) through (6) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001705189-26-000015-2",
-      "ticker": "PLTR",
-      "insider": "Buckley Jeffrey",
-      "role": "See Remarks, Officer",
-      "side": "sell",
-      "shares": 1565.0,
-      "price_per_share": 174.8455,
-      "value": 273633.21,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000015/wk-form4_1787616201.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction represents an automatic sale of shares to cover required tax withholding obligations in connection with the vesting of restricted stock units. All sales were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F4",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $174.21 to $175.208. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (2) through (6) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001705189-26-000015-3",
-      "ticker": "PLTR",
-      "insider": "Buckley Jeffrey",
-      "role": "See Remarks, Officer",
-      "side": "sell",
-      "shares": 325.0,
-      "price_per_share": 175.4185,
-      "value": 57011.01,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000015/wk-form4_1787616201.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction represents an automatic sale of shares to cover required tax withholding obligations in connection with the vesting of restricted stock units. All sales were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F5",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $175.21 to $176.19. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (2) through (6) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001705189-26-000015-4",
-      "ticker": "PLTR",
-      "insider": "Buckley Jeffrey",
-      "role": "See Remarks, Officer",
-      "side": "sell",
-      "shares": 7.0,
-      "price_per_share": 176.3133,
-      "value": 1234.19,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000015/wk-form4_1787616201.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction represents an automatic sale of shares to cover required tax withholding obligations in connection with the vesting of restricted stock units. All sales were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F6",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $176.28 to $176.37. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (2) through (6) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001705189-26-000015-5",
-      "ticker": "PLTR",
-      "insider": "Buckley Jeffrey",
-      "role": "See Remarks, Officer",
-      "side": "sell",
-      "shares": 1250.0,
-      "price_per_share": 174.29,
-      "value": 217862.5,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000170518926000015/wk-form4_1787616201.xml",
-      "footnotes": [
-        {
-          "id": "F7",
-          "text": "The Reporting Person sold shares of Class A Common Stock in the open market pursuant to a Rule 10b5-1 trading plan intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on March 12, 2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-1",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 11378.0,
-      "price_per_share": 172.6542,
-      "value": 1964459.49,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction is part of a related series of transactions. The Reporting Person acquired rights to 975,000 shares of Class B Common Stock upon incremental vesting of previously granted restricted stock units (\"RSUs\") on August 20, 2026, converted 402,348 shares of the Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock on August 20, 2026. All sales were automatic sales of shares to cover required tax withholding obligations in connection with the vesting event on August 20, 2026 and were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F3",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $172.19 to $173.13. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (3) through (7) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-2",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 19493.0,
-      "price_per_share": 173.7864,
-      "value": 3387618.3,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction is part of a related series of transactions. The Reporting Person acquired rights to 975,000 shares of Class B Common Stock upon incremental vesting of previously granted restricted stock units (\"RSUs\") on August 20, 2026, converted 402,348 shares of the Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock on August 20, 2026. All sales were automatic sales of shares to cover required tax withholding obligations in connection with the vesting event on August 20, 2026 and were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F4",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $173.21 to $174.20. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (3) through (7) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-3",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 306544.0,
-      "price_per_share": 174.8455,
-      "value": 53597838.95,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction is part of a related series of transactions. The Reporting Person acquired rights to 975,000 shares of Class B Common Stock upon incremental vesting of previously granted restricted stock units (\"RSUs\") on August 20, 2026, converted 402,348 shares of the Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock on August 20, 2026. All sales were automatic sales of shares to cover required tax withholding obligations in connection with the vesting event on August 20, 2026 and were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F5",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $174.21 to $175.208. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (3) through (7) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-4",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 63629.0,
-      "price_per_share": 175.4185,
-      "value": 11161703.74,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction is part of a related series of transactions. The Reporting Person acquired rights to 975,000 shares of Class B Common Stock upon incremental vesting of previously granted restricted stock units (\"RSUs\") on August 20, 2026, converted 402,348 shares of the Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock on August 20, 2026. All sales were automatic sales of shares to cover required tax withholding obligations in connection with the vesting event on August 20, 2026 and were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F6",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $175.21 to $176.19. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (3) through (7) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-5",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 1304.0,
-      "price_per_share": 176.3133,
-      "value": 229912.54,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction is part of a related series of transactions. The Reporting Person acquired rights to 975,000 shares of Class B Common Stock upon incremental vesting of previously granted restricted stock units (\"RSUs\") on August 20, 2026, converted 402,348 shares of the Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock on August 20, 2026. All sales were automatic sales of shares to cover required tax withholding obligations in connection with the vesting event on August 20, 2026 and were conducted in compliance with the Reporting Person's Rule 10b5-1 trading plan."
-        },
-        {
-          "id": "F7",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $176.28 to $176.37. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (3) through (7) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-7",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 4200.0,
-      "price_per_share": 172.6597,
-      "value": 725170.74,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F8",
-          "text": "This transaction is part of a related series of transactions undertaken on August 20, 2026 pursuant to a preexisting Rule 10b5-1 trading plan, intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on March 12, 2026. The Reporting Person converted 90,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market."
-        },
-        {
-          "id": "F9",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $172.19 to $173.09. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (9) through (13) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-8",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 11602.0,
-      "price_per_share": 173.845,
-      "value": 2016949.69,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F8",
-          "text": "This transaction is part of a related series of transactions undertaken on August 20, 2026 pursuant to a preexisting Rule 10b5-1 trading plan, intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on March 12, 2026. The Reporting Person converted 90,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market."
-        },
-        {
-          "id": "F10",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $173.21 to $174.20. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (9) through (13) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-9",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 62498.0,
-      "price_per_share": 174.7299,
-      "value": 10920269.29,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F8",
-          "text": "This transaction is part of a related series of transactions undertaken on August 20, 2026 pursuant to a preexisting Rule 10b5-1 trading plan, intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on March 12, 2026. The Reporting Person converted 90,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market."
-        },
-        {
-          "id": "F11",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $174.21 to $175.20. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (9) through (13) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-10",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 11200.0,
-      "price_per_share": 175.4821,
-      "value": 1965399.52,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F8",
-          "text": "This transaction is part of a related series of transactions undertaken on August 20, 2026 pursuant to a preexisting Rule 10b5-1 trading plan, intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on March 12, 2026. The Reporting Person converted 90,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market."
-        },
-        {
-          "id": "F12",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $175.21 to $176.18. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (9) through (13) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001823951-26-000009-11",
-      "ticker": "PLTR",
-      "insider": "Karp Alexander C.",
-      "role": "See Remarks, Officer, Director",
-      "side": "sell",
-      "shares": 500.0,
-      "price_per_share": 176.302,
-      "value": 88151.0,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182395126000009/wk-form4_1787616121.xml",
-      "footnotes": [
-        {
-          "id": "F8",
-          "text": "This transaction is part of a related series of transactions undertaken on August 20, 2026 pursuant to a preexisting Rule 10b5-1 trading plan, intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on March 12, 2026. The Reporting Person converted 90,000 shares of Class B Common Stock to Class A Common Stock and immediately sold the resulting shares of Class A Common Stock in the open market."
-        },
-        {
-          "id": "F13",
-          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $176.26 to $176.33. The price reported above reflects the weighted average sale price of trades occurring within that price range. See footnotes (9) through (13) for sales executed in price ranges on the date indicated. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0000804328-26-000141-0",
       "ticker": "QCOM",
       "insider": "Grech Patricia Y",
@@ -10066,6 +9686,122 @@
         {
           "id": "F2",
           "text": "Shares held by the reporting person's family trust, for which the reporting person and her spouse are trustees. Members of the reporting person's immediate family are the sole beneficiaries of the trust."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-018755-0",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 837.0,
+      "price_per_share": 630.99,
+      "value": 528138.63,
+      "transaction_date": "2026-11-30",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-018755-1",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 82.0,
+      "price_per_share": 630.99,
+      "value": 51741.18,
+      "transaction_date": "2026-11-30",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F2",
+          "text": "Shares held of record by the reporting person, manager of Olivan D LLC."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-018755-2",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 57.0,
+      "price_per_share": 630.99,
+      "value": 35966.43,
+      "transaction_date": "2026-11-30",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F3",
+          "text": "Shares held of record by the reporting person and his spouse, managers of Olivan Reinhold D LLC."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-018755-3",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 82.0,
+      "price_per_share": 630.99,
+      "value": 51741.18,
+      "transaction_date": "2026-11-30",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F4",
+          "text": "Shares held of record by the reporting person's spouse, manager of Reinhold D LLC."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-018755-4",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 408.0,
+      "price_per_share": 630.99,
+      "value": 257443.92,
+      "transaction_date": "2026-11-30",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326018755/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F5",
+          "text": "Shares held of record by the reporting person and his spouse, Co-Trustees of the Olivan Reinhold Family Revocable Trust u/a/d 10/16/12."
         }
       ],
       "plan_10b5_1": true
@@ -12759,6 +12495,21 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001193125-26-485640-0",
+      "ticker": "GOOGL",
+      "insider": "ARNOLD FRANCES",
+      "role": "Other",
+      "side": "sell",
+      "shares": 82.0,
+      "price_per_share": 291.67,
+      "value": 23916.94,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526485640/ownership.xml",
+      "footnotes": [],
+      "plan_10b5_1": null
+    },
+    {
       "id": "0001193125-26-463983-0",
       "ticker": "GOOGL",
       "insider": "Hennessy John L.",
@@ -13023,6 +12774,21 @@
         }
       ],
       "plan_10b5_1": true
+    },
+    {
+      "id": "0001628280-26-076801-1",
+      "ticker": "DIS",
+      "insider": "WOODFORD BRENT",
+      "role": "EVP, Control, Fin Plan & Tax, Officer",
+      "side": "sell",
+      "shares": 2400.0,
+      "price_per_share": 131.505,
+      "value": 315612.0,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1744489/000162828026076801/wk-form4_1796247208.xml",
+      "footnotes": [],
+      "plan_10b5_1": false
     },
     {
       "id": "0001628280-26-076314-1",
@@ -16165,241 +15931,6 @@
       "plan_10b5_1": false
     },
     {
-      "id": "0000080424-26-000159-0",
-      "ticker": "PG",
-      "insider": "Janzaruk Matthew W.",
-      "role": "SVP - Chief Accounting Officer, Officer",
-      "side": "sell",
-      "shares": 359.0,
-      "price_per_share": 145.24,
-      "value": 52141.16,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000159/form4.xml",
-      "footnotes": [],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000158-0",
-      "ticker": "PG",
-      "insider": "Aguilar Moses Victor Javier",
-      "role": "Chf Rsch, Dev & Innov Officer, Officer",
-      "side": "sell",
-      "shares": 3053.0,
-      "price_per_share": 143.79,
-      "value": 438990.87,
-      "transaction_date": "2026-08-19",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000158/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000157-0",
-      "ticker": "PG",
-      "insider": "Abd El Hak Hesham",
-      "role": "CEO-Baby and Feminine Care, Officer",
-      "side": "sell",
-      "shares": 1936.0,
-      "price_per_share": 143.79,
-      "value": 278377.44,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000157/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000156-0",
-      "ticker": "PG",
-      "insider": "Raman Sundar G.",
-      "role": "CEO-Fabric Home & Habitat Care, Officer",
-      "side": "sell",
-      "shares": 3435.0,
-      "price_per_share": 143.02,
-      "value": 491273.7,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000156/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000155-0",
-      "ticker": "PG",
-      "insider": "Santos de Azevedo Juliana Monteiro",
-      "role": "CEO - Grooming, Officer",
-      "side": "sell",
-      "shares": 2368.0,
-      "price_per_share": 143.79,
-      "value": 340494.72,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000155/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000154-0",
-      "ticker": "PG",
-      "insider": "Janzaruk Matthew W.",
-      "role": "SVP - Chief Accounting Officer, Officer",
-      "side": "sell",
-      "shares": 156.0,
-      "price_per_share": 143.79,
-      "value": 22431.24,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000154/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000153-0",
-      "ticker": "PG",
-      "insider": "Schulten Andre",
-      "role": "Chief Financial Officer, Officer",
-      "side": "sell",
-      "shares": 5402.0,
-      "price_per_share": 143.79,
-      "value": 776753.58,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000153/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000151-0",
-      "ticker": "PG",
-      "insider": "Bharucha Freddy P.",
-      "role": "CEO - Beauty, Officer",
-      "side": "sell",
-      "shares": 246.0,
-      "price_per_share": 143.79,
-      "value": 35372.34,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000151/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000150-0",
-      "ticker": "PG",
-      "insider": "Purushothaman Balaji",
-      "role": "Chief Human Resources Officer, Officer",
-      "side": "sell",
-      "shares": 2019.0,
-      "price_per_share": 143.79,
-      "value": 290312.01,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000150/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000149-0",
-      "ticker": "PG",
-      "insider": "Jejurikar Shailesh",
-      "role": "Chairman, President and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 6176.0,
-      "price_per_share": 143.79,
-      "value": 888047.04,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000149/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000148-0",
-      "ticker": "PG",
-      "insider": "Gama Paul",
-      "role": "CEO- Health Care, Officer",
-      "side": "sell",
-      "shares": 3396.0,
-      "price_per_share": 143.79,
-      "value": 488310.84,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000148/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000080424-26-000147-0",
-      "ticker": "PG",
-      "insider": "Whaley Susan Street",
-      "role": "Chief Legal Officer & Secy, Officer",
-      "side": "sell",
-      "shares": 2238.0,
-      "price_per_share": 143.79,
-      "value": 321802.02,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/80424/000008042426000147/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Shares sold to cover taxes on Stock Award."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
       "id": "0000021344-26-000179-1",
       "ticker": "KO",
       "insider": "Braun Henrique",
@@ -16588,66 +16119,6 @@
         {
           "id": "F2",
           "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $95.00 to $95.07. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000021344-26-000167-1",
-      "ticker": "KO",
-      "insider": "Pietracci Bruno",
-      "role": "Other",
-      "side": "sell",
-      "shares": 41365.0,
-      "price_per_share": 90.9303,
-      "value": 3761331.86,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000167/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $90.90 to $91.10. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000021344-26-000167-3",
-      "ticker": "KO",
-      "insider": "Pietracci Bruno",
-      "role": "Other",
-      "side": "sell",
-      "shares": 40754.0,
-      "price_per_share": 90.9303,
-      "value": 3705773.45,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000167/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $90.90 to $91.10. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000021344-26-000167-5",
-      "ticker": "KO",
-      "insider": "Pietracci Bruno",
-      "role": "Other",
-      "side": "sell",
-      "shares": 29246.0,
-      "price_per_share": 90.9303,
-      "value": 2659347.55,
-      "transaction_date": "2026-08-20",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/21344/000002134426000167/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $90.90 to $91.10. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
         }
       ],
       "plan_10b5_1": false
@@ -19372,6 +18843,26 @@
       "plan_10b5_1": false
     },
     {
+      "id": "0001403161-26-000163-3",
+      "ticker": "V",
+      "insider": "MCINERNEY RYAN",
+      "role": "Chief Executive Officer, Officer, Director",
+      "side": "sell",
+      "shares": 5875.0,
+      "price_per_share": 428.5,
+      "value": 2517437.5,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000163/form4.xml",
+      "footnotes": [
+        {
+          "id": "F2",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan dated May 22, 2026 adopted by the reporting person."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0001403161-26-000162-0",
       "ticker": "V",
       "insider": "Fabara Paul D",
@@ -19687,46 +19178,6 @@
         {
           "id": "F1",
           "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan dated June 1, 2026 adopted by the reporting person."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001403161-26-000113-0",
-      "ticker": "V",
-      "insider": "Taneja Rajat",
-      "role": "PRESIDENT, TECHNOLOGY, Officer",
-      "side": "sell",
-      "shares": 17927.0,
-      "price_per_share": 370.9968,
-      "value": 6650859.63,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000113/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The price reported in column 4 is a weighted average price. These shares were disposed of in multiple transactions at prices ranging from $370.6000 - $371.4700, inclusive. The reporting person undertakes to provide to Visa Inc., any security holder of Visa Inc., or the staff of the Securities & Exchange Commission, upon request, full information regarding the number of shares disposed of at each separate price within the ranges set forth in this Form 4."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001403161-26-000112-1",
-      "ticker": "V",
-      "insider": "MCINERNEY RYAN",
-      "role": "Chief Executive Officer, Officer, Director",
-      "side": "sell",
-      "shares": 5875.0,
-      "price_per_share": 367.87,
-      "value": 2161236.25,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000112/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan dated May 22, 2026 adopted by the reporting person."
         }
       ],
       "plan_10b5_1": true
@@ -21476,21 +20927,6 @@
       "plan_10b5_1": null
     },
     {
-      "id": "0001193125-26-362752-0",
-      "ticker": "COP",
-      "insider": "LUNDQUIST ANDREW D",
-      "role": "Senior Vice President",
-      "side": "sell",
-      "shares": 9487.0,
-      "price_per_share": 135.15,
-      "value": 1282168.05,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-24",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526362752/ownership.xml",
-      "footnotes": [],
-      "plan_10b5_1": null
-    },
-    {
       "id": "0000087347-26-000134-0",
       "ticker": "SLB",
       "insider": "Le Peuch Olivier",
@@ -22813,10 +22249,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-02",
-        "close": 315.2
-      },
-      {
         "date": "2026-06-03",
         "close": 310.26
       },
@@ -23319,13 +22751,13 @@
       {
         "date": "2026-12-01",
         "close": 351.19
+      },
+      {
+        "date": "2026-12-02",
+        "close": 350.95
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-02",
-        "close": 441.31
-      },
       {
         "date": "2026-06-03",
         "close": 427.34
@@ -23829,13 +23261,13 @@
       {
         "date": "2026-12-01",
         "close": 475.46
+      },
+      {
+        "date": "2026-12-02",
+        "close": 476.54
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-02",
-        "close": 222.82
-      },
       {
         "date": "2026-06-03",
         "close": 214.75
@@ -24339,13 +23771,13 @@
       {
         "date": "2026-12-01",
         "close": 156.67
+      },
+      {
+        "date": "2026-12-02",
+        "close": 151.72
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-02",
-        "close": 521.54
-      },
       {
         "date": "2026-06-03",
         "close": 542.52
@@ -24849,13 +24281,13 @@
       {
         "date": "2026-12-01",
         "close": 463.7
+      },
+      {
+        "date": "2026-12-02",
+        "close": 457.75
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-02",
-        "close": 107.93
-      },
       {
         "date": "2026-06-03",
         "close": 112.71
@@ -25359,13 +24791,13 @@
       {
         "date": "2026-12-01",
         "close": 62.54
+      },
+      {
+        "date": "2026-12-02",
+        "close": 60.5
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-02",
-        "close": 481.57
-      },
       {
         "date": "2026-06-03",
         "close": 479.23
@@ -25869,13 +25301,13 @@
       {
         "date": "2026-12-01",
         "close": 341.86
+      },
+      {
+        "date": "2026-12-02",
+        "close": 340.36
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-02",
-        "close": 244.58
-      },
       {
         "date": "2026-06-03",
         "close": 230.33
@@ -26379,13 +25811,13 @@
       {
         "date": "2026-12-01",
         "close": 109.23
+      },
+      {
+        "date": "2026-12-02",
+        "close": 107.19
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-02",
-        "close": 200.84
-      },
       {
         "date": "2026-06-03",
         "close": 190.61
@@ -26889,13 +26321,13 @@
       {
         "date": "2026-12-01",
         "close": 194.49
+      },
+      {
+        "date": "2026-12-02",
+        "close": 192.37
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-02",
-        "close": 262.11
-      },
       {
         "date": "2026-06-03",
         "close": 256.24
@@ -27399,13 +26831,13 @@
       {
         "date": "2026-12-01",
         "close": 223.14
+      },
+      {
+        "date": "2026-12-02",
+        "close": 222.81
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-02",
-        "close": 152.17
-      },
       {
         "date": "2026-06-03",
         "close": 142.2
@@ -27909,13 +27341,13 @@
       {
         "date": "2026-12-01",
         "close": 180.55
+      },
+      {
+        "date": "2026-12-02",
+        "close": 183.84
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-02",
-        "close": 240.84
-      },
       {
         "date": "2026-06-03",
         "close": 250.01
@@ -28419,13 +27851,13 @@
       {
         "date": "2026-12-01",
         "close": 170.67
+      },
+      {
+        "date": "2026-12-02",
+        "close": 166.6
       }
     ],
     "META": [
-      {
-        "date": "2026-06-02",
-        "close": 597.63
-      },
       {
         "date": "2026-06-03",
         "close": 622.98
@@ -28929,13 +28361,13 @@
       {
         "date": "2026-12-01",
         "close": 647.97
+      },
+      {
+        "date": "2026-12-02",
+        "close": 646.3
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-02",
-        "close": 361.85
-      },
       {
         "date": "2026-06-03",
         "close": 358.99
@@ -29439,13 +28871,13 @@
       {
         "date": "2026-12-01",
         "close": 299.98
+      },
+      {
+        "date": "2026-12-02",
+        "close": 291.63
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-02",
-        "close": 83.33
-      },
       {
         "date": "2026-06-03",
         "close": 81.52
@@ -29949,13 +29381,13 @@
       {
         "date": "2026-12-01",
         "close": 61.02
+      },
+      {
+        "date": "2026-12-02",
+        "close": 60.2
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-02",
-        "close": 101.41
-      },
       {
         "date": "2026-06-03",
         "close": 99.39
@@ -30459,13 +29891,13 @@
       {
         "date": "2026-12-01",
         "close": 130.98
+      },
+      {
+        "date": "2026-12-02",
+        "close": 131.35
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-02",
-        "close": 188.83
-      },
       {
         "date": "2026-06-03",
         "close": 181.45
@@ -30969,13 +30401,13 @@
       {
         "date": "2026-12-01",
         "close": 170.31
+      },
+      {
+        "date": "2026-12-02",
+        "close": 173.62
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-02",
-        "close": 256.52
-      },
       {
         "date": "2026-06-03",
         "close": 250.02
@@ -31479,13 +30911,13 @@
       {
         "date": "2026-12-01",
         "close": 262.48
+      },
+      {
+        "date": "2026-12-02",
+        "close": 262.47
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-02",
-        "close": 423.74
-      },
       {
         "date": "2026-06-03",
         "close": 423.7
@@ -31989,13 +31421,13 @@
       {
         "date": "2026-12-01",
         "close": 424.46
+      },
+      {
+        "date": "2026-12-02",
+        "close": 424.59
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-02",
-        "close": 311.52
-      },
       {
         "date": "2026-06-03",
         "close": 312.97
@@ -32499,13 +31931,13 @@
       {
         "date": "2026-12-01",
         "close": 355.28
+      },
+      {
+        "date": "2026-12-02",
+        "close": 356.33
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-02",
-        "close": 276.36
-      },
       {
         "date": "2026-06-03",
         "close": 273.29
@@ -33009,13 +32441,13 @@
       {
         "date": "2026-12-01",
         "close": 271.82
+      },
+      {
+        "date": "2026-12-02",
+        "close": 278.6
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-02",
-        "close": 43.73
-      },
       {
         "date": "2026-06-03",
         "close": 43.81
@@ -33519,13 +32951,13 @@
       {
         "date": "2026-12-01",
         "close": 35.36
+      },
+      {
+        "date": "2026-12-02",
+        "close": 35.46
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-02",
-        "close": 113.06
-      },
       {
         "date": "2026-06-03",
         "close": 116.89
@@ -34029,13 +33461,13 @@
       {
         "date": "2026-12-01",
         "close": 127.35
+      },
+      {
+        "date": "2026-12-02",
+        "close": 126.64
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-02",
-        "close": 954.27
-      },
       {
         "date": "2026-06-03",
         "close": 961.83
@@ -34539,13 +33971,13 @@
       {
         "date": "2026-12-01",
         "close": 1077.0601
+      },
+      {
+        "date": "2026-12-02",
+        "close": 1090.29
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-02",
-        "close": 140.82
-      },
       {
         "date": "2026-06-03",
         "close": 140.19
@@ -35049,13 +34481,13 @@
       {
         "date": "2026-12-01",
         "close": 172.02
+      },
+      {
+        "date": "2026-12-02",
+        "close": 174.32
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-02",
-        "close": 78.41
-      },
       {
         "date": "2026-06-03",
         "close": 78.76
@@ -35559,13 +34991,13 @@
       {
         "date": "2026-12-01",
         "close": 93.98
+      },
+      {
+        "date": "2026-12-02",
+        "close": 94.58
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-02",
-        "close": 300.96
-      },
       {
         "date": "2026-06-03",
         "close": 300.85
@@ -36069,13 +35501,13 @@
       {
         "date": "2026-12-01",
         "close": 324.11
+      },
+      {
+        "date": "2026-12-02",
+        "close": 325.1
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-02",
-        "close": 52.48
-      },
       {
         "date": "2026-06-03",
         "close": 52.4
@@ -36579,13 +36011,13 @@
       {
         "date": "2026-12-01",
         "close": 48.7
+      },
+      {
+        "date": "2026-12-02",
+        "close": 48.5
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-02",
-        "close": 1064.58
-      },
       {
         "date": "2026-06-03",
         "close": 1041.02
@@ -37089,13 +36521,13 @@
       {
         "date": "2026-12-01",
         "close": 849.02
+      },
+      {
+        "date": "2026-12-02",
+        "close": 846.95
       }
     ],
     "V": [
-      {
-        "date": "2026-06-02",
-        "close": 317.32
-      },
       {
         "date": "2026-06-03",
         "close": 312.4
@@ -37599,13 +37031,13 @@
       {
         "date": "2026-12-01",
         "close": 424.97
+      },
+      {
+        "date": "2026-12-02",
+        "close": 433.11
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-02",
-        "close": 477.68
-      },
       {
         "date": "2026-06-03",
         "close": 471.55
@@ -38109,13 +37541,13 @@
       {
         "date": "2026-12-01",
         "close": 661.42
+      },
+      {
+        "date": "2026-12-02",
+        "close": 672.19
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-02",
-        "close": 471.51
-      },
       {
         "date": "2026-06-03",
         "close": 475.37
@@ -38619,13 +38051,13 @@
       {
         "date": "2026-12-01",
         "close": 573.72
+      },
+      {
+        "date": "2026-12-02",
+        "close": 575.96
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-02",
-        "close": 377.92
-      },
       {
         "date": "2026-06-03",
         "close": 377.0
@@ -39129,13 +38561,13 @@
       {
         "date": "2026-12-01",
         "close": 350.6
+      },
+      {
+        "date": "2026-12-02",
+        "close": 359.25
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-02",
-        "close": 222.89
-      },
       {
         "date": "2026-06-03",
         "close": 223.24
@@ -39639,13 +39071,13 @@
       {
         "date": "2026-12-01",
         "close": 265.81
+      },
+      {
+        "date": "2026-12-02",
+        "close": 267.53
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-02",
-        "close": 1064.15
-      },
       {
         "date": "2026-06-03",
         "close": 1078.78
@@ -40149,13 +39581,13 @@
       {
         "date": "2026-12-01",
         "close": 1376.9399
+      },
+      {
+        "date": "2026-12-02",
+        "close": 1410.55
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-02",
-        "close": 215.4
-      },
       {
         "date": "2026-06-03",
         "close": 217.13
@@ -40659,13 +40091,13 @@
       {
         "date": "2026-12-01",
         "close": 284.83
+      },
+      {
+        "date": "2026-12-02",
+        "close": 286.2
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-02",
-        "close": 115.65
-      },
       {
         "date": "2026-06-03",
         "close": 114.7
@@ -41169,13 +40601,13 @@
       {
         "date": "2026-12-01",
         "close": 141.1
+      },
+      {
+        "date": "2026-12-02",
+        "close": 142.72
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-02",
-        "close": 25.55
-      },
       {
         "date": "2026-06-03",
         "close": 25.34
@@ -41679,13 +41111,13 @@
       {
         "date": "2026-12-01",
         "close": 28.27
+      },
+      {
+        "date": "2026-12-02",
+        "close": 28.61
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-02",
-        "close": 149.56
-      },
       {
         "date": "2026-06-03",
         "close": 152.53
@@ -42189,13 +41621,13 @@
       {
         "date": "2026-12-01",
         "close": 162.11
+      },
+      {
+        "date": "2026-12-02",
+        "close": 163.06
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-02",
-        "close": 187.55
-      },
       {
         "date": "2026-06-03",
         "close": 189.71
@@ -42699,13 +42131,13 @@
       {
         "date": "2026-12-01",
         "close": 213.61
+      },
+      {
+        "date": "2026-12-02",
+        "close": 215.67
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-02",
-        "close": 116.87
-      },
       {
         "date": "2026-06-03",
         "close": 119.05
@@ -43209,13 +42641,13 @@
       {
         "date": "2026-12-01",
         "close": 140.0
+      },
+      {
+        "date": "2026-12-02",
+        "close": 140.68
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-02",
-        "close": 56.56
-      },
       {
         "date": "2026-06-03",
         "close": 56.85
@@ -43719,13 +43151,13 @@
       {
         "date": "2026-12-01",
         "close": 49.58
+      },
+      {
+        "date": "2026-12-02",
+        "close": 49.91
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-02",
-        "close": 909.81
-      },
       {
         "date": "2026-06-03",
         "close": 926.18
@@ -44229,13 +43661,13 @@
       {
         "date": "2026-12-01",
         "close": 590.01
+      },
+      {
+        "date": "2026-12-02",
+        "close": 586.16
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-02",
-        "close": 317.72
-      },
       {
         "date": "2026-06-03",
         "close": 314.64
@@ -44739,13 +44171,13 @@
       {
         "date": "2026-12-01",
         "close": 337.01
+      },
+      {
+        "date": "2026-12-02",
+        "close": 338.16
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-02",
-        "close": 246.7016
-      },
       {
         "date": "2026-06-03",
         "close": 234.1479
@@ -45249,13 +44681,13 @@
       {
         "date": "2026-12-01",
         "close": 233.86
+      },
+      {
+        "date": "2026-12-02",
+        "close": 236.28
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-02",
-        "close": 217.7
-      },
       {
         "date": "2026-06-03",
         "close": 210.58
@@ -45759,13 +45191,13 @@
       {
         "date": "2026-12-01",
         "close": 173.57
+      },
+      {
+        "date": "2026-12-02",
+        "close": 172.9
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-02",
-        "close": 85.68
-      },
       {
         "date": "2026-06-03",
         "close": 84.58
@@ -46269,13 +45701,13 @@
       {
         "date": "2026-12-01",
         "close": 85.73
+      },
+      {
+        "date": "2026-12-02",
+        "close": 87.47
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-02",
-        "close": 121.09
-      },
       {
         "date": "2026-06-03",
         "close": 121.04
@@ -46779,13 +46211,13 @@
       {
         "date": "2026-12-01",
         "close": 130.44
+      },
+      {
+        "date": "2026-12-02",
+        "close": 131.31
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-02",
-        "close": 495.91
-      },
       {
         "date": "2026-06-03",
         "close": 507.57
@@ -47289,13 +46721,13 @@
       {
         "date": "2026-12-01",
         "close": 523.75
+      },
+      {
+        "date": "2026-12-02",
+        "close": 523.16
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-02",
-        "close": 71.72
-      },
       {
         "date": "2026-06-03",
         "close": 70.64
@@ -47799,13 +47231,13 @@
       {
         "date": "2026-12-01",
         "close": 52.42
+      },
+      {
+        "date": "2026-12-02",
+        "close": 53.09
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-02",
-        "close": 185.53
-      },
       {
         "date": "2026-06-03",
         "close": 182.24
@@ -48309,13 +47741,13 @@
       {
         "date": "2026-12-01",
         "close": 182.17
+      },
+      {
+        "date": "2026-12-02",
+        "close": 182.89
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-02",
-        "close": 140.41
-      },
       {
         "date": "2026-06-03",
         "close": 141.82
@@ -48819,6 +48251,10 @@
       {
         "date": "2026-12-01",
         "close": 128.1
+      },
+      {
+        "date": "2026-12-02",
+        "close": 127.99
       }
     ]
   }
