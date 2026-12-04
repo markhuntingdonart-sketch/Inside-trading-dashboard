@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T10:25:09.076691+00:00",
+  "updated_at": "2026-12-04T17:09:54.759284+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -54,6 +54,26 @@
     "PLD"
   ],
   "transactions": [
+    {
+      "id": "0001140361-26-046868-0",
+      "ticker": "AAPL",
+      "insider": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "side": "sell",
+      "shares": 2398.0,
+      "price_per_share": 350.93,
+      "value": 841530.14,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 5, 2026."
+        }
+      ],
+      "plan_10b5_1": null
+    },
     {
       "id": "0001140361-26-046128-0",
       "ticker": "AAPL",
@@ -5378,6 +5398,46 @@
         }
       ],
       "plan_10b5_1": false
+    },
+    {
+      "id": "0001840244-26-000025-0",
+      "ticker": "PLTR",
+      "insider": "Stat Lauren Elaina Friedman",
+      "role": "Director",
+      "side": "sell",
+      "shares": 1389.0,
+      "price_per_share": 180.0,
+      "value": 250020.0,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000184024426000025/wk-form4_1796346326.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The Reporting Person sold shares of Class A Common Stock in the open market pursuant to a Rule 10b5-1 trading plan intended to satisfy the affirmative defense conditions of Rule 10b5-1(c), entered into on February 11, 2026."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001824159-26-000023-1",
+      "ticker": "PLTR",
+      "insider": "Sankar Shyam",
+      "role": "See Remarks, Officer",
+      "side": "sell",
+      "shares": 115320.0,
+      "price_per_share": 175.0168,
+      "value": 20182937.38,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/wk-form4_1796346242.xml",
+      "footnotes": [
+        {
+          "id": "F3",
+          "text": "This transaction represents sales executed in multiple open market sales. The sales reflected in this line item were made at prices ranging from $174.94 to $175.45. The price reported above reflects the weighted average sale price of trades occurring within that price range. The Reporting Person undertakes to provide upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate sale price."
+        }
+      ],
+      "plan_10b5_1": true
     },
     {
       "id": "0001211060-26-000012-0",
@@ -13080,6 +13140,26 @@
       "plan_10b5_1": false
     },
     {
+      "id": "0001018724-26-000060-0",
+      "ticker": "AMZN",
+      "insider": "Herrington Douglas J",
+      "role": "CEO Worldwide Amazon Stores, Officer",
+      "side": "sell",
+      "shares": 1000.0,
+      "price_per_share": 254.52,
+      "value": 254520.0,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/wk-form4_1796333012.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/10/2025."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0001374545-26-000012-1",
       "ticker": "AMZN",
       "insider": "Jassy Andrew R",
@@ -14356,478 +14436,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0001374545-26-000010-1",
-      "ticker": "AMZN",
-      "insider": "Jassy Andrew R",
-      "role": "President and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 3197.0,
-      "price_per_share": 257.6343,
-      "value": 823656.86,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000137454526000010/wk-form4_1787692115.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/14/2025."
-        },
-        {
-          "id": "F2",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.08 and the lowest price at which shares were sold was $257.09."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001374545-26-000010-2",
-      "ticker": "AMZN",
-      "insider": "Jassy Andrew R",
-      "role": "President and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 7478.0,
-      "price_per_share": 258.6654,
-      "value": 1934299.86,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000137454526000010/wk-form4_1787692115.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/14/2025."
-        },
-        {
-          "id": "F3",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $259.14 and the lowest price at which shares were sold was $258.15."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001374545-26-000010-3",
-      "ticker": "AMZN",
-      "insider": "Jassy Andrew R",
-      "role": "President and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 7514.0,
-      "price_per_share": 259.6068,
-      "value": 1950685.5,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000137454526000010/wk-form4_1787692115.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/14/2025."
-        },
-        {
-          "id": "F4",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $260.15 and the lowest price at which shares were sold was $259.18."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001374545-26-000010-4",
-      "ticker": "AMZN",
-      "insider": "Jassy Andrew R",
-      "role": "President and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 1811.0,
-      "price_per_share": 260.3925,
-      "value": 471570.82,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000137454526000010/wk-form4_1787692115.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/14/2025."
-        },
-        {
-          "id": "F5",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $260.90 and the lowest price at which shares were sold was $260.20."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0002024813-26-000010-4",
-      "ticker": "AMZN",
-      "insider": "Garman Matthew S",
-      "role": "CEO Amazon Web Services, Officer",
-      "side": "sell",
-      "shares": 2159.0,
-      "price_per_share": 257.5954,
-      "value": 556148.47,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000010/wk-form4_1787691690.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 05/04/2026."
-        },
-        {
-          "id": "F2",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.08 and the lowest price at which shares were sold was $257.09."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0002024813-26-000010-5",
-      "ticker": "AMZN",
-      "insider": "Garman Matthew S",
-      "role": "CEO Amazon Web Services, Officer",
-      "side": "sell",
-      "shares": 5191.0,
-      "price_per_share": 258.6595,
-      "value": 1342701.46,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000010/wk-form4_1787691690.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 05/04/2026."
-        },
-        {
-          "id": "F3",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $259.09 and the lowest price at which shares were sold was $258.11."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0002024813-26-000010-6",
-      "ticker": "AMZN",
-      "insider": "Garman Matthew S",
-      "role": "CEO Amazon Web Services, Officer",
-      "side": "sell",
-      "shares": 5240.0,
-      "price_per_share": 259.5702,
-      "value": 1360147.85,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000010/wk-form4_1787691690.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 05/04/2026."
-        },
-        {
-          "id": "F4",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $260.02 and the lowest price at which shares were sold was $259.11."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0002024813-26-000010-7",
-      "ticker": "AMZN",
-      "insider": "Garman Matthew S",
-      "role": "CEO Amazon Web Services, Officer",
-      "side": "sell",
-      "shares": 1951.0,
-      "price_per_share": 260.3396,
-      "value": 507922.56,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000202481326000010/wk-form4_1787691690.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 05/04/2026."
-        },
-        {
-          "id": "F5",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $260.79 and the lowest price at which shares were sold was $260.15."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001936006-26-000022-3",
-      "ticker": "AMZN",
-      "insider": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores, Officer",
-      "side": "sell",
-      "shares": 1825.0,
-      "price_per_share": 257.7656,
-      "value": 470422.22,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000022/wk-form4_1787691176.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/10/2025."
-        },
-        {
-          "id": "F2",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.11 and the lowest price at which shares were sold was $257.19."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001936006-26-000022-4",
-      "ticker": "AMZN",
-      "insider": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores, Officer",
-      "side": "sell",
-      "shares": 2125.0,
-      "price_per_share": 258.5805,
-      "value": 549483.56,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000022/wk-form4_1787691176.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/10/2025."
-        },
-        {
-          "id": "F3",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.98 and the lowest price at which shares were sold was $258.23."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001936006-26-000022-5",
-      "ticker": "AMZN",
-      "insider": "Herrington Douglas J",
-      "role": "CEO Worldwide Amazon Stores, Officer",
-      "side": "sell",
-      "shares": 2412.0,
-      "price_per_share": 260.3251,
-      "value": 627904.14,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000193600626000022/wk-form4_1787691176.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/10/2025."
-        },
-        {
-          "id": "F4",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $261.00 and the lowest price at which shares were sold was $260.03."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001557979-26-000008-2",
-      "ticker": "AMZN",
-      "insider": "Zapolsky David",
-      "role": "Senior Vice President, Officer",
-      "side": "sell",
-      "shares": 1138.0,
-      "price_per_share": 257.7019,
-      "value": 293264.76,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000008/wk-form4_1787690696.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/03/2025."
-        },
-        {
-          "id": "F2",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.23 and the lowest price at which shares were sold was $257.24."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001557979-26-000008-3",
-      "ticker": "AMZN",
-      "insider": "Zapolsky David",
-      "role": "Senior Vice President, Officer",
-      "side": "sell",
-      "shares": 1782.0,
-      "price_per_share": 258.6357,
-      "value": 460888.82,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000008/wk-form4_1787690696.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/03/2025."
-        },
-        {
-          "id": "F3",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $259.23 and the lowest price at which shares were sold was $258.25."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001557979-26-000008-4",
-      "ticker": "AMZN",
-      "insider": "Zapolsky David",
-      "role": "Senior Vice President, Officer",
-      "side": "sell",
-      "shares": 2133.0,
-      "price_per_share": 259.6335,
-      "value": 553798.26,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000008/wk-form4_1787690696.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/03/2025."
-        },
-        {
-          "id": "F4",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $260.19 and the lowest price at which shares were sold was $259.25."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001557979-26-000008-5",
-      "ticker": "AMZN",
-      "insider": "Zapolsky David",
-      "role": "Senior Vice President, Officer",
-      "side": "sell",
-      "shares": 1119.0,
-      "price_per_share": 260.449,
-      "value": 291442.43,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000008/wk-form4_1787690696.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/03/2025."
-        },
-        {
-          "id": "F5",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $261.00 and the lowest price at which shares were sold was $260.26."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001557979-26-000008-6",
-      "ticker": "AMZN",
-      "insider": "Zapolsky David",
-      "role": "Senior Vice President, Officer",
-      "side": "sell",
-      "shares": 9258.0,
-      "price_per_share": 259.77,
-      "value": 2404950.66,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000155797926000008/wk-form4_1787690696.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/03/2025."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001639902-26-000008-2",
-      "ticker": "AMZN",
-      "insider": "Olsavsky Brian T",
-      "role": "Senior Vice President and CFO, Officer",
-      "side": "sell",
-      "shares": 6172.0,
-      "price_per_share": 260.31,
-      "value": 1606633.32,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000163990226000008/wk-form4_1787690246.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 05/14/2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001397333-26-000006-2",
-      "ticker": "AMZN",
-      "insider": "Reynolds Shelley",
-      "role": "Vice President, Officer",
-      "side": "sell",
-      "shares": 675.0,
-      "price_per_share": 257.7656,
-      "value": 173991.78,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000139733326000006/wk-form4_1787689790.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/11/2025."
-        },
-        {
-          "id": "F2",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.11 and the lowest price at which shares were sold was $257.19."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001397333-26-000006-3",
-      "ticker": "AMZN",
-      "insider": "Reynolds Shelley",
-      "role": "Vice President, Officer",
-      "side": "sell",
-      "shares": 780.0,
-      "price_per_share": 258.5812,
-      "value": 201693.34,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000139733326000006/wk-form4_1787689790.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/11/2025."
-        },
-        {
-          "id": "F3",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $258.98 and the lowest price at which shares were sold was $258.23."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001397333-26-000006-4",
-      "ticker": "AMZN",
-      "insider": "Reynolds Shelley",
-      "role": "Vice President, Officer",
-      "side": "sell",
-      "shares": 888.0,
-      "price_per_share": 260.3252,
-      "value": 231168.78,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000139733326000006/wk-form4_1787689790.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 11/11/2025."
-        },
-        {
-          "id": "F4",
-          "text": "Represents the weighted average sale price. The highest price at which shares were sold was $261.00 and the lowest price at which shares were sold was $260.03."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0001104659-26-106432-1",
       "ticker": "TSLA",
       "insider": "Taneja Vaibhav",
@@ -15082,6 +14690,26 @@
         {
           "id": "F3",
           "text": "Includes shares acquired pursuant to NIKE, Inc.'s Employee Stock Purchase Plan."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001579299-26-000031-0",
+      "ticker": "WMT",
+      "insider": "Bartlett Daniel J",
+      "role": "Executive Vice President, Officer",
+      "side": "sell",
+      "shares": 3220.0,
+      "price_per_share": 129.335,
+      "value": 416458.7,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000157929926000031/wk-form4_1796335073.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This sale was executed pursuant to a Rule 10b5-1 Plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 8-K on March 13, 2026."
         }
       ],
       "plan_10b5_1": true
@@ -16137,6 +15765,90 @@
       "filing_url": "https://www.sec.gov/Archives/edgar/data/19617/000122520826007727/doc4.xml",
       "footnotes": [],
       "plan_10b5_1": true
+    },
+    {
+      "id": "0000070858-26-000612-0",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "buy",
+      "shares": 4091.0,
+      "price_per_share": 8.65,
+      "value": 35387.15,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000612/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer"
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000612-1",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "buy",
+      "shares": 500.0,
+      "price_per_share": 8.65,
+      "value": 4325.0,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000612/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer"
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000612-2",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "sell",
+      "shares": 4591.0,
+      "price_per_share": 8.7135,
+      "value": 40003.68,
+      "transaction_date": "2026-12-01",
+      "filed_at": "2026-12-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000612/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer"
+        }
+      ],
+      "plan_10b5_1": false
     },
     {
       "id": "0000070858-26-000609-0",
@@ -20631,21 +20343,6 @@
       "plan_10b5_1": null
     },
     {
-      "id": "0000731766-26-000201-0",
-      "ticker": "UNH",
-      "insider": "Conway Patrick Hugh",
-      "role": "Chief Executive Officer, Optum, Officer",
-      "side": "sell",
-      "shares": 1169.0,
-      "price_per_share": 390.0,
-      "value": 455910.0,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/731766/000073176626000201/wk-form4_1787690129.xml",
-      "footnotes": [],
-      "plan_10b5_1": false
-    },
-    {
       "id": "0000200406-26-000199-1",
       "ticker": "JNJ",
       "insider": "Forminard Elizabeth",
@@ -22211,21 +21908,6 @@
       "plan_10b5_1": false
     },
     {
-      "id": "0001053507-26-000139-0",
-      "ticker": "AMT",
-      "insider": "Kalathur Rajesh",
-      "role": "Director",
-      "side": "buy",
-      "shares": 2829.0,
-      "price_per_share": 177.0,
-      "value": 500733.0,
-      "transaction_date": "2026-08-21",
-      "filed_at": "2026-08-25",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1053507/000105350726000139/wk-form4_1787689396.xml",
-      "footnotes": [],
-      "plan_10b5_1": false
-    },
-    {
       "id": "0001193125-26-468660-0",
       "ticker": "PLD",
       "insider": "KELLY ALFRED F JR",
@@ -22248,10 +21930,6 @@
   ],
   "prices": {
     "AAPL": [
-      {
-        "date": "2026-06-03",
-        "close": 310.26
-      },
       {
         "date": "2026-06-04",
         "close": 311.23
@@ -22755,13 +22433,17 @@
       {
         "date": "2026-12-02",
         "close": 350.95
+      },
+      {
+        "date": "2026-12-03",
+        "close": 346.85
+      },
+      {
+        "date": "2026-12-04",
+        "close": 348.46
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-03",
-        "close": 427.34
-      },
       {
         "date": "2026-06-04",
         "close": 428.05
@@ -23265,13 +22947,17 @@
       {
         "date": "2026-12-02",
         "close": 476.54
+      },
+      {
+        "date": "2026-12-03",
+        "close": 467.11
+      },
+      {
+        "date": "2026-12-04",
+        "close": 451.51
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-03",
-        "close": 214.75
-      },
       {
         "date": "2026-06-04",
         "close": 218.66
@@ -23775,13 +23461,17 @@
       {
         "date": "2026-12-02",
         "close": 151.72
+      },
+      {
+        "date": "2026-12-03",
+        "close": 150.57
+      },
+      {
+        "date": "2026-12-04",
+        "close": 138.5377
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-03",
-        "close": 542.52
-      },
       {
         "date": "2026-06-04",
         "close": 523.2
@@ -24285,13 +23975,17 @@
       {
         "date": "2026-12-02",
         "close": 457.75
+      },
+      {
+        "date": "2026-12-03",
+        "close": 490.43
+      },
+      {
+        "date": "2026-12-04",
+        "close": 450.84
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-03",
-        "close": 112.71
-      },
       {
         "date": "2026-06-04",
         "close": 111.78
@@ -24795,13 +24489,17 @@
       {
         "date": "2026-12-02",
         "close": 60.5
+      },
+      {
+        "date": "2026-12-03",
+        "close": 63.06
+      },
+      {
+        "date": "2026-12-04",
+        "close": 59.6806
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-03",
-        "close": 479.23
-      },
       {
         "date": "2026-06-04",
         "close": 418.91
@@ -25305,13 +25003,17 @@
       {
         "date": "2026-12-02",
         "close": 340.36
+      },
+      {
+        "date": "2026-12-03",
+        "close": 344.08
+      },
+      {
+        "date": "2026-12-04",
+        "close": 317.8
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-03",
-        "close": 230.33
-      },
       {
         "date": "2026-06-04",
         "close": 236.34
@@ -25815,13 +25517,17 @@
       {
         "date": "2026-12-02",
         "close": 107.19
+      },
+      {
+        "date": "2026-12-03",
+        "close": 107.69
+      },
+      {
+        "date": "2026-12-04",
+        "close": 98.23
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-03",
-        "close": 190.61
-      },
       {
         "date": "2026-06-04",
         "close": 188.75
@@ -26325,13 +26031,17 @@
       {
         "date": "2026-12-02",
         "close": 192.37
+      },
+      {
+        "date": "2026-12-03",
+        "close": 182.88
+      },
+      {
+        "date": "2026-12-04",
+        "close": 184.245
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-03",
-        "close": 256.24
-      },
       {
         "date": "2026-06-04",
         "close": 258.42
@@ -26835,13 +26545,17 @@
       {
         "date": "2026-12-02",
         "close": 222.81
+      },
+      {
+        "date": "2026-12-03",
+        "close": 217.81
+      },
+      {
+        "date": "2026-12-04",
+        "close": 221.55
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-03",
-        "close": 142.2
-      },
       {
         "date": "2026-06-04",
         "close": 141.7
@@ -27345,13 +27059,17 @@
       {
         "date": "2026-12-02",
         "close": 183.84
+      },
+      {
+        "date": "2026-12-03",
+        "close": 181.77
+      },
+      {
+        "date": "2026-12-04",
+        "close": 179.1936
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-03",
-        "close": 250.01
-      },
       {
         "date": "2026-06-04",
         "close": 242.57
@@ -27855,13 +27573,17 @@
       {
         "date": "2026-12-02",
         "close": 166.6
+      },
+      {
+        "date": "2026-12-03",
+        "close": 169.03
+      },
+      {
+        "date": "2026-12-04",
+        "close": 166.845
       }
     ],
     "META": [
-      {
-        "date": "2026-06-03",
-        "close": 622.98
-      },
       {
         "date": "2026-06-04",
         "close": 627.57
@@ -28365,13 +28087,17 @@
       {
         "date": "2026-12-02",
         "close": 646.3
+      },
+      {
+        "date": "2026-12-03",
+        "close": 627.51
+      },
+      {
+        "date": "2026-12-04",
+        "close": 633.79
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-03",
-        "close": 358.99
-      },
       {
         "date": "2026-06-04",
         "close": 372.19
@@ -28875,13 +28601,17 @@
       {
         "date": "2026-12-02",
         "close": 291.63
+      },
+      {
+        "date": "2026-12-03",
+        "close": 291.71
+      },
+      {
+        "date": "2026-12-04",
+        "close": 287.71
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-03",
-        "close": 81.52
-      },
       {
         "date": "2026-06-04",
         "close": 81.56
@@ -29385,13 +29115,17 @@
       {
         "date": "2026-12-02",
         "close": 60.2
+      },
+      {
+        "date": "2026-12-03",
+        "close": 59.78
+      },
+      {
+        "date": "2026-12-04",
+        "close": 59.2752
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-03",
-        "close": 99.39
-      },
       {
         "date": "2026-06-04",
         "close": 99.34
@@ -29895,13 +29629,17 @@
       {
         "date": "2026-12-02",
         "close": 131.35
+      },
+      {
+        "date": "2026-12-03",
+        "close": 129.95
+      },
+      {
+        "date": "2026-12-04",
+        "close": 130.68
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-03",
-        "close": 181.45
-      },
       {
         "date": "2026-06-04",
         "close": 177.02
@@ -30405,13 +30143,17 @@
       {
         "date": "2026-12-02",
         "close": 173.62
+      },
+      {
+        "date": "2026-12-03",
+        "close": 168.72
+      },
+      {
+        "date": "2026-12-04",
+        "close": 169.85
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-03",
-        "close": 250.02
-      },
       {
         "date": "2026-06-04",
         "close": 253.79
@@ -30915,13 +30657,17 @@
       {
         "date": "2026-12-02",
         "close": 262.47
+      },
+      {
+        "date": "2026-12-03",
+        "close": 258.78
+      },
+      {
+        "date": "2026-12-04",
+        "close": 253.42
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-03",
-        "close": 423.7
-      },
       {
         "date": "2026-06-04",
         "close": 418.45
@@ -31425,13 +31171,17 @@
       {
         "date": "2026-12-02",
         "close": 424.59
+      },
+      {
+        "date": "2026-12-03",
+        "close": 424.76
+      },
+      {
+        "date": "2026-12-04",
+        "close": 413.94
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-03",
-        "close": 312.97
-      },
       {
         "date": "2026-06-04",
         "close": 309.95
@@ -31935,13 +31685,17 @@
       {
         "date": "2026-12-02",
         "close": 356.33
+      },
+      {
+        "date": "2026-12-03",
+        "close": 354.87
+      },
+      {
+        "date": "2026-12-04",
+        "close": 359.395
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-03",
-        "close": 273.29
-      },
       {
         "date": "2026-06-04",
         "close": 272.72
@@ -32445,13 +32199,17 @@
       {
         "date": "2026-12-02",
         "close": 278.6
+      },
+      {
+        "date": "2026-12-03",
+        "close": 281.0
+      },
+      {
+        "date": "2026-12-04",
+        "close": 284.29
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-03",
-        "close": 43.81
-      },
       {
         "date": "2026-06-04",
         "close": 43.62
@@ -32955,13 +32713,17 @@
       {
         "date": "2026-12-02",
         "close": 35.46
+      },
+      {
+        "date": "2026-12-03",
+        "close": 36.07
+      },
+      {
+        "date": "2026-12-04",
+        "close": 35.6945
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-03",
-        "close": 116.89
-      },
       {
         "date": "2026-06-04",
         "close": 117.74
@@ -33465,13 +33227,17 @@
       {
         "date": "2026-12-02",
         "close": 126.64
+      },
+      {
+        "date": "2026-12-03",
+        "close": 126.04
+      },
+      {
+        "date": "2026-12-04",
+        "close": 127.3
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-03",
-        "close": 961.83
-      },
       {
         "date": "2026-06-04",
         "close": 972.35
@@ -33975,13 +33741,17 @@
       {
         "date": "2026-12-02",
         "close": 1090.29
+      },
+      {
+        "date": "2026-12-03",
+        "close": 1095.26
+      },
+      {
+        "date": "2026-12-04",
+        "close": 1111.83
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-03",
-        "close": 140.19
-      },
       {
         "date": "2026-06-04",
         "close": 140.78
@@ -34485,13 +34255,17 @@
       {
         "date": "2026-12-02",
         "close": 174.32
+      },
+      {
+        "date": "2026-12-03",
+        "close": 175.15
+      },
+      {
+        "date": "2026-12-04",
+        "close": 176.375
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-03",
-        "close": 78.76
-      },
       {
         "date": "2026-06-04",
         "close": 76.82
@@ -34995,13 +34769,17 @@
       {
         "date": "2026-12-02",
         "close": 94.58
+      },
+      {
+        "date": "2026-12-03",
+        "close": 94.85
+      },
+      {
+        "date": "2026-12-04",
+        "close": 95.385
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-03",
-        "close": 300.85
-      },
       {
         "date": "2026-06-04",
         "close": 310.89
@@ -35505,13 +35283,17 @@
       {
         "date": "2026-12-02",
         "close": 325.1
+      },
+      {
+        "date": "2026-12-03",
+        "close": 320.91
+      },
+      {
+        "date": "2026-12-04",
+        "close": 318.93
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-03",
-        "close": 52.4
-      },
       {
         "date": "2026-06-04",
         "close": 54.17
@@ -36015,13 +35797,17 @@
       {
         "date": "2026-12-02",
         "close": 48.5
+      },
+      {
+        "date": "2026-12-03",
+        "close": 47.49
+      },
+      {
+        "date": "2026-12-04",
+        "close": 46.645
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-03",
-        "close": 1041.02
-      },
       {
         "date": "2026-06-04",
         "close": 1092.61
@@ -36525,13 +36311,17 @@
       {
         "date": "2026-12-02",
         "close": 846.95
+      },
+      {
+        "date": "2026-12-03",
+        "close": 842.57
+      },
+      {
+        "date": "2026-12-04",
+        "close": 824.845
       }
     ],
     "V": [
-      {
-        "date": "2026-06-03",
-        "close": 312.4
-      },
       {
         "date": "2026-06-04",
         "close": 320.18
@@ -37035,13 +36825,17 @@
       {
         "date": "2026-12-02",
         "close": 433.11
+      },
+      {
+        "date": "2026-12-03",
+        "close": 430.33
+      },
+      {
+        "date": "2026-12-04",
+        "close": 431.49
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-03",
-        "close": 471.55
-      },
       {
         "date": "2026-06-04",
         "close": 481.76
@@ -37545,13 +37339,17 @@
       {
         "date": "2026-12-02",
         "close": 672.19
+      },
+      {
+        "date": "2026-12-03",
+        "close": 666.83
+      },
+      {
+        "date": "2026-12-04",
+        "close": 669.14
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-03",
-        "close": 475.37
-      },
       {
         "date": "2026-06-04",
         "close": 478.63
@@ -38055,13 +37853,17 @@
       {
         "date": "2026-12-02",
         "close": 575.96
+      },
+      {
+        "date": "2026-12-03",
+        "close": 574.46
+      },
+      {
+        "date": "2026-12-04",
+        "close": 580.915
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-03",
-        "close": 377.0
-      },
       {
         "date": "2026-06-04",
         "close": 396.47
@@ -38565,13 +38367,17 @@
       {
         "date": "2026-12-02",
         "close": 359.25
+      },
+      {
+        "date": "2026-12-03",
+        "close": 362.97
+      },
+      {
+        "date": "2026-12-04",
+        "close": 365.46
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-03",
-        "close": 223.24
-      },
       {
         "date": "2026-06-04",
         "close": 228.17
@@ -39075,13 +38881,17 @@
       {
         "date": "2026-12-02",
         "close": 267.53
+      },
+      {
+        "date": "2026-12-03",
+        "close": 264.38
+      },
+      {
+        "date": "2026-12-04",
+        "close": 267.825
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-03",
-        "close": 1078.78
-      },
       {
         "date": "2026-06-04",
         "close": 1125.27
@@ -39585,13 +39395,17 @@
       {
         "date": "2026-12-02",
         "close": 1410.55
+      },
+      {
+        "date": "2026-12-03",
+        "close": 1390.95
+      },
+      {
+        "date": "2026-12-04",
+        "close": 1434.105
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-03",
-        "close": 217.13
-      },
       {
         "date": "2026-06-04",
         "close": 224.94
@@ -40095,13 +39909,17 @@
       {
         "date": "2026-12-02",
         "close": 286.2
+      },
+      {
+        "date": "2026-12-03",
+        "close": 285.6
+      },
+      {
+        "date": "2026-12-04",
+        "close": 289.86
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-03",
-        "close": 114.7
-      },
       {
         "date": "2026-06-04",
         "close": 120.26
@@ -40605,13 +40423,17 @@
       {
         "date": "2026-12-02",
         "close": 142.72
+      },
+      {
+        "date": "2026-12-03",
+        "close": 142.75
+      },
+      {
+        "date": "2026-12-04",
+        "close": 145.86
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-03",
-        "close": 25.34
-      },
       {
         "date": "2026-06-04",
         "close": 25.69
@@ -41115,13 +40937,17 @@
       {
         "date": "2026-12-02",
         "close": 28.61
+      },
+      {
+        "date": "2026-12-03",
+        "close": 28.32
+      },
+      {
+        "date": "2026-12-04",
+        "close": 28.945
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-03",
-        "close": 152.53
-      },
       {
         "date": "2026-06-04",
         "close": 152.04
@@ -41625,13 +41451,17 @@
       {
         "date": "2026-12-02",
         "close": 163.06
+      },
+      {
+        "date": "2026-12-03",
+        "close": 161.37
+      },
+      {
+        "date": "2026-12-04",
+        "close": 162.44
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-03",
-        "close": 189.71
-      },
       {
         "date": "2026-06-04",
         "close": 188.35
@@ -42135,13 +41965,17 @@
       {
         "date": "2026-12-02",
         "close": 215.67
+      },
+      {
+        "date": "2026-12-03",
+        "close": 212.33
+      },
+      {
+        "date": "2026-12-04",
+        "close": 211.48
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-03",
-        "close": 119.05
-      },
       {
         "date": "2026-06-04",
         "close": 119.23
@@ -42645,13 +42479,17 @@
       {
         "date": "2026-12-02",
         "close": 140.68
+      },
+      {
+        "date": "2026-12-03",
+        "close": 137.51
+      },
+      {
+        "date": "2026-12-04",
+        "close": 137.06
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-03",
-        "close": 56.85
-      },
       {
         "date": "2026-06-04",
         "close": 58.01
@@ -43155,13 +42993,17 @@
       {
         "date": "2026-12-02",
         "close": 49.91
+      },
+      {
+        "date": "2026-12-03",
+        "close": 49.15
+      },
+      {
+        "date": "2026-12-04",
+        "close": 48.655
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-03",
-        "close": 926.18
-      },
       {
         "date": "2026-06-04",
         "close": 940.48
@@ -43665,13 +43507,17 @@
       {
         "date": "2026-12-02",
         "close": 586.16
+      },
+      {
+        "date": "2026-12-03",
+        "close": 596.11
+      },
+      {
+        "date": "2026-12-04",
+        "close": 590.585
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-03",
-        "close": 314.64
-      },
       {
         "date": "2026-06-04",
         "close": 327.65
@@ -44175,13 +44021,17 @@
       {
         "date": "2026-12-02",
         "close": 338.16
+      },
+      {
+        "date": "2026-12-03",
+        "close": 339.54
+      },
+      {
+        "date": "2026-12-04",
+        "close": 336.785
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-03",
-        "close": 234.1479
-      },
       {
         "date": "2026-06-04",
         "close": 228.2538
@@ -44685,13 +44535,17 @@
       {
         "date": "2026-12-02",
         "close": 236.28
+      },
+      {
+        "date": "2026-12-03",
+        "close": 237.32
+      },
+      {
+        "date": "2026-12-04",
+        "close": 237.36
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-03",
-        "close": 210.58
-      },
       {
         "date": "2026-06-04",
         "close": 217.42
@@ -45195,13 +45049,17 @@
       {
         "date": "2026-12-02",
         "close": 172.9
+      },
+      {
+        "date": "2026-12-03",
+        "close": 173.57
+      },
+      {
+        "date": "2026-12-04",
+        "close": 172.3401
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-03",
-        "close": 84.58
-      },
       {
         "date": "2026-06-04",
         "close": 85.68
@@ -45705,13 +45563,17 @@
       {
         "date": "2026-12-02",
         "close": 87.47
+      },
+      {
+        "date": "2026-12-03",
+        "close": 87.44
+      },
+      {
+        "date": "2026-12-04",
+        "close": 87.69
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-03",
-        "close": 121.04
-      },
       {
         "date": "2026-06-04",
         "close": 121.82
@@ -46215,13 +46077,17 @@
       {
         "date": "2026-12-02",
         "close": 131.31
+      },
+      {
+        "date": "2026-12-03",
+        "close": 131.35
+      },
+      {
+        "date": "2026-12-04",
+        "close": 132.06
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-03",
-        "close": 507.57
-      },
       {
         "date": "2026-06-04",
         "close": 507.45
@@ -46725,13 +46591,17 @@
       {
         "date": "2026-12-02",
         "close": 523.16
+      },
+      {
+        "date": "2026-12-03",
+        "close": 528.14
+      },
+      {
+        "date": "2026-12-04",
+        "close": 530.34
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-03",
-        "close": 70.64
-      },
       {
         "date": "2026-06-04",
         "close": 69.69
@@ -47235,13 +47105,17 @@
       {
         "date": "2026-12-02",
         "close": 53.09
+      },
+      {
+        "date": "2026-12-03",
+        "close": 53.82
+      },
+      {
+        "date": "2026-12-04",
+        "close": 54.67
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-03",
-        "close": 182.24
-      },
       {
         "date": "2026-06-04",
         "close": 193.91
@@ -47745,13 +47619,17 @@
       {
         "date": "2026-12-02",
         "close": 182.89
+      },
+      {
+        "date": "2026-12-03",
+        "close": 181.78
+      },
+      {
+        "date": "2026-12-04",
+        "close": 186.34
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-03",
-        "close": 141.82
-      },
       {
         "date": "2026-06-04",
         "close": 143.79
@@ -48255,6 +48133,14 @@
       {
         "date": "2026-12-02",
         "close": 127.99
+      },
+      {
+        "date": "2026-12-03",
+        "close": 127.94
+      },
+      {
+        "date": "2026-12-04",
+        "close": 128.63
       }
     ]
   }
