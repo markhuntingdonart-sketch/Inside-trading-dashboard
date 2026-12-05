@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:09:54.759284+00:00",
+  "updated_at": "2026-12-05T17:22:29.480911+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -4153,314 +4153,6 @@
         {
           "id": "F1",
           "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 19, 2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-1",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 942.0,
-      "price_per_share": 453.26,
-      "value": 426970.92,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F3",
-          "text": "Transaction executed in multiple trades at prices ranging from $452.85 to $453.80 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-2",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 1182.0,
-      "price_per_share": 454.18,
-      "value": 536840.76,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F4",
-          "text": "Transaction executed in multiple trades at prices ranging from $453.90 to $454.64 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-3",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 2125.0,
-      "price_per_share": 455.62,
-      "value": 968192.5,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F5",
-          "text": "Transaction executed in multiple trades at prices ranging from $455.01 to $455.98 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-4",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 2312.0,
-      "price_per_share": 456.49,
-      "value": 1055404.88,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F6",
-          "text": "Transaction executed in multiple trades at prices ranging from $456.02 to $457.00 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-5",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 1904.0,
-      "price_per_share": 457.44,
-      "value": 870965.76,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F7",
-          "text": "Transaction executed in multiple trades at prices ranging from $457.05 to $458.00 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-6",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 400.0,
-      "price_per_share": 458.26,
-      "value": 183304.0,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F8",
-          "text": "Transaction executed in multiple trades at prices ranging from $458.06 to $458.64 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-7",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 1630.0,
-      "price_per_share": 459.68,
-      "value": 749278.4,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F9",
-          "text": "Transaction executed in multiple trades at prices ranging from $459.22 to $460.19 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-8",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 1500.0,
-      "price_per_share": 460.64,
-      "value": 690960.0,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F10",
-          "text": "Transaction executed in multiple trades at prices ranging from $460.28 to $461.25 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-9",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 301.0,
-      "price_per_share": 462.59,
-      "value": 139239.59,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F11",
-          "text": "Transaction executed in multiple trades at prices ranging from $462.41 to $462.79 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-10",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 321.0,
-      "price_per_share": 464.27,
-      "value": 149030.67,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F12",
-          "text": "Transaction executed in multiple trades at prices ranging from $463.79 to $464.38 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-11",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 1455.0,
-      "price_per_share": 465.43,
-      "value": 677200.65,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F13",
-          "text": "Transaction executed in multiple trades at prices ranging from $464.83 to $465.77 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-12",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 600.0,
-      "price_per_share": 466.26,
-      "value": 279756.0,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
-        },
-        {
-          "id": "F14",
-          "text": "Transaction executed in multiple trades at prices ranging from $466.00 to $466.56 per share, inclusive. The price reported in column 4 above reflects the weighted average sale price per share. The Reporting Person hereby undertakes to provide the SEC staff, the Issuer or a security holder of the Issuer, upon request, full information regarding the number of shares sold at each respective price within the range set forth in this footnote."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000002488-26-000176-13",
-      "ticker": "AMD",
-      "insider": "Norrod Forrest Eugene",
-      "role": "EVP & GM DSG, Officer",
-      "side": "sell",
-      "shares": 2589.0,
-      "price_per_share": 468.14,
-      "value": 1212014.46,
-      "transaction_date": "2026-08-24",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000176/wk-form4_1787776918.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 20, 2026."
         }
       ],
       "plan_10b5_1": true
@@ -18555,6 +18247,98 @@
       "plan_10b5_1": false
     },
     {
+      "id": "0001403161-26-000170-0",
+      "ticker": "V",
+      "insider": "Fabara Paul D",
+      "role": "CHIEF RISK & CLIENT SVCS OFC, Officer",
+      "side": "sell",
+      "shares": 6902.0,
+      "price_per_share": 423.99,
+      "value": 2926378.98,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan dated July 31, 2026 adopted by the reporting person."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001403161-26-000169-0",
+      "ticker": "V",
+      "insider": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY, Officer",
+      "side": "sell",
+      "shares": 10880.0,
+      "price_per_share": 424.03,
+      "value": 4613446.4,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on June 9, 2026."
+        },
+        {
+          "id": "F2",
+          "text": "The price reported in column 4 is a weighted average price. These shares were disposed of in multiple transactions at prices ranging from $423.68 - $424.50, inclusive. The reporting person undertakes to provide to Visa Inc., any security holder of Visa Inc., or the staff of the Securities & Exchange Commission, upon request, full information regarding the number of shares disposed of at each separate price within the ranges set forth in this Form 4."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001403161-26-000169-1",
+      "ticker": "V",
+      "insider": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY, Officer",
+      "side": "sell",
+      "shares": 4187.0,
+      "price_per_share": 426.28,
+      "value": 1784834.36,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on June 9, 2026."
+        },
+        {
+          "id": "F3",
+          "text": "The price reported in column 4 is a weighted average price. These shares were disposed of in multiple transactions at prices ranging from $425.63 - $426.59, inclusive. The reporting person undertakes to provide to Visa Inc., any security holder of Visa Inc., or the staff of the Securities & Exchange Commission, upon request, full information regarding the number of shares disposed of at each separate price within the ranges set forth in this Form 4."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001403161-26-000169-2",
+      "ticker": "V",
+      "insider": "Taneja Rajat",
+      "role": "PRESIDENT, TECHNOLOGY, Officer",
+      "side": "sell",
+      "shares": 4172.0,
+      "price_per_share": 426.87,
+      "value": 1780901.64,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on June 9, 2026."
+        },
+        {
+          "id": "F4",
+          "text": "The price reported in column 4 is a weighted average price. These shares were disposed of in multiple transactions at prices ranging from $426.63 - $427.39, inclusive. The reporting person undertakes to provide to Visa Inc., any security holder of Visa Inc., or the staff of the Securities & Exchange Commission, upon request, full information regarding the number of shares disposed of at each separate price within the ranges set forth in this Form 4."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0001403161-26-000163-3",
       "ticker": "V",
       "insider": "MCINERNEY RYAN",
@@ -20604,6 +20388,74 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001193125-26-488401-0",
+      "ticker": "COP",
+      "insider": "Kinney Shannon Browning",
+      "role": "SVP & General Counsel",
+      "side": "sell",
+      "shares": 139.0,
+      "price_per_share": 138.16,
+      "value": 19204.24,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The shares of common stock reflected in this report represent holdings inadvertently omitted from the reporting person's previously filed Form 3 through broker error."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-488401-1",
+      "ticker": "COP",
+      "insider": "Kinney Shannon Browning",
+      "role": "SVP & General Counsel",
+      "side": "sell",
+      "shares": 21.0,
+      "price_per_share": 138.16,
+      "value": 2901.36,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The shares of common stock reflected in this report represent holdings inadvertently omitted from the reporting person's previously filed Form 3 through broker error."
+        },
+        {
+          "id": "F2",
+          "text": "Shares of common stock previously held by a trust for the benefit of a child of the reporting person, of which the reporting person is the trustee."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-488401-2",
+      "ticker": "COP",
+      "insider": "Kinney Shannon Browning",
+      "role": "SVP & General Counsel",
+      "side": "sell",
+      "shares": 22.0,
+      "price_per_share": 138.16,
+      "value": 3039.52,
+      "transaction_date": "2026-12-03",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The shares of common stock reflected in this report represent holdings inadvertently omitted from the reporting person's previously filed Form 3 through broker error."
+        },
+        {
+          "id": "F3",
+          "text": "Shares of common stock previously held by a trust for the benefit of another child of the reporting person, of which the reporting person is the trustee."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
       "id": "0001193125-26-482117-0",
       "ticker": "COP",
       "insider": "McRaven William H.",
@@ -20765,26 +20617,6 @@
       "transaction_date": "2026-08-27",
       "filed_at": "2026-08-27",
       "filing_url": "https://www.sec.gov/Archives/edgar/data/87347/000008734726000118/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 27, 2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000087347-26-000116-0",
-      "ticker": "SLB",
-      "insider": "Le Peuch Olivier",
-      "role": "Chief Executive Officer, Officer, Director",
-      "side": "sell",
-      "shares": 25000.0,
-      "price_per_share": 52.55,
-      "value": 1313750.0,
-      "transaction_date": "2026-08-26",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/87347/000008734726000116/form4.xml",
       "footnotes": [
         {
           "id": "F1",
@@ -21420,6 +21252,21 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001628280-26-077410-0",
+      "ticker": "LIN",
+      "insider": "Pfann Oliver",
+      "role": "Senior Vice President, EMEA, Officer",
+      "side": "sell",
+      "shares": 1000.0,
+      "price_per_share": 522.96,
+      "value": 522960.0,
+      "transaction_date": "2026-12-02",
+      "filed_at": "2026-12-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1707925/000162828026077410/wk-form4_1796415008.xml",
+      "footnotes": [],
+      "plan_10b5_1": false
+    },
+    {
       "id": "0001628280-26-071528-4",
       "ticker": "LIN",
       "insider": "White Matthew J",
@@ -21519,30 +21366,6 @@
         {
           "id": "F2",
           "text": "Amount beneficially owned following the reported transaction includes 2,800 RSUs."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001214659-26-010926-2",
-      "ticker": "FCX",
-      "insider": "Currault Douglas N. II",
-      "role": "EVP & General Counsel",
-      "side": "sell",
-      "shares": 80000.0,
-      "price_per_share": 78.5558,
-      "value": 6284464.0,
-      "transaction_date": "2026-08-25",
-      "filed_at": "2026-08-26",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/831259/000121465926010926/marketforms-73898.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The price reported represents the weighted average price of the shares sold. Shares were sold at varying prices in the range of $78.5500 - $78.5950. The Reporting Person here undertakes, upon request of the Staff of the U.S. Securities and Exchange Commission, the Issuer or a security holder of the Issuer, to provide full information regarding the number of shares sold at each separate price."
-        },
-        {
-          "id": "F4",
-          "text": "Amount beneficially owned includes 36,499 Common Stock Restricted Stock Units."
         }
       ],
       "plan_10b5_1": false
@@ -21930,10 +21753,6 @@
   ],
   "prices": {
     "AAPL": [
-      {
-        "date": "2026-06-04",
-        "close": 311.23
-      },
       {
         "date": "2026-06-05",
         "close": 307.34
@@ -22440,14 +22259,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 348.46
+        "close": 345.87
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-04",
-        "close": 428.05
-      },
       {
         "date": "2026-06-05",
         "close": 416.67
@@ -22954,14 +22769,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 451.51
+        "close": 450.0
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-04",
-        "close": 218.66
-      },
       {
         "date": "2026-06-05",
         "close": 205.1
@@ -23468,14 +23279,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 138.5377
+        "close": 138.81
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-04",
-        "close": 523.2
-      },
       {
         "date": "2026-06-05",
         "close": 466.38
@@ -23982,14 +23789,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 450.84
+        "close": 451.14
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-04",
-        "close": 111.78
-      },
       {
         "date": "2026-06-05",
         "close": 99.17
@@ -24496,14 +24299,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 59.6806
+        "close": 58.51
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-04",
-        "close": 418.91
-      },
       {
         "date": "2026-06-05",
         "close": 385.73
@@ -25010,14 +24809,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 317.8
+        "close": 317.18
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-04",
-        "close": 236.34
-      },
       {
         "date": "2026-06-05",
         "close": 213.68
@@ -25524,14 +25319,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 98.23
+        "close": 97.52
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-04",
-        "close": 188.75
-      },
       {
         "date": "2026-06-05",
         "close": 185.66
@@ -26038,14 +25829,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 184.245
+        "close": 180.23
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-04",
-        "close": 258.42
-      },
       {
         "date": "2026-06-05",
         "close": 251.44
@@ -26552,14 +26339,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 221.55
+        "close": 218.6
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-04",
-        "close": 141.7
-      },
       {
         "date": "2026-06-05",
         "close": 135.53
@@ -27066,14 +26849,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 179.1936
+        "close": 177.92
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-04",
-        "close": 242.57
-      },
       {
         "date": "2026-06-05",
         "close": 215.94
@@ -27580,14 +27359,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 166.845
+        "close": 161.97
       }
     ],
     "META": [
-      {
-        "date": "2026-06-04",
-        "close": 627.57
-      },
       {
         "date": "2026-06-05",
         "close": 593.0
@@ -28094,14 +27869,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 633.79
+        "close": 625.7
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-04",
-        "close": 372.19
-      },
       {
         "date": "2026-06-05",
         "close": 368.53
@@ -28608,14 +28379,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 287.71
+        "close": 285.39
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-04",
-        "close": 81.56
-      },
       {
         "date": "2026-06-05",
         "close": 82.18
@@ -29122,14 +28889,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 59.2752
+        "close": 57.98
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-04",
-        "close": 99.34
-      },
       {
         "date": "2026-06-05",
         "close": 99.71
@@ -29636,14 +29399,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 130.68
+        "close": 130.03
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-04",
-        "close": 177.02
-      },
       {
         "date": "2026-06-05",
         "close": 178.1
@@ -30150,14 +29909,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 169.85
+        "close": 168.17
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-04",
-        "close": 253.79
-      },
       {
         "date": "2026-06-05",
         "close": 246.03
@@ -30664,14 +30419,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 253.42
+        "close": 254.52
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-04",
-        "close": 418.45
-      },
       {
         "date": "2026-06-05",
         "close": 391.0
@@ -31178,14 +30929,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 413.94
+        "close": 410.65
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-04",
-        "close": 309.95
-      },
       {
         "date": "2026-06-05",
         "close": 310.78
@@ -31692,14 +31439,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 359.395
+        "close": 356.79
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-04",
-        "close": 272.72
-      },
       {
         "date": "2026-06-05",
         "close": 279.84
@@ -32206,14 +31949,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 284.29
+        "close": 284.64
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-04",
-        "close": 43.62
-      },
       {
         "date": "2026-06-05",
         "close": 42.98
@@ -32720,14 +32459,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 35.6945
+        "close": 34.74
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-04",
-        "close": 117.74
-      },
       {
         "date": "2026-06-05",
         "close": 118.88
@@ -33234,14 +32969,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 127.3
+        "close": 126.76
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-04",
-        "close": 972.35
-      },
       {
         "date": "2026-06-05",
         "close": 971.87
@@ -33748,14 +33479,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 1111.83
+        "close": 1105.04
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-04",
-        "close": 140.78
-      },
       {
         "date": "2026-06-05",
         "close": 146.54
@@ -34262,14 +33989,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 176.375
+        "close": 175.88
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-04",
-        "close": 76.82
-      },
       {
         "date": "2026-06-05",
         "close": 79.48
@@ -34776,14 +34499,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 95.385
+        "close": 95.72
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-04",
-        "close": 310.89
-      },
       {
         "date": "2026-06-05",
         "close": 312.37
@@ -35290,14 +35009,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 318.93
+        "close": 317.85
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-04",
-        "close": 54.17
-      },
       {
         "date": "2026-06-05",
         "close": 53.83
@@ -35804,14 +35519,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 46.645
+        "close": 46.8
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-04",
-        "close": 1092.61
-      },
       {
         "date": "2026-06-05",
         "close": 1038.6801
@@ -36318,14 +36029,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 824.845
+        "close": 819.5
       }
     ],
     "V": [
-      {
-        "date": "2026-06-04",
-        "close": 320.18
-      },
       {
         "date": "2026-06-05",
         "close": 323.57
@@ -36832,14 +36539,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 431.49
+        "close": 430.97
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-04",
-        "close": 481.76
-      },
       {
         "date": "2026-06-05",
         "close": 491.08
@@ -37346,14 +37049,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 669.14
+        "close": 668.06
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-04",
-        "close": 478.63
-      },
       {
         "date": "2026-06-05",
         "close": 488.13
@@ -37860,14 +37559,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 580.915
+        "close": 581.95
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-04",
-        "close": 396.47
-      },
       {
         "date": "2026-06-05",
         "close": 399.47
@@ -38374,14 +38069,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 365.46
+        "close": 362.16
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-04",
-        "close": 228.17
-      },
       {
         "date": "2026-06-05",
         "close": 232.77
@@ -38888,14 +38579,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 267.825
+        "close": 268.29
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-04",
-        "close": 1125.27
-      },
       {
         "date": "2026-06-05",
         "close": 1131.42
@@ -39402,14 +39089,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 1434.105
+        "close": 1424.0699
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-04",
-        "close": 224.94
-      },
       {
         "date": "2026-06-05",
         "close": 227.23
@@ -39916,14 +39599,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 289.86
+        "close": 289.55
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-04",
-        "close": 120.26
-      },
       {
         "date": "2026-06-05",
         "close": 120.79
@@ -40430,14 +40109,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 145.86
+        "close": 144.56
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-04",
-        "close": 25.69
-      },
       {
         "date": "2026-06-05",
         "close": 26.04
@@ -40944,14 +40619,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 28.945
+        "close": 28.86
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-04",
-        "close": 152.04
-      },
       {
         "date": "2026-06-05",
         "close": 149.92
@@ -41458,14 +41129,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 162.44
+        "close": 162.3
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-04",
-        "close": 188.35
-      },
       {
         "date": "2026-06-05",
         "close": 187.31
@@ -41972,14 +41639,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 211.48
+        "close": 212.31
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-04",
-        "close": 119.23
-      },
       {
         "date": "2026-06-05",
         "close": 117.14
@@ -42486,14 +42149,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 137.06
+        "close": 137.33
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-04",
-        "close": 58.01
-      },
       {
         "date": "2026-06-05",
         "close": 54.87
@@ -43000,14 +42659,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 48.655
+        "close": 48.43
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-04",
-        "close": 940.48
-      },
       {
         "date": "2026-06-05",
         "close": 904.28
@@ -43514,14 +43169,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 590.585
+        "close": 586.44
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-04",
-        "close": 327.65
-      },
       {
         "date": "2026-06-05",
         "close": 328.0
@@ -44028,14 +43679,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 336.785
+        "close": 336.82
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-04",
-        "close": 228.2538
-      },
       {
         "date": "2026-06-05",
         "close": 224.4048
@@ -44542,14 +44189,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 237.36
+        "close": 232.74
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-04",
-        "close": 217.42
-      },
       {
         "date": "2026-06-05",
         "close": 215.45
@@ -45056,14 +44699,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 172.3401
+        "close": 169.49
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-04",
-        "close": 85.68
-      },
       {
         "date": "2026-06-05",
         "close": 85.84
@@ -45570,14 +45209,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 87.69
+        "close": 87.44
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-04",
-        "close": 121.82
-      },
       {
         "date": "2026-06-05",
         "close": 124.22
@@ -46084,14 +45719,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 132.06
+        "close": 132.17
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-04",
-        "close": 507.45
-      },
       {
         "date": "2026-06-05",
         "close": 507.9
@@ -46598,14 +46229,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 530.34
+        "close": 528.92
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-04",
-        "close": 69.69
-      },
       {
         "date": "2026-06-05",
         "close": 63.37
@@ -47112,14 +46739,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 54.67
+        "close": 54.06
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-04",
-        "close": 193.91
-      },
       {
         "date": "2026-06-05",
         "close": 194.12
@@ -47626,14 +47249,10 @@
       },
       {
         "date": "2026-12-04",
-        "close": 186.34
+        "close": 187.78
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-04",
-        "close": 143.79
-      },
       {
         "date": "2026-06-05",
         "close": 144.54
@@ -48140,7 +47759,7 @@
       },
       {
         "date": "2026-12-04",
-        "close": 128.63
+        "close": 128.37
       }
     ]
   }
