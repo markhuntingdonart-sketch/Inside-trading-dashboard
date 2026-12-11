@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T23:39:01.571643+00:00",
+  "updated_at": "2026-12-11T01:43:53.560990+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -54,6 +54,26 @@
     "PLD"
   ],
   "transactions": [
+    {
+      "id": "0001140361-26-047716-0",
+      "ticker": "AAPL",
+      "insider": "Newstead Jennifer",
+      "role": "SVP, GC and Government Affairs",
+      "side": "sell",
+      "shares": 2398.0,
+      "price_per_share": 350.37,
+      "value": 840187.26,
+      "transaction_date": "2026-12-08",
+      "filed_at": "2026-12-10",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 5, 2026."
+        }
+      ],
+      "plan_10b5_1": null
+    },
     {
       "id": "0001140361-26-046868-0",
       "ticker": "AAPL",
@@ -9375,30 +9395,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0000804328-26-000093-0",
-      "ticker": "QCOM",
-      "insider": "Grech Patricia Y",
-      "role": "SVP, Chief Accounting Officer, Officer",
-      "side": "sell",
-      "shares": 208.0,
-      "price_per_share": 170.0,
-      "value": 35360.0,
-      "transaction_date": "2026-08-31",
-      "filed_at": "2026-08-31",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000093/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 11, 2025."
-        },
-        {
-          "id": "F2",
-          "text": "Shares held by the reporting person's family trust, for which the reporting person and her spouse are trustees. Members of the reporting person's immediate family are the sole beneficiaries of the trust."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0000950103-26-019066-0",
       "ticker": "META",
       "insider": "Olivan Javier",
@@ -12379,21 +12375,6 @@
       "plan_10b5_1": null
     },
     {
-      "id": "0001193125-26-377149-0",
-      "ticker": "GOOGL",
-      "insider": "ARNOLD FRANCES",
-      "role": "Other",
-      "side": "sell",
-      "shares": 82.0,
-      "price_per_share": 337.71,
-      "value": 27692.22,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-08-31",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526377149/ownership.xml",
-      "footnotes": [],
-      "plan_10b5_1": null
-    },
-    {
       "id": "0001583109-26-000006-0",
       "ticker": "NFLX",
       "insider": "Peters Gregory K",
@@ -14342,26 +14323,6 @@
       "filed_at": "2026-09-11",
       "filing_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000165/wk-form4_1789158867.xml",
       "footnotes": [],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000354950-26-000158-0",
-      "ticker": "HD",
-      "insider": "Roseborough Teresa Wynn",
-      "role": "EVP, Gen. Counsel & Corp. Sec., Officer",
-      "side": "sell",
-      "shares": 2455.0,
-      "price_per_share": 328.77,
-      "value": 807130.35,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-08-31",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000158/wk-form4_1788207292.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The price reported in Column 4 is a weighted average price. The shares were sold in multiple transactions at prices ranging from $328.72 to $328.99, inclusive. The reporting person undertakes to provide to the Company, any security holder of the Company, or the staff of the SEC, upon request, full information regarding the number of shares sold at each separate price within the ranges set forth in this footnote."
-        }
-      ],
       "plan_10b5_1": false
     },
     {
@@ -18355,26 +18316,6 @@
       "plan_10b5_1": false
     },
     {
-      "id": "0001910388-26-000010-0",
-      "ticker": "GS",
-      "insider": "LESLIE ERICKA T",
-      "role": "Chief Administrative Officer, Officer",
-      "side": "sell",
-      "shares": 600.0,
-      "price_per_share": 1033.8,
-      "value": 620280.0,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000010/wk-form4_1788293040.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Reflects a weighted average sale price of $1,033.80 per share, at prices ranging from $1,033.34 to $1,034.16 per share. The Reporting Person will provide, upon request by the staff of the Securities and Exchange Commission, the Issuer, or a security holder of the Issuer, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
       "id": "0001403161-26-000170-0",
       "ticker": "V",
       "insider": "Fabara Paul D",
@@ -18787,26 +18728,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0001403161-26-000115-1",
-      "ticker": "V",
-      "insider": "ROTTENBERG JULIE B",
-      "role": "GENERAL COUNSEL, Officer",
-      "side": "sell",
-      "shares": 2028.0,
-      "price_per_share": 381.35,
-      "value": 773377.8,
-      "transaction_date": "2026-08-31",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000115/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan dated June 1, 2026 adopted by the reporting person."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0001141391-26-000126-1",
       "ticker": "MA",
       "insider": "Ling Hai",
@@ -18942,26 +18863,6 @@
         {
           "id": "F1",
           "text": "The transaction was effected pursuant to a pre-planned trading plan entered into in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934. The pre-planned trading plan was adopted by the reporting person for personal financial management purposes on May 6, 2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001141391-26-000102-0",
-      "ticker": "MA",
-      "insider": "Kirkpatrick Linda Pistecchia",
-      "role": "Chief Services Officer, Officer",
-      "side": "sell",
-      "shares": 923.0,
-      "price_per_share": 593.54,
-      "value": 547837.42,
-      "transaction_date": "2026-08-31",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000102/wk-form4_1788293199.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The transaction was effected pursuant to a pre-planned trading plan entered into in accordance with Rule 10b5-1 of the Securities Exchange Act of 1934. The pre-planned trading plan was adopted by the reporting person for personal financial management purposes on May 4, 2026."
         }
       ],
       "plan_10b5_1": true
@@ -20694,46 +20595,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0000087347-26-000122-0",
-      "ticker": "SLB",
-      "insider": "Le Peuch Olivier",
-      "role": "Chief Executive Officer, Officer, Director",
-      "side": "sell",
-      "shares": 35000.0,
-      "price_per_share": 60.0,
-      "value": 2100000.0,
-      "transaction_date": "2026-09-01",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/87347/000008734726000122/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 27, 2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000087347-26-000120-0",
-      "ticker": "SLB",
-      "insider": "Le Peuch Olivier",
-      "role": "Chief Executive Officer, Officer, Director",
-      "side": "sell",
-      "shares": 5000.0,
-      "price_per_share": 60.0,
-      "value": 300000.0,
-      "transaction_date": "2026-08-31",
-      "filed_at": "2026-08-31",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/87347/000008734726000120/form4.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sales reported in this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on May 27, 2026."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0001104659-26-127088-0",
       "ticker": "CAT",
       "insider": "MacLennan David",
@@ -20773,286 +20634,6 @@
         {
           "id": "F2",
           "text": "Includes adjustments for dividends accrued."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-2",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 480.0,
-      "price_per_share": 800.19,
-      "value": 384091.2,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "The transaction was executed in multiple trades at prices ranging from $799.67 to $800.63. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-3",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 540.0,
-      "price_per_share": 801.1,
-      "value": 432594.0,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F3",
-          "text": "The transaction was executed in multiple trades at prices ranging from $800.68 to $801.53. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-4",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 280.0,
-      "price_per_share": 802.1,
-      "value": 224588.0,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F4",
-          "text": "The transaction was executed in multiple trades at prices ranging from $801.68 to $802.25. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-5",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 750.0,
-      "price_per_share": 803.39,
-      "value": 602542.5,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F5",
-          "text": "The transaction was executed in multiple trades at prices ranging from $802.72 to $803.66. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-6",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 520.0,
-      "price_per_share": 803.86,
-      "value": 418007.2,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F6",
-          "text": "The transaction was executed in multiple trades at prices ranging from $803.73 to $804.19. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-7",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 1351.0,
-      "price_per_share": 805.36,
-      "value": 1088041.36,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F7",
-          "text": "The transaction was executed in multiple trades at prices ranging from $804.78 to $805.75. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-8",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 3382.0,
-      "price_per_share": 806.31,
-      "value": 2726940.42,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F8",
-          "text": "The transaction was executed in multiple trades at prices ranging from $805.80 to $806.79. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-9",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 6135.0,
-      "price_per_share": 807.41,
-      "value": 4953460.35,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F9",
-          "text": "The transaction was executed in multiple trades at prices ranging from $806.85 to $807.83. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-10",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 2639.0,
-      "price_per_share": 808.2,
-      "value": 2132839.8,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F10",
-          "text": "The transaction was executed in multiple trades at prices ranging from $807.87 to $808.76. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-11",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 2137.0,
-      "price_per_share": 809.08,
-      "value": 1729003.96,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F11",
-          "text": "The transaction was executed in multiple trades at prices ranging from $808.81 to $809.59. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-12",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 3041.0,
-      "price_per_share": 810.31,
-      "value": 2464152.71,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F12",
-          "text": "The transaction was executed in multiple trades at prices ranging from $809.81 to $810.79. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-13",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 5035.0,
-      "price_per_share": 811.31,
-      "value": 4084945.85,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F13",
-          "text": "The transaction was executed in multiple trades at prices ranging from $810.81 to $811.73. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-14",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 1280.0,
-      "price_per_share": 812.09,
-      "value": 1039475.2,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F14",
-          "text": "The transaction was executed in multiple trades at prices ranging from $811.82 to $812.49. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001104659-26-104202-15",
-      "ticker": "CAT",
-      "insider": "Creed Joseph E",
-      "role": "Chief Executive Officer, Officer",
-      "side": "sell",
-      "shares": 4831.0,
-      "price_per_share": 813.72,
-      "value": 3931081.32,
-      "transaction_date": "2026-08-28",
-      "filed_at": "2026-09-01",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/18230/000110465926104202/tm2624382-1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F15",
-          "text": "The transaction was executed in multiple trades at prices ranging from $813.23 to $813.86. The price reported above reflects the weighted average sale price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transaction was effected."
         }
       ],
       "plan_10b5_1": false
@@ -21838,10 +21419,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-10",
-        "close": 291.58
-      },
-      {
         "date": "2026-06-11",
         "close": 295.63
       },
@@ -22347,10 +21924,6 @@
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-10",
-        "close": 397.36
-      },
       {
         "date": "2026-06-11",
         "close": 390.34
@@ -22858,10 +22431,6 @@
     ],
     "NVDA": [
       {
-        "date": "2026-06-10",
-        "close": 200.42
-      },
-      {
         "date": "2026-06-11",
         "close": 204.87
       },
@@ -23367,10 +22936,6 @@
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-10",
-        "close": 452.4
-      },
       {
         "date": "2026-06-11",
         "close": 488.45
@@ -23878,10 +23443,6 @@
     ],
     "INTC": [
       {
-        "date": "2026-06-10",
-        "close": 107.04
-      },
-      {
         "date": "2026-06-11",
         "close": 116.96
       },
@@ -24387,10 +23948,6 @@
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-10",
-        "close": 372.1
-      },
       {
         "date": "2026-06-11",
         "close": 385.57
@@ -24898,10 +24455,6 @@
     ],
     "ORCL": [
       {
-        "date": "2026-06-10",
-        "close": 201.26
-      },
-      {
         "date": "2026-06-11",
         "close": 184.1
       },
@@ -25407,10 +24960,6 @@
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-10",
-        "close": 170.92
-      },
       {
         "date": "2026-06-11",
         "close": 166.45
@@ -25918,10 +25467,6 @@
     ],
     "ADBE": [
       {
-        "date": "2026-06-10",
-        "close": 233.38
-      },
-      {
         "date": "2026-06-11",
         "close": 218.8
       },
@@ -26427,10 +25972,6 @@
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-10",
-        "close": 130.21
-      },
       {
         "date": "2026-06-11",
         "close": 131.08
@@ -26938,10 +26479,6 @@
     ],
     "QCOM": [
       {
-        "date": "2026-06-10",
-        "close": 191.2
-      },
-      {
         "date": "2026-06-11",
         "close": 202.96
       },
@@ -27447,10 +26984,6 @@
       }
     ],
     "META": [
-      {
-        "date": "2026-06-10",
-        "close": 570.98
-      },
       {
         "date": "2026-06-11",
         "close": 568.43
@@ -27958,10 +27491,6 @@
     ],
     "GOOGL": [
       {
-        "date": "2026-06-10",
-        "close": 356.38
-      },
-      {
         "date": "2026-06-11",
         "close": 357.77
       },
@@ -28467,10 +27996,6 @@
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-10",
-        "close": 82.0
-      },
       {
         "date": "2026-06-11",
         "close": 81.27
@@ -28978,10 +28503,6 @@
     ],
     "DIS": [
       {
-        "date": "2026-06-10",
-        "close": 98.61
-      },
-      {
         "date": "2026-06-11",
         "close": 100.34
       },
@@ -29487,10 +29008,6 @@
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-10",
-        "close": 185.55
-      },
       {
         "date": "2026-06-11",
         "close": 185.82
@@ -29998,10 +29515,6 @@
     ],
     "AMZN": [
       {
-        "date": "2026-06-10",
-        "close": 238.0
-      },
-      {
         "date": "2026-06-11",
         "close": 241.51
       },
@@ -30507,10 +30020,6 @@
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-10",
-        "close": 381.59
-      },
       {
         "date": "2026-06-11",
         "close": 399.15
@@ -31018,10 +30527,6 @@
     ],
     "HD": [
       {
-        "date": "2026-06-10",
-        "close": 318.92
-      },
-      {
         "date": "2026-06-11",
         "close": 326.01
       },
@@ -31527,10 +31032,6 @@
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-10",
-        "close": 282.52
-      },
       {
         "date": "2026-06-11",
         "close": 284.77
@@ -32038,10 +31539,6 @@
     ],
     "NKE": [
       {
-        "date": "2026-06-10",
-        "close": 43.96
-      },
-      {
         "date": "2026-06-11",
         "close": 45.96
       },
@@ -32547,10 +32044,6 @@
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-10",
-        "close": 120.59
-      },
       {
         "date": "2026-06-11",
         "close": 120.5
@@ -33058,10 +32551,6 @@
     ],
     "COST": [
       {
-        "date": "2026-06-10",
-        "close": 983.37
-      },
-      {
         "date": "2026-06-11",
         "close": 975.69
       },
@@ -33567,10 +33056,6 @@
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-10",
-        "close": 149.05
-      },
       {
         "date": "2026-06-11",
         "close": 148.34
@@ -34078,10 +33563,6 @@
     ],
     "KO": [
       {
-        "date": "2026-06-10",
-        "close": 83.59
-      },
-      {
         "date": "2026-06-11",
         "close": 82.53
       },
@@ -34587,10 +34068,6 @@
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-10",
-        "close": 309.14
-      },
       {
         "date": "2026-06-11",
         "close": 313.49
@@ -35098,10 +34575,6 @@
     ],
     "BAC": [
       {
-        "date": "2026-06-10",
-        "close": 54.54
-      },
-      {
         "date": "2026-06-11",
         "close": 55.16
       },
@@ -35607,10 +35080,6 @@
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-10",
-        "close": 1001.29
-      },
       {
         "date": "2026-06-11",
         "close": 1035.64
@@ -36118,10 +35587,6 @@
     ],
     "V": [
       {
-        "date": "2026-06-10",
-        "close": 322.96
-      },
-      {
         "date": "2026-06-11",
         "close": 319.05
       },
@@ -36627,10 +36092,6 @@
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-10",
-        "close": 489.08
-      },
       {
         "date": "2026-06-11",
         "close": 486.51
@@ -37138,10 +36599,6 @@
     ],
     "BRK-B": [
       {
-        "date": "2026-06-10",
-        "close": 483.68
-      },
-      {
         "date": "2026-06-11",
         "close": 485.79
       },
@@ -37647,10 +37104,6 @@
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-10",
-        "close": 407.46
-      },
       {
         "date": "2026-06-11",
         "close": 405.55
@@ -38158,10 +37611,6 @@
     ],
     "JNJ": [
       {
-        "date": "2026-06-10",
-        "close": 238.49
-      },
-      {
         "date": "2026-06-11",
         "close": 238.33
       },
@@ -38667,10 +38116,6 @@
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-10",
-        "close": 1136.37
-      },
       {
         "date": "2026-06-11",
         "close": 1160.95
@@ -39178,10 +38623,6 @@
     ],
     "ABBV": [
       {
-        "date": "2026-06-10",
-        "close": 224.95
-      },
-      {
         "date": "2026-06-11",
         "close": 224.77
       },
@@ -39687,10 +39128,6 @@
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-10",
-        "close": 119.09
-      },
       {
         "date": "2026-06-11",
         "close": 120.76
@@ -40198,10 +39635,6 @@
     ],
     "PFE": [
       {
-        "date": "2026-06-10",
-        "close": 25.6
-      },
-      {
         "date": "2026-06-11",
         "close": 26.17
       },
@@ -40707,10 +40140,6 @@
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-10",
-        "close": 150.62
-      },
       {
         "date": "2026-06-11",
         "close": 146.6
@@ -41218,10 +40647,6 @@
     ],
     "CVX": [
       {
-        "date": "2026-06-10",
-        "close": 189.8
-      },
-      {
         "date": "2026-06-11",
         "close": 185.82
       },
@@ -41727,10 +41152,6 @@
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-10",
-        "close": 119.92
-      },
       {
         "date": "2026-06-11",
         "close": 115.36
@@ -42238,10 +41659,6 @@
     ],
     "SLB": [
       {
-        "date": "2026-06-10",
-        "close": 55.51
-      },
-      {
         "date": "2026-06-11",
         "close": 56.0
       },
@@ -42747,10 +42164,6 @@
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-10",
-        "close": 856.16
-      },
       {
         "date": "2026-06-11",
         "close": 897.63
@@ -43258,10 +42671,6 @@
     ],
     "GE": [
       {
-        "date": "2026-06-10",
-        "close": 318.71
-      },
-      {
         "date": "2026-06-11",
         "close": 332.76
       },
@@ -43767,10 +43176,6 @@
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-10",
-        "close": 215.9203
-      },
       {
         "date": "2026-06-11",
         "close": 229.806
@@ -44278,10 +43683,6 @@
     ],
     "BA": [
       {
-        "date": "2026-06-10",
-        "close": 209.0
-      },
-      {
         "date": "2026-06-11",
         "close": 221.63
       },
@@ -44787,10 +44188,6 @@
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-10",
-        "close": 85.12
-      },
       {
         "date": "2026-06-11",
         "close": 84.84
@@ -45298,10 +44695,6 @@
     ],
     "DUK": [
       {
-        "date": "2026-06-10",
-        "close": 125.04
-      },
-      {
         "date": "2026-06-11",
         "close": 124.19
       },
@@ -45807,10 +45200,6 @@
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-10",
-        "close": 509.16
-      },
       {
         "date": "2026-06-11",
         "close": 515.44
@@ -46318,10 +45707,6 @@
     ],
     "FCX": [
       {
-        "date": "2026-06-10",
-        "close": 62.08
-      },
-      {
         "date": "2026-06-11",
         "close": 66.34
       },
@@ -46828,10 +46213,6 @@
     ],
     "AMT": [
       {
-        "date": "2026-06-10",
-        "close": 192.5
-      },
-      {
         "date": "2026-06-11",
         "close": 189.31
       },
@@ -47337,10 +46718,6 @@
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-10",
-        "close": 145.77
-      },
       {
         "date": "2026-06-11",
         "close": 147.19
