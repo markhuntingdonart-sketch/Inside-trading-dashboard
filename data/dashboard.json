@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:10:09.021644+00:00",
+  "updated_at": "2026-12-17T15:17:38.215989+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -1145,6 +1145,94 @@
         {
           "id": "F6",
           "text": "This transaction was executed in multiple trades at prices ranging from $500.50 to $500.99. The price reported above reflects the weighted average purchase price. The reporting person hereby undertakes to provide upon request to the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares and prices at which the transactions were effected."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001696841-26-000022-0",
+      "ticker": "NVDA",
+      "insider": "Teter Timothy S.",
+      "role": "EVP, General Counsel and Sec, Officer",
+      "side": "sell",
+      "shares": 4629.0,
+      "price_per_share": 127.2796,
+      "value": 589177.27,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 22, 2026."
+        },
+        {
+          "id": "F2",
+          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $126.96 to $127.90. The Reporting Person will provide upon request, to the Securities and Exchange Commission (the \"SEC\"), the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
+        },
+        {
+          "id": "F3",
+          "text": "Reflects 30,463 shares transferred without consideration from the Reporting Person to The Horne Teter Family Living Trust, dated 02/01/2019 (the \"Trust\"), of which the Reporting Person is trustee."
+        },
+        {
+          "id": "F4",
+          "text": "Shares held by the Trust."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001696841-26-000022-1",
+      "ticker": "NVDA",
+      "insider": "Teter Timothy S.",
+      "role": "EVP, General Counsel and Sec, Officer",
+      "side": "sell",
+      "shares": 16700.0,
+      "price_per_share": 128.5293,
+      "value": 2146439.31,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 22, 2026."
+        },
+        {
+          "id": "F5",
+          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $127.99 to $128.98. The Reporting Person will provide upon request, to the SEC, the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
+        },
+        {
+          "id": "F4",
+          "text": "Shares held by the Trust."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001696841-26-000022-2",
+      "ticker": "NVDA",
+      "insider": "Teter Timothy S.",
+      "role": "EVP, General Counsel and Sec, Officer",
+      "side": "sell",
+      "shares": 9134.0,
+      "price_per_share": 129.1612,
+      "value": 1179758.4,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/wk-form4_1797458686.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on May 22, 2026."
+        },
+        {
+          "id": "F6",
+          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $128.99 to $129.58. The Reporting Person will provide upon request, to the SEC, the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
+        },
+        {
+          "id": "F4",
+          "text": "Shares held by the Trust."
         }
       ],
       "plan_10b5_1": true
@@ -3663,6 +3751,930 @@
         }
       ],
       "plan_10b5_1": false
+    },
+    {
+      "id": "0001104659-26-137886-0",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 25271.0,
+      "price_per_share": 349.35,
+      "value": 8828423.85,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F2",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $349.01 to $349.72 inclusive. The Reporting Person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transactions were effected within the ranges set forth in footnotes 2 to 18."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-1",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 50182.0,
+      "price_per_share": 350.57,
+      "value": 17592303.74,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F3",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $350.01 to $351.00 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-2",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 54983.0,
+      "price_per_share": 351.47,
+      "value": 19324875.01,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F4",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $351.01 to $352.00 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-3",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 65157.0,
+      "price_per_share": 352.64,
+      "value": 22976964.48,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F5",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $352.01 to $353.00 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-4",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 111993.0,
+      "price_per_share": 353.51,
+      "value": 39590645.43,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F6",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $353.01 to $354.00 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-5",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 49040.0,
+      "price_per_share": 354.33,
+      "value": 17376343.2,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F7",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $354.01 to $355.00 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-6",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 18298.0,
+      "price_per_share": 355.33,
+      "value": 6501828.34,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F8",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $355.01 to $355.99 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-7",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 5970.0,
+      "price_per_share": 356.7,
+      "value": 2129499.0,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F9",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $356.08 to $356.96 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-8",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 12252.0,
+      "price_per_share": 357.46,
+      "value": 4379599.92,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F10",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $357.11 to $358.02 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-9",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 5097.0,
+      "price_per_share": 359.16,
+      "value": 1830638.52,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F11",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $358.54 to $359.53 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-10",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 22250.0,
+      "price_per_share": 360.01,
+      "value": 8010222.5,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F12",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $359.54 to $360.53 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-11",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 68020.0,
+      "price_per_share": 361.16,
+      "value": 24566103.2,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F13",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $360.54 to $361.53 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-12",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 90693.0,
+      "price_per_share": 362.02,
+      "value": 32832679.86,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F14",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $361.54 to $362.53 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-13",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 31767.0,
+      "price_per_share": 362.95,
+      "value": 11529832.65,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F15",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $362.54 to $363.53 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-14",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 4926.0,
+      "price_per_share": 363.93,
+      "value": 1792719.18,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F16",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $363.54 to $364.53 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-15",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 15285.0,
+      "price_per_share": 365.18,
+      "value": 5581776.3,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F17",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $364.64 to $365.50 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137886-16",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 440.0,
+      "price_per_share": 365.77,
+      "value": 160938.8,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/tm2632044-2_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F18",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $365.57 to $365.83 inclusive."
+        },
+        {
+          "id": "F20",
+          "text": "Directly held by D95GT LLC. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-0",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 2431.0,
+      "price_per_share": 349.46,
+      "value": 849537.26,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F2",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $349.08 to $350.07 inclusive. The Reporting Person hereby undertakes to provide upon request to the SEC staff, the issuer or a security holder of the issuer full information regarding the number of shares and prices at which the transactions were effected within the ranges set forth in footnotes 2 to 17."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-1",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 6773.0,
+      "price_per_share": 350.65,
+      "value": 2374952.45,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F3",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $350.11 to $351.08 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-2",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 5857.0,
+      "price_per_share": 351.58,
+      "value": 2059204.06,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F4",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $351.11 to $352.10 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-3",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 8347.0,
+      "price_per_share": 352.77,
+      "value": 2944571.19,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F5",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $352.12 to $353.11 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-4",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 12168.0,
+      "price_per_share": 353.6,
+      "value": 4302604.8,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F6",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $353.12 to $354.11 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-5",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 4609.0,
+      "price_per_share": 354.46,
+      "value": 1633706.14,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F7",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $354.12 to $355.10 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-6",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 1712.0,
+      "price_per_share": 355.48,
+      "value": 608581.76,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F8",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $355.12 to $356.08 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-7",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 985.0,
+      "price_per_share": 356.85,
+      "value": 351497.25,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F9",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $356.35 to $357.30 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-8",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 960.0,
+      "price_per_share": 357.6,
+      "value": 343296.0,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F10",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $357.39 to $358.02 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-9",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 563.0,
+      "price_per_share": 359.13,
+      "value": 202190.19,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F11",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $358.42 to $359.35 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-10",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 2781.0,
+      "price_per_share": 360.14,
+      "value": 1001549.34,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F12",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $359.69 to $360.68 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-11",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 8661.0,
+      "price_per_share": 361.26,
+      "value": 3128872.86,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F13",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $360.69 to $361.68 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-12",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 9318.0,
+      "price_per_share": 362.12,
+      "value": 3374234.16,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F14",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $361.69 to $362.67 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-13",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 2662.0,
+      "price_per_share": 363.1,
+      "value": 966572.2,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F15",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $362.70 to $363.60 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-14",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 441.0,
+      "price_per_share": 364.0,
+      "value": 160524.0,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F16",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $363.74 to $364.52 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001104659-26-137882-15",
+      "ticker": "AVGO",
+      "insider": "SAMUELI HENRY",
+      "role": "Director",
+      "side": "sell",
+      "shares": 1914.0,
+      "price_per_share": 365.17,
+      "value": 698935.38,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/tm2632044-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The transactions reported on this Form 4 were effected pursuant to a Rule 10b5-1 trading plan adopted on December 16, 2025 by the Reporting Person."
+        },
+        {
+          "id": "F17",
+          "text": "The price reported in column 4 is a weighted average price. These shares were sold in multiple transaction prices ranging from $364.92 to $365.82 inclusive."
+        },
+        {
+          "id": "F19",
+          "text": "Directly held by H&S Investments I, L.P. The Reporting Person disclaims beneficial ownership of these securities except to the extent of his pecuniary interest therein."
+        }
+      ],
+      "plan_10b5_1": true
     },
     {
       "id": "0001104659-26-110983-0",
@@ -9015,6 +10027,122 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0000950103-26-019375-0",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 837.0,
+      "price_per_share": 686.82,
+      "value": 574868.34,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-019375-1",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 82.0,
+      "price_per_share": 686.82,
+      "value": 56319.24,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F2",
+          "text": "Shares held of record by the reporting person, manager of Olivan D LLC."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-019375-2",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 57.0,
+      "price_per_share": 686.82,
+      "value": 39148.74,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F3",
+          "text": "Shares held of record by the reporting person and his spouse, managers of Olivan Reinhold D LLC."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-019375-3",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 82.0,
+      "price_per_share": 686.82,
+      "value": 56319.24,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F4",
+          "text": "Shares held of record by the reporting person's spouse, manager of Reinhold D LLC."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0000950103-26-019375-4",
+      "ticker": "META",
+      "insider": "Olivan Javier",
+      "role": "Chief Operating Officer, Officer",
+      "side": "sell",
+      "shares": 408.0,
+      "price_per_share": 686.82,
+      "value": 280222.56,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326019375/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
+        },
+        {
+          "id": "F5",
+          "text": "Shares held of record by the reporting person and his spouse, Co-Trustees of the Olivan Reinhold Family Revocable Trust u/a/d 10/16/12."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0000950103-26-019066-0",
       "ticker": "META",
       "insider": "Olivan Javier",
@@ -13776,6 +14904,50 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001104659-26-137966-1",
+      "ticker": "TSLA",
+      "insider": "Zhu Xiaotong",
+      "role": "SVP, Officer",
+      "side": "sell",
+      "shares": 19970.0,
+      "price_per_share": 363.701,
+      "value": 7263108.97,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/tm2632077-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were sold in multiple transactions at prices ranging from $363.650 to $363.820, inclusive. The reporting person undertakes to provide Tesla, Inc., any security holder of Tesla, Inc. or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0001104659-26-137966-2",
+      "ticker": "TSLA",
+      "insider": "Zhu Xiaotong",
+      "role": "SVP, Officer",
+      "side": "sell",
+      "shares": 13000.0,
+      "price_per_share": 366.149,
+      "value": 4759937.0,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/tm2632077-1_4seq1.xml",
+      "footnotes": [
+        {
+          "id": "F2",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were sold in multiple transactions at prices ranging from $365.955 to $366.378, inclusive. The reporting person undertakes to provide Tesla, Inc., any security holder of Tesla, Inc. or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
+        },
+        {
+          "id": "F3",
+          "text": "The shares are held in Magical Blake Global Limited, a BVI entity, for which the Reporting Person is the sole beneficial owner."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
       "id": "0001104659-26-135696-1",
       "ticker": "TSLA",
       "insider": "Taneja Vaibhav",
@@ -14528,6 +15700,61 @@
         }
       ],
       "plan_10b5_1": true
+    },
+    {
+      "id": "0000909832-26-000193-0",
+      "ticker": "COST",
+      "insider": "Barbre Tiffany Marie",
+      "role": "Other",
+      "side": "sell",
+      "shares": 1201.69,
+      "price_per_share": 1034.5805,
+      "value": 1243245.04,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The price shown is a weighted average price for shares sold in multiple transactions; the sale prices ranged from $1,034.45 to $1,034.68 per share. The reporting person will provide the issuer, any security holder of the issuer, or the SEC staff, upon request, information regarding the number of shares sold at each price within the range."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000909832-26-000191-0",
+      "ticker": "COST",
+      "insider": "MILLERCHIP GARY",
+      "role": "Executive Vice President, Officer",
+      "side": "sell",
+      "shares": 1981.709,
+      "price_per_share": 1037.535,
+      "value": 2056092.45,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/form4.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The price shown is a weighted average price for shares sold in multiple transactions; the sale prices ranged from $1,037.430 to $1,037.535 per share. The reporting person will provide the issuer, any security holder of the issuer, or the SEC staff, upon request, information regarding the number of shares sold at each price within the range."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000909832-26-000189-0",
+      "ticker": "COST",
+      "insider": "Riel Pierre",
+      "role": "Executive Vice President, Officer",
+      "side": "sell",
+      "shares": 3833.0,
+      "price_per_share": 1036.95,
+      "value": 3974629.35,
+      "transaction_date": "2026-12-14",
+      "filed_at": "2026-12-16",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/form4.xml",
+      "footnotes": [],
+      "plan_10b5_1": false
     },
     {
       "id": "0000909832-26-000138-0",
@@ -20929,10 +22156,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-16",
-        "close": 299.24
-      },
-      {
         "date": "2026-06-17",
         "close": 295.95
       },
@@ -21438,14 +22661,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 327.6
+        "close": 326.57
+      },
+      {
+        "date": "2026-12-17",
+        "close": 326.73
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-16",
-        "close": 393.83
-      },
       {
         "date": "2026-06-17",
         "close": 378.91
@@ -21952,14 +23175,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 425.37
+        "close": 422.29
+      },
+      {
+        "date": "2026-12-17",
+        "close": 436.055
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-16",
-        "close": 207.41
-      },
       {
         "date": "2026-06-17",
         "close": 204.65
@@ -22466,14 +23689,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 122.055
+        "close": 123.28
+      },
+      {
+        "date": "2026-12-17",
+        "close": 133.49
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-16",
-        "close": 507.29
-      },
       {
         "date": "2026-06-17",
         "close": 512.48
@@ -22980,14 +24203,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 452.62
+        "close": 454.45
+      },
+      {
+        "date": "2026-12-17",
+        "close": 488.515
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-16",
-        "close": 117.05
-      },
       {
         "date": "2026-06-17",
         "close": 121.1
@@ -23494,14 +24717,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 53.525
+        "close": 53.65
+      },
+      {
+        "date": "2026-12-17",
+        "close": 57.565
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-16",
-        "close": 376.71
-      },
       {
         "date": "2026-06-17",
         "close": 392.9
@@ -24008,14 +25231,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 362.35
+        "close": 360.68
+      },
+      {
+        "date": "2026-12-17",
+        "close": 381.62
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-16",
-        "close": 188.33
-      },
       {
         "date": "2026-06-17",
         "close": 183.53
@@ -24522,14 +25745,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 110.1985
+        "close": 112.42
+      },
+      {
+        "date": "2026-12-17",
+        "close": 119.585
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-16",
-        "close": 161.71
-      },
       {
         "date": "2026-06-17",
         "close": 155.02
@@ -25036,14 +26259,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 156.925
+        "close": 156.77
+      },
+      {
+        "date": "2026-12-17",
+        "close": 157.4
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-16",
-        "close": 207.32
-      },
       {
         "date": "2026-06-17",
         "close": 196.28
@@ -25550,14 +26773,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 200.25
+        "close": 201.28
+      },
+      {
+        "date": "2026-12-17",
+        "close": 199.86
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-16",
-        "close": 133.25
-      },
       {
         "date": "2026-06-17",
         "close": 130.63
@@ -26064,14 +27287,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 183.14
+        "close": 182.96
+      },
+      {
+        "date": "2026-12-17",
+        "close": 189.9984
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-16",
-        "close": 214.07
-      },
       {
         "date": "2026-06-17",
         "close": 212.97
@@ -26578,14 +27801,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 155.915
+        "close": 157.21
+      },
+      {
+        "date": "2026-12-17",
+        "close": 166.235
       }
     ],
     "META": [
-      {
-        "date": "2026-06-16",
-        "close": 600.21
-      },
       {
         "date": "2026-06-17",
         "close": 567.58
@@ -27092,14 +28315,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 676.9556
+        "close": 677.91
+      },
+      {
+        "date": "2026-12-17",
+        "close": 702.385
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-16",
-        "close": 373.25
-      },
       {
         "date": "2026-06-17",
         "close": 363.79
@@ -27606,14 +28829,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 266.29
+        "close": 266.0
+      },
+      {
+        "date": "2026-12-17",
+        "close": 276.38
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-16",
-        "close": 78.72
-      },
       {
         "date": "2026-06-17",
         "close": 76.96
@@ -28120,14 +29343,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 59.665
+        "close": 59.6
+      },
+      {
+        "date": "2026-12-17",
+        "close": 59.57
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-16",
-        "close": 101.28
-      },
       {
         "date": "2026-06-17",
         "close": 100.86
@@ -28634,14 +29857,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 126.64
+        "close": 126.24
+      },
+      {
+        "date": "2026-12-17",
+        "close": 126.535
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-16",
-        "close": 184.36
-      },
       {
         "date": "2026-06-17",
         "close": 181.31
@@ -29148,14 +30371,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 154.1425
+        "close": 154.07
+      },
+      {
+        "date": "2026-12-17",
+        "close": 154.32
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-16",
-        "close": 246.0
-      },
       {
         "date": "2026-06-17",
         "close": 237.5
@@ -29662,14 +30885,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 250.405
+        "close": 250.29
+      },
+      {
+        "date": "2026-12-17",
+        "close": 258.75
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-16",
-        "close": 404.66
-      },
       {
         "date": "2026-06-17",
         "close": 396.38
@@ -30176,14 +31399,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 368.435
+        "close": 363.56
+      },
+      {
+        "date": "2026-12-17",
+        "close": 378.85
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-16",
-        "close": 337.09
-      },
       {
         "date": "2026-06-17",
         "close": 327.48
@@ -30690,14 +31913,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 330.11
+        "close": 328.54
+      },
+      {
+        "date": "2026-12-17",
+        "close": 325.22
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-16",
-        "close": 287.93
-      },
       {
         "date": "2026-06-17",
         "close": 283.82
@@ -31204,14 +32427,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 281.41
+        "close": 279.0
+      },
+      {
+        "date": "2026-12-17",
+        "close": 276.975
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-16",
-        "close": 45.04
-      },
       {
         "date": "2026-06-17",
         "close": 44.19
@@ -31718,14 +32941,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 33.4958
+        "close": 33.59
+      },
+      {
+        "date": "2026-12-17",
+        "close": 33.645
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-16",
-        "close": 121.03
-      },
       {
         "date": "2026-06-17",
         "close": 118.13
@@ -32232,14 +33455,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 120.21
+        "close": 119.43
+      },
+      {
+        "date": "2026-12-17",
+        "close": 119.32
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-16",
-        "close": 986.68
-      },
       {
         "date": "2026-06-17",
         "close": 965.59
@@ -32746,14 +33969,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 1016.885
+        "close": 1013.51
+      },
+      {
+        "date": "2026-12-17",
+        "close": 1018.3149
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-16",
-        "close": 152.49
-      },
       {
         "date": "2026-06-17",
         "close": 150.56
@@ -33260,14 +34483,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 173.665
+        "close": 172.78
+      },
+      {
+        "date": "2026-12-17",
+        "close": 171.13
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-16",
-        "close": 80.28
-      },
       {
         "date": "2026-06-17",
         "close": 79.93
@@ -33774,14 +34997,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 92.985
+        "close": 93.14
+      },
+      {
+        "date": "2026-12-17",
+        "close": 92.67
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-16",
-        "close": 331.14
-      },
       {
         "date": "2026-06-17",
         "close": 333.46
@@ -34288,14 +35511,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 291.29
+        "close": 292.01
+      },
+      {
+        "date": "2026-12-17",
+        "close": 297.26
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-16",
-        "close": 56.84
-      },
       {
         "date": "2026-06-17",
         "close": 56.53
@@ -34802,14 +36025,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 44.665
+        "close": 44.78
+      },
+      {
+        "date": "2026-12-17",
+        "close": 45.245
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-16",
-        "close": 1090.67
-      },
       {
         "date": "2026-06-17",
         "close": 1099.14
@@ -35316,14 +36539,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 790.39
+        "close": 792.94
+      },
+      {
+        "date": "2026-12-17",
+        "close": 811.33
       }
     ],
     "V": [
-      {
-        "date": "2026-06-16",
-        "close": 333.12
-      },
       {
         "date": "2026-06-17",
         "close": 330.38
@@ -35830,14 +37053,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 420.23
+        "close": 418.96
+      },
+      {
+        "date": "2026-12-17",
+        "close": 421.71
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-16",
-        "close": 501.33
-      },
       {
         "date": "2026-06-17",
         "close": 492.99
@@ -36344,14 +37567,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 644.02
+        "close": 642.64
+      },
+      {
+        "date": "2026-12-17",
+        "close": 645.115
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-16",
-        "close": 494.95
-      },
       {
         "date": "2026-06-17",
         "close": 491.28
@@ -36858,14 +38081,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 557.33
+        "close": 558.17
+      },
+      {
+        "date": "2026-12-17",
+        "close": 559.65
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-16",
-        "close": 407.65
-      },
       {
         "date": "2026-06-17",
         "close": 399.53
@@ -37372,14 +38595,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 341.23
+        "close": 338.88
+      },
+      {
+        "date": "2026-12-17",
+        "close": 343.725
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-16",
-        "close": 235.18
-      },
       {
         "date": "2026-06-17",
         "close": 234.2
@@ -37886,14 +39109,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 256.05
+        "close": 253.5
+      },
+      {
+        "date": "2026-12-17",
+        "close": 250.885
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-16",
-        "close": 1122.5
-      },
       {
         "date": "2026-06-17",
         "close": 1112.0
@@ -38400,14 +39623,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 1336.255
+        "close": 1331.11
+      },
+      {
+        "date": "2026-12-17",
+        "close": 1320.79
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-16",
-        "close": 222.47
-      },
       {
         "date": "2026-06-17",
         "close": 221.23
@@ -38914,14 +40137,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 286.74
+        "close": 284.5
+      },
+      {
+        "date": "2026-12-17",
+        "close": 281.685
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-16",
-        "close": 115.17
-      },
       {
         "date": "2026-06-17",
         "close": 115.44
@@ -39428,14 +40651,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 135.065
+        "close": 134.27
+      },
+      {
+        "date": "2026-12-17",
+        "close": 136.6886
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-16",
-        "close": 26.04
-      },
       {
         "date": "2026-06-17",
         "close": 25.92
@@ -39942,14 +41165,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 25.6531
+        "close": 25.5
+      },
+      {
+        "date": "2026-12-17",
+        "close": 25.645
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-16",
-        "close": 141.86
-      },
       {
         "date": "2026-06-17",
         "close": 140.74
@@ -40456,14 +41679,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 147.07
+        "close": 146.9
+      },
+      {
+        "date": "2026-12-17",
+        "close": 149.32
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-16",
-        "close": 180.11
-      },
       {
         "date": "2026-06-17",
         "close": 177.58
@@ -40970,14 +42193,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 192.78
+        "close": 192.81
+      },
+      {
+        "date": "2026-12-17",
+        "close": 196.11
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-16",
-        "close": 111.34
-      },
       {
         "date": "2026-06-17",
         "close": 111.21
@@ -41484,14 +42707,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 123.49
+        "close": 123.54
+      },
+      {
+        "date": "2026-12-17",
+        "close": 125.91
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-16",
-        "close": 53.07
-      },
       {
         "date": "2026-06-17",
         "close": 50.33
@@ -41998,14 +43221,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 42.155
+        "close": 41.9
+      },
+      {
+        "date": "2026-12-17",
+        "close": 43.1751
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-16",
-        "close": 945.46
-      },
       {
         "date": "2026-06-17",
         "close": 955.92
@@ -42512,14 +43735,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 543.125
+        "close": 544.63
+      },
+      {
+        "date": "2026-12-17",
+        "close": 562.74
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-16",
-        "close": 351.73
-      },
       {
         "date": "2026-06-17",
         "close": 357.03
@@ -43026,14 +44249,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 323.355
+        "close": 320.2
+      },
+      {
+        "date": "2026-12-17",
+        "close": 326.285
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-16",
-        "close": 240.6817
-      },
       {
         "date": "2026-06-17",
         "close": 239.7588
@@ -43540,14 +44763,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 216.63
+        "close": 215.94
+      },
+      {
+        "date": "2026-12-17",
+        "close": 219.205
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-16",
-        "close": 227.49
-      },
       {
         "date": "2026-06-17",
         "close": 225.63
@@ -44054,14 +45277,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 149.5
+        "close": 150.52
+      },
+      {
+        "date": "2026-12-17",
+        "close": 152.41
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-16",
-        "close": 86.23
-      },
       {
         "date": "2026-06-17",
         "close": 85.73
@@ -44568,14 +45791,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 79.92
+        "close": 80.09
+      },
+      {
+        "date": "2026-12-17",
+        "close": 80.87
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-16",
-        "close": 126.06
-      },
       {
         "date": "2026-06-17",
         "close": 123.73
@@ -45082,14 +46305,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 124.265
+        "close": 123.92
+      },
+      {
+        "date": "2026-12-17",
+        "close": 124.44
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-16",
-        "close": 518.17
-      },
       {
         "date": "2026-06-17",
         "close": 515.85
@@ -45596,14 +46819,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 491.07
+        "close": 487.91
+      },
+      {
+        "date": "2026-12-17",
+        "close": 492.3
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-16",
-        "close": 70.15
-      },
       {
         "date": "2026-06-17",
         "close": 69.06
@@ -46110,14 +47333,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 48.355
+        "close": 48.11
+      },
+      {
+        "date": "2026-12-17",
+        "close": 49.78
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-16",
-        "close": 184.47
-      },
       {
         "date": "2026-06-17",
         "close": 181.09
@@ -46624,14 +47847,14 @@
       },
       {
         "date": "2026-12-16",
-        "close": 195.9291
+        "close": 195.61
+      },
+      {
+        "date": "2026-12-17",
+        "close": 195.305
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-16",
-        "close": 146.12
-      },
       {
         "date": "2026-06-17",
         "close": 140.94
@@ -47138,7 +48361,11 @@
       },
       {
         "date": "2026-12-16",
-        "close": 125.345
+        "close": 125.66
+      },
+      {
+        "date": "2026-12-17",
+        "close": 128.26
       }
     ]
   }
