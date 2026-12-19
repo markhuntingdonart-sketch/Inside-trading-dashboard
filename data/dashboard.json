@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:09:43.586335+00:00",
+  "updated_at": "2026-12-19T14:21:43.991383+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -13997,30 +13997,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0001065280-26-000269-1",
-      "ticker": "NFLX",
-      "insider": "BARTON RICHARD N",
-      "role": "Director",
-      "side": "sell",
-      "shares": 720.0,
-      "price_per_share": 77.6,
-      "value": 55872.0,
-      "transaction_date": "2026-09-08",
-      "filed_at": "2026-09-09",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000269/wk-form4_1788984509.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Transaction made pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on 5/4/2026."
-        },
-        {
-          "id": "F2",
-          "text": "This total amount corrects an administrative error in the total amount reported in a previous filing filed on August 6, 2026, which did not reflect a ten-for-one forward split of the Issuer's common stock effective after market close on November 14, 2025. No reportable transaction was omitted in the prior filing."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0001628280-26-080171-6",
       "ticker": "DIS",
       "insider": "Coleman Sonia L",
@@ -15695,26 +15671,6 @@
       "plan_10b5_1": false
     },
     {
-      "id": "0001104659-26-106432-1",
-      "ticker": "TSLA",
-      "insider": "Taneja Vaibhav",
-      "role": "Chief Financial Officer, Officer",
-      "side": "sell",
-      "shares": 2605.75,
-      "price_per_share": 360.134,
-      "value": 938419.17,
-      "transaction_date": "2026-09-08",
-      "filed_at": "2026-09-09",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926106432/tm2625055d1_4seq1.xml",
-      "footnotes": [
-        {
-          "id": "F2",
-          "text": "PURSUANT TO THE ISSUER'S EQUITY PLAN AND POLICIES, THESE SHARES OF COMMON STOCK WERE AUTOMATICALLY WITHHELD AND SOLD BY THE ISSUER TO SATISFY THE REPORTING PERSON'S TAX WITHHOLDING OBLIGATIONS RELATED TO THE VESTING OF RESTRICTED STOCK UNITS REPORTED HEREIN."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
       "id": "0000354950-26-000192-1",
       "ticker": "HD",
       "insider": "Campbell Ann Marie",
@@ -15914,6 +15870,54 @@
         {
           "id": "F3",
           "text": "Includes shares acquired pursuant to NIKE, Inc.'s Employee Stock Purchase Plan."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001992808-26-000032-0",
+      "ticker": "WMT",
+      "insider": "Nicholas Christopher James",
+      "role": "Executive Vice President, Officer",
+      "side": "sell",
+      "shares": 2900.0,
+      "price_per_share": 118.5703,
+      "value": 343853.87,
+      "transaction_date": "2026-12-17",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/wk-form4_1797632477.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person on December 24, 2025 during an open trading window and disclosed by the Issuer on Form 8-K on December 29, 2025."
+        },
+        {
+          "id": "F2",
+          "text": "This sale was executed in multiple trades at prices ranging from $118.3450 to $118.9350, inclusive. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares and prices at which the transaction was effected."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
+      "id": "0001696737-26-000024-0",
+      "ticker": "WMT",
+      "insider": "Furner John R.",
+      "role": "President & CEO, Officer, Director",
+      "side": "sell",
+      "shares": 13125.0,
+      "price_per_share": 118.5656,
+      "value": 1556173.5,
+      "transaction_date": "2026-12-17",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000169673726000024/wk-form4_1797632469.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person on May 29, 2026 during an open trading window and disclosed by the Issuer on Form 10-Q on August 28, 2026."
+        },
+        {
+          "id": "F2",
+          "text": "This sale was executed in multiple trades at prices ranging from $118.3200 to $118.9800, inclusive. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares and prices at which the transaction was effected."
         }
       ],
       "plan_10b5_1": true
@@ -20358,6 +20362,150 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001193125-26-503585-0",
+      "ticker": "BRK-B",
+      "insider": "BERKSHIRE HATHAWAY INC",
+      "role": "Other",
+      "side": "buy",
+      "shares": 740290.0,
+      "price_per_share": 79.3953,
+      "value": 58775546.64,
+      "transaction_date": "2026-12-16",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $79.0800 to $80.0500. The Reporting Person undertakes to provide Delta Air Lines, Inc., any security holder of Delta Air Lines, Inc., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set foot in footnote 1 to this Form 4."
+        },
+        {
+          "id": "F2",
+          "text": "The reported securities are owned by National Indemnity Company, a subsidiary of Berkshire Hathaway Inc. (\"Berkshire\"). As Berkshire is in the chain of ownership of this subsidiary, it may be deemed presently to both beneficially own and have a pecuniary interest in all shares of Common Stock presently owned by the subsidiary."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-503585-1",
+      "ticker": "BRK-B",
+      "insider": "BERKSHIRE HATHAWAY INC",
+      "role": "Other",
+      "side": "buy",
+      "shares": 288396.0,
+      "price_per_share": 79.3968,
+      "value": 22897719.53,
+      "transaction_date": "2026-12-17",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F3",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $78.7700 to $79.7650. The Reporting Person undertakes to provide Delta Air Lines, Inc., any security holder of Delta Air Lines, Inc., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set foot in footnote 3 to this Form 4."
+        },
+        {
+          "id": "F2",
+          "text": "The reported securities are owned by National Indemnity Company, a subsidiary of Berkshire Hathaway Inc. (\"Berkshire\"). As Berkshire is in the chain of ownership of this subsidiary, it may be deemed presently to both beneficially own and have a pecuniary interest in all shares of Common Stock presently owned by the subsidiary."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-503585-2",
+      "ticker": "BRK-B",
+      "insider": "BERKSHIRE HATHAWAY INC",
+      "role": "Other",
+      "side": "buy",
+      "shares": 377258.0,
+      "price_per_share": 79.9921,
+      "value": 30177659.66,
+      "transaction_date": "2026-12-17",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F4",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $79.7700 to $80.1500. The Reporting Person undertakes to provide Delta Air Lines, Inc., any security holder of Delta Air Lines, Inc., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set foot in footnote 4 to this Form 4."
+        },
+        {
+          "id": "F2",
+          "text": "The reported securities are owned by National Indemnity Company, a subsidiary of Berkshire Hathaway Inc. (\"Berkshire\"). As Berkshire is in the chain of ownership of this subsidiary, it may be deemed presently to both beneficially own and have a pecuniary interest in all shares of Common Stock presently owned by the subsidiary."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-503585-3",
+      "ticker": "BRK-B",
+      "insider": "BERKSHIRE HATHAWAY INC",
+      "role": "Other",
+      "side": "buy",
+      "shares": 174381.0,
+      "price_per_share": 80.2218,
+      "value": 13989157.71,
+      "transaction_date": "2026-12-18",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F5",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $79.7000 to $80.6950. The Reporting Person undertakes to provide Delta Air Lines, Inc., any security holder of Delta Air Lines, Inc., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set foot in footnote 5 to this Form 4."
+        },
+        {
+          "id": "F2",
+          "text": "The reported securities are owned by National Indemnity Company, a subsidiary of Berkshire Hathaway Inc. (\"Berkshire\"). As Berkshire is in the chain of ownership of this subsidiary, it may be deemed presently to both beneficially own and have a pecuniary interest in all shares of Common Stock presently owned by the subsidiary."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-503585-4",
+      "ticker": "BRK-B",
+      "insider": "BERKSHIRE HATHAWAY INC",
+      "role": "Other",
+      "side": "buy",
+      "shares": 1961061.0,
+      "price_per_share": 81.6324,
+      "value": 160086115.98,
+      "transaction_date": "2026-12-18",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F6",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $80.7000 to $81.6950. The Reporting Person undertakes to provide Delta Air Lines, Inc., any security holder of Delta Air Lines, Inc., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set foot in footnote 6 to this Form 4."
+        },
+        {
+          "id": "F2",
+          "text": "The reported securities are owned by National Indemnity Company, a subsidiary of Berkshire Hathaway Inc. (\"Berkshire\"). As Berkshire is in the chain of ownership of this subsidiary, it may be deemed presently to both beneficially own and have a pecuniary interest in all shares of Common Stock presently owned by the subsidiary."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
+      "id": "0001193125-26-503585-5",
+      "ticker": "BRK-B",
+      "insider": "BERKSHIRE HATHAWAY INC",
+      "role": "Other",
+      "side": "buy",
+      "shares": 274376.0,
+      "price_per_share": 81.9691,
+      "value": 22490353.78,
+      "transaction_date": "2026-12-18",
+      "filed_at": "2026-12-18",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/ownership.xml",
+      "footnotes": [
+        {
+          "id": "F7",
+          "text": "The price reported in Column 4 is a weighted average price. These shares were purchased in multiple transactions at prices ranging from $81.7000 to $82.2000. The Reporting Person undertakes to provide Delta Air Lines, Inc., any security holder of Delta Air Lines, Inc., or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares purchased at each separate price within the range set foot in footnote 7 to this Form 4."
+        },
+        {
+          "id": "F2",
+          "text": "The reported securities are owned by National Indemnity Company, a subsidiary of Berkshire Hathaway Inc. (\"Berkshire\"). As Berkshire is in the chain of ownership of this subsidiary, it may be deemed presently to both beneficially own and have a pecuniary interest in all shares of Common Stock presently owned by the subsidiary."
+        }
+      ],
+      "plan_10b5_1": null
+    },
+    {
       "id": "0001193125-26-463989-0",
       "ticker": "BRK-B",
       "insider": "O'Sullivan Michael J.",
@@ -22903,10 +23051,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-18",
-        "close": 298.01
-      },
-      {
         "date": "2026-06-22",
         "close": 297.01
       },
@@ -23412,14 +23556,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 331.48
+        "close": 337.76
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-18",
-        "close": 379.4
-      },
       {
         "date": "2026-06-22",
         "close": 367.34
@@ -23926,14 +24066,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 445.18
+        "close": 452.15
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-18",
-        "close": 210.69
-      },
       {
         "date": "2026-06-22",
         "close": 208.65
@@ -24440,14 +24576,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 135.3501
+        "close": 141.22
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-18",
-        "close": 537.37
-      },
       {
         "date": "2026-06-22",
         "close": 551.63
@@ -24954,14 +25086,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 493.26
+        "close": 512.84
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-18",
-        "close": 133.99
-      },
       {
         "date": "2026-06-22",
         "close": 140.94
@@ -25468,14 +25596,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 56.03
+        "close": 58.8
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-18",
-        "close": 411.35
-      },
       {
         "date": "2026-06-22",
         "close": 392.13
@@ -25982,14 +26106,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 383.705
+        "close": 391.05
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-18",
-        "close": 184.29
-      },
       {
         "date": "2026-06-22",
         "close": 175.07
@@ -26496,14 +26616,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 119.375
+        "close": 120.46
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-18",
-        "close": 151.78
-      },
       {
         "date": "2026-06-22",
         "close": 150.12
@@ -27010,14 +27126,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 159.0101
+        "close": 157.66
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-18",
-        "close": 195.16
-      },
       {
         "date": "2026-06-22",
         "close": 194.9
@@ -27524,14 +27636,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 204.065
+        "close": 205.09
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-18",
-        "close": 128.47
-      },
       {
         "date": "2026-06-22",
         "close": 119.5
@@ -28038,14 +28146,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 203.8091
+        "close": 204.26
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-18",
-        "close": 226.11
-      },
       {
         "date": "2026-06-22",
         "close": 221.9
@@ -28552,14 +28656,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 164.465
+        "close": 168.85
       }
     ],
     "META": [
-      {
-        "date": "2026-06-18",
-        "close": 577.22
-      },
       {
         "date": "2026-06-22",
         "close": 563.85
@@ -29066,14 +29166,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 712.495
+        "close": 712.46
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-18",
-        "close": 368.03
-      },
       {
         "date": "2026-06-22",
         "close": 349.68
@@ -29580,14 +29676,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 277.5182
+        "close": 282.49
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-18",
-        "close": 77.38
-      },
       {
         "date": "2026-06-22",
         "close": 72.88
@@ -30094,14 +30186,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 61.12
+        "close": 61.53
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-18",
-        "close": 103.89
-      },
       {
         "date": "2026-06-22",
         "close": 102.45
@@ -30608,14 +30696,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 128.17
+        "close": 129.12
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-18",
-        "close": 181.67
-      },
       {
         "date": "2026-06-22",
         "close": 180.06
@@ -31122,14 +31206,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 162.54
+        "close": 164.96
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-18",
-        "close": 244.39
-      },
       {
         "date": "2026-06-22",
         "close": 232.79
@@ -31636,14 +31716,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 262.335
+        "close": 264.38
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-18",
-        "close": 400.49
-      },
       {
         "date": "2026-06-22",
         "close": 405.05
@@ -32150,14 +32226,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 386.552
+        "close": 393.33
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-18",
-        "close": 334.28
-      },
       {
         "date": "2026-06-22",
         "close": 326.62
@@ -32664,14 +32736,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 332.43
+        "close": 332.2
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-18",
-        "close": 278.61
-      },
       {
         "date": "2026-06-22",
         "close": 270.1
@@ -33178,14 +33246,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 281.065
+        "close": 282.6
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-18",
-        "close": 45.2
-      },
       {
         "date": "2026-06-22",
         "close": 43.19
@@ -33692,14 +33756,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 32.445
+        "close": 31.75
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-18",
-        "close": 117.18
-      },
       {
         "date": "2026-06-22",
         "close": 117.18
@@ -34206,14 +34266,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 121.5
+        "close": 121.78
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-18",
-        "close": 951.45
-      },
       {
         "date": "2026-06-22",
         "close": 951.35
@@ -34720,14 +34776,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 1030.96
+        "close": 1041.02
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-18",
-        "close": 150.38
-      },
       {
         "date": "2026-06-22",
         "close": 147.68
@@ -35234,14 +35286,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 173.545
+        "close": 174.28
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-18",
-        "close": 79.39
-      },
       {
         "date": "2026-06-22",
         "close": 79.53
@@ -35748,14 +35796,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 93.2752
+        "close": 93.38
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-18",
-        "close": 325.22
-      },
       {
         "date": "2026-06-22",
         "close": 331.48
@@ -36262,14 +36306,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 303.32
+        "close": 304.23
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-18",
-        "close": 56.2
-      },
       {
         "date": "2026-06-22",
         "close": 57.37
@@ -36776,14 +36816,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 46.37
+        "close": 46.56
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-18",
-        "close": 1096.5601
-      },
       {
         "date": "2026-06-22",
         "close": 1106.37
@@ -37290,14 +37326,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 820.5
+        "close": 822.92
       }
     ],
     "V": [
-      {
-        "date": "2026-06-18",
-        "close": 327.24
-      },
       {
         "date": "2026-06-22",
         "close": 326.6
@@ -37804,14 +37836,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 429.74
+        "close": 428.21
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-18",
-        "close": 489.79
-      },
       {
         "date": "2026-06-22",
         "close": 484.09
@@ -38318,14 +38346,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 656.7725
+        "close": 654.8
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-18",
-        "close": 489.46
-      },
       {
         "date": "2026-06-22",
         "close": 488.69
@@ -38832,14 +38856,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 572.37
+        "close": 576.17
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-18",
-        "close": 400.96
-      },
       {
         "date": "2026-06-22",
         "close": 406.68
@@ -39346,14 +39366,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 349.9
+        "close": 347.28
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-18",
-        "close": 228.39
-      },
       {
         "date": "2026-06-22",
         "close": 231.29
@@ -39860,14 +39876,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 252.74
+        "close": 254.11
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-18",
-        "close": 1098.5699
-      },
       {
         "date": "2026-06-22",
         "close": 1102.08
@@ -40374,14 +40386,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 1297.7
+        "close": 1315.0
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-18",
-        "close": 216.49
-      },
       {
         "date": "2026-06-22",
         "close": 230.01
@@ -40888,14 +40896,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 285.4799
+        "close": 285.17
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-18",
-        "close": 113.87
-      },
       {
         "date": "2026-06-22",
         "close": 115.48
@@ -41402,14 +41406,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 136.53
+        "close": 136.02
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-18",
-        "close": 25.21
-      },
       {
         "date": "2026-06-22",
         "close": 25.08
@@ -41916,14 +41916,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 25.6376
+        "close": 25.79
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-18",
-        "close": 137.81
-      },
       {
         "date": "2026-06-22",
         "close": 138.47
@@ -42430,14 +42426,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 152.281
+        "close": 154.31
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-18",
-        "close": 173.63
-      },
       {
         "date": "2026-06-22",
         "close": 175.06
@@ -42944,14 +42936,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 198.68
+        "close": 200.57
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-18",
-        "close": 107.74
-      },
       {
         "date": "2026-06-22",
         "close": 109.7
@@ -43458,14 +43446,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 128.69
+        "close": 129.81
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-18",
-        "close": 48.09
-      },
       {
         "date": "2026-06-22",
         "close": 47.95
@@ -43972,14 +43956,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 44.085
+        "close": 44.82
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-18",
-        "close": 985.82
-      },
       {
         "date": "2026-06-22",
         "close": 1022.28
@@ -44486,14 +44466,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 569.665
+        "close": 571.11
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-18",
-        "close": 357.64
-      },
       {
         "date": "2026-06-22",
         "close": 355.12
@@ -45000,14 +44976,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 333.01
+        "close": 339.44
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-18",
-        "close": 240.1783
-      },
       {
         "date": "2026-06-22",
         "close": 239.2344
@@ -45514,14 +45486,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 222.6371
+        "close": 227.5
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-18",
-        "close": 222.72
-      },
       {
         "date": "2026-06-22",
         "close": 220.83
@@ -46028,14 +45996,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 153.95
+        "close": 156.34
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-18",
-        "close": 86.75
-      },
       {
         "date": "2026-06-22",
         "close": 86.08
@@ -46542,14 +46506,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 81.95
+        "close": 82.24
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-18",
-        "close": 123.86
-      },
       {
         "date": "2026-06-22",
         "close": 123.52
@@ -47056,14 +47016,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 125.49
+        "close": 125.48
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-18",
-        "close": 512.15
-      },
       {
         "date": "2026-06-22",
         "close": 516.71
@@ -47570,14 +47526,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 493.75
+        "close": 494.15
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-18",
-        "close": 68.68
-      },
       {
         "date": "2026-06-22",
         "close": 69.21
@@ -48084,14 +48036,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 50.045
+        "close": 50.89
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-18",
-        "close": 176.05
-      },
       {
         "date": "2026-06-22",
         "close": 176.43
@@ -48598,14 +48546,10 @@
       },
       {
         "date": "2026-12-18",
-        "close": 199.06
+        "close": 198.26
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-18",
-        "close": 140.54
-      },
       {
         "date": "2026-06-22",
         "close": 143.83
@@ -49112,7 +49056,7 @@
       },
       {
         "date": "2026-12-18",
-        "close": 129.58
+        "close": 128.86
       }
     ]
   }
