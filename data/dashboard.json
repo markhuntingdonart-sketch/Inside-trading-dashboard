@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:44:25.810950+00:00",
+  "updated_at": "2026-12-21T18:02:17.494343+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -10511,218 +10511,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0000804328-26-000094-0",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 32.0,
-      "price_per_share": 177.6169,
-      "value": 5683.74,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F2",
-          "text": "The sale prices for this transaction ranged from $177.3150 to $178.1200. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-1",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 36.0,
-      "price_per_share": 178.6308,
-      "value": 6430.71,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F3",
-          "text": "The sale prices for this transaction ranged from $178.4400 to $179.0125. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-2",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 48.0,
-      "price_per_share": 179.7613,
-      "value": 8628.54,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F4",
-          "text": "The sale prices for this transaction ranged from $179.4675 to $180.2200. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-3",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 82.0,
-      "price_per_share": 180.8706,
-      "value": 14831.39,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F5",
-          "text": "The sale prices for this transaction ranged from $180.4400 to $181.2800. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-4",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 696.0,
-      "price_per_share": 181.8905,
-      "value": 126595.79,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F6",
-          "text": "The sale prices for this transaction ranged from $181.3550 to $182.3100. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-5",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 508.0,
-      "price_per_share": 182.6937,
-      "value": 92808.4,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F7",
-          "text": "The sale prices for this transaction ranged from $182.3525 to $183.2100. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-6",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 739.0,
-      "price_per_share": 183.8443,
-      "value": 135860.94,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F8",
-          "text": "The sale prices for this transaction ranged from $183.3800 to $184.2450. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-7",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 347.0,
-      "price_per_share": 184.6275,
-      "value": 64065.74,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        },
-        {
-          "id": "F9",
-          "text": "The sale prices for this transaction ranged from $184.3150 to $185.2100. The filer hereby agrees to provide, upon request, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000804328-26-000094-8",
-      "ticker": "QCOM",
-      "insider": "Palkhiwala Akash J.",
-      "role": "EVP, CFO & COO, Officer",
-      "side": "sell",
-      "shares": 12.0,
-      "price_per_share": 185.315,
-      "value": 2223.78,
-      "transaction_date": "2026-09-11",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000094/edgardoc.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This transaction was made pursuant to a Rule 10b5-1 trading plan adopted on December 8, 2025."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0000950103-26-019375-0",
       "ticker": "META",
       "insider": "Olivan Javier",
@@ -13151,62 +12939,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0000950103-26-013860-0",
-      "ticker": "META",
-      "insider": "Cox Christopher K",
-      "role": "Chief Product Officer, Officer",
-      "side": "sell",
-      "shares": 18578.0,
-      "price_per_share": 650.2121,
-      "value": 12079640.39,
-      "transaction_date": "2026-09-09",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326013860/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sales reported were effected pursuant to the Rule 10b5-1 trading plan adopted by the reporting person on May 19, 2026."
-        },
-        {
-          "id": "F2",
-          "text": "The reported price in Column 4 is a weighted average price. These shares were sold in multiple transactions at prices ranging from $650.00 to $650.93 per share. The holder undertakes to provide to the issuer, any security holder of the issuer, or the staff of the Securities and Exchange Commission, upon written request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held of record by Christopher K. Cox, Trustee of The Christopher K. Cox Revocable Trust."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000950103-26-013860-1",
-      "ticker": "META",
-      "insider": "Cox Christopher K",
-      "role": "Chief Product Officer, Officer",
-      "side": "sell",
-      "shares": 1422.0,
-      "price_per_share": 651.1496,
-      "value": 925934.73,
-      "transaction_date": "2026-09-09",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326013860/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sales reported were effected pursuant to the Rule 10b5-1 trading plan adopted by the reporting person on May 19, 2026."
-        },
-        {
-          "id": "F4",
-          "text": "The reported price in Column 4 is a weighted average price. These shares were sold in multiple transactions at prices ranging from $651.015 to $651.26 per share. The holder undertakes to provide to the issuer, any security holder of the issuer, or the staff of the Securities and Exchange Commission, upon written request, full information regarding the number of shares sold at each separate price within the range set forth in this footnote."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held of record by Christopher K. Cox, Trustee of The Christopher K. Cox Revocable Trust."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0001193125-26-485640-0",
       "ticker": "GOOGL",
       "insider": "ARNOLD FRANCES",
@@ -15155,21 +14887,6 @@
           "text": "The price reported in Column 4 is a weighted average price. The shares were sold in multiple transactions at prices ranging from $338.44 to $338.66, inclusive. The reporting person undertakes to provide to the Company, any security holder of the Company, or the staff of the SEC, upon request, full information regarding the number of shares sold at each separate price within the ranges set forth in this footnote."
         }
       ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0000354950-26-000165-0",
-      "ticker": "HD",
-      "insider": "Scardino Kimberly R",
-      "role": "SVP-Finance, CAO & Controller, Officer",
-      "side": "sell",
-      "shares": 675.0,
-      "price_per_share": 305.95,
-      "value": 206516.25,
-      "transaction_date": "2026-09-10",
-      "filed_at": "2026-09-11",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/354950/000035495026000165/wk-form4_1789158867.xml",
-      "footnotes": [],
       "plan_10b5_1": false
     },
     {
@@ -22850,6 +22567,10 @@
       {
         "date": "2026-12-18",
         "close": 337.76
+      },
+      {
+        "date": "2026-12-21",
+        "close": 340.932
       }
     ],
     "MSFT": [
@@ -23360,6 +23081,10 @@
       {
         "date": "2026-12-18",
         "close": 452.15
+      },
+      {
+        "date": "2026-12-21",
+        "close": 461.805
       }
     ],
     "NVDA": [
@@ -23870,6 +23595,10 @@
       {
         "date": "2026-12-18",
         "close": 141.22
+      },
+      {
+        "date": "2026-12-21",
+        "close": 142.215
       }
     ],
     "AMD": [
@@ -24380,6 +24109,10 @@
       {
         "date": "2026-12-18",
         "close": 512.84
+      },
+      {
+        "date": "2026-12-21",
+        "close": 498.45
       }
     ],
     "INTC": [
@@ -24890,6 +24623,10 @@
       {
         "date": "2026-12-18",
         "close": 58.8
+      },
+      {
+        "date": "2026-12-21",
+        "close": 58.255
       }
     ],
     "AVGO": [
@@ -25400,6 +25137,10 @@
       {
         "date": "2026-12-18",
         "close": 391.05
+      },
+      {
+        "date": "2026-12-21",
+        "close": 393.44
       }
     ],
     "ORCL": [
@@ -25910,6 +25651,10 @@
       {
         "date": "2026-12-18",
         "close": 120.46
+      },
+      {
+        "date": "2026-12-21",
+        "close": 121.95
       }
     ],
     "CRM": [
@@ -26420,6 +26165,10 @@
       {
         "date": "2026-12-18",
         "close": 157.66
+      },
+      {
+        "date": "2026-12-21",
+        "close": 155.81
       }
     ],
     "ADBE": [
@@ -26930,6 +26679,10 @@
       {
         "date": "2026-12-18",
         "close": 205.09
+      },
+      {
+        "date": "2026-12-21",
+        "close": 203.75
       }
     ],
     "PLTR": [
@@ -27440,6 +27193,10 @@
       {
         "date": "2026-12-18",
         "close": 204.26
+      },
+      {
+        "date": "2026-12-21",
+        "close": 208.52
       }
     ],
     "QCOM": [
@@ -27950,6 +27707,10 @@
       {
         "date": "2026-12-18",
         "close": 168.85
+      },
+      {
+        "date": "2026-12-21",
+        "close": 163.54
       }
     ],
     "META": [
@@ -28460,6 +28221,10 @@
       {
         "date": "2026-12-18",
         "close": 712.46
+      },
+      {
+        "date": "2026-12-21",
+        "close": 725.26
       }
     ],
     "GOOGL": [
@@ -28970,6 +28735,10 @@
       {
         "date": "2026-12-18",
         "close": 282.49
+      },
+      {
+        "date": "2026-12-21",
+        "close": 290.68
       }
     ],
     "NFLX": [
@@ -29480,6 +29249,10 @@
       {
         "date": "2026-12-18",
         "close": 61.53
+      },
+      {
+        "date": "2026-12-21",
+        "close": 62.77
       }
     ],
     "DIS": [
@@ -29990,6 +29763,10 @@
       {
         "date": "2026-12-18",
         "close": 129.12
+      },
+      {
+        "date": "2026-12-21",
+        "close": 130.705
       }
     ],
     "TMUS": [
@@ -30500,6 +30277,10 @@
       {
         "date": "2026-12-18",
         "close": 164.96
+      },
+      {
+        "date": "2026-12-21",
+        "close": 168.9
       }
     ],
     "AMZN": [
@@ -31010,6 +30791,10 @@
       {
         "date": "2026-12-18",
         "close": 264.38
+      },
+      {
+        "date": "2026-12-21",
+        "close": 268.38
       }
     ],
     "TSLA": [
@@ -31520,6 +31305,10 @@
       {
         "date": "2026-12-18",
         "close": 393.33
+      },
+      {
+        "date": "2026-12-21",
+        "close": 395.055
       }
     ],
     "HD": [
@@ -32030,6 +31819,10 @@
       {
         "date": "2026-12-18",
         "close": 332.2
+      },
+      {
+        "date": "2026-12-21",
+        "close": 327.8801
       }
     ],
     "MCD": [
@@ -32540,6 +32333,10 @@
       {
         "date": "2026-12-18",
         "close": 282.6
+      },
+      {
+        "date": "2026-12-21",
+        "close": 280.72
       }
     ],
     "NKE": [
@@ -33050,6 +32847,10 @@
       {
         "date": "2026-12-18",
         "close": 31.75
+      },
+      {
+        "date": "2026-12-21",
+        "close": 32.1502
       }
     ],
     "WMT": [
@@ -33560,6 +33361,10 @@
       {
         "date": "2026-12-18",
         "close": 121.78
+      },
+      {
+        "date": "2026-12-21",
+        "close": 120.94
       }
     ],
     "COST": [
@@ -34070,6 +33875,10 @@
       {
         "date": "2026-12-18",
         "close": 1041.02
+      },
+      {
+        "date": "2026-12-21",
+        "close": 1028.89
       }
     ],
     "PG": [
@@ -34580,6 +34389,10 @@
       {
         "date": "2026-12-18",
         "close": 174.28
+      },
+      {
+        "date": "2026-12-21",
+        "close": 173.13
       }
     ],
     "KO": [
@@ -35090,6 +34903,10 @@
       {
         "date": "2026-12-18",
         "close": 93.38
+      },
+      {
+        "date": "2026-12-21",
+        "close": 92.62
       }
     ],
     "JPM": [
@@ -35600,6 +35417,10 @@
       {
         "date": "2026-12-18",
         "close": 304.23
+      },
+      {
+        "date": "2026-12-21",
+        "close": 306.06
       }
     ],
     "BAC": [
@@ -36110,6 +35931,10 @@
       {
         "date": "2026-12-18",
         "close": 46.56
+      },
+      {
+        "date": "2026-12-21",
+        "close": 46.995
       }
     ],
     "GS": [
@@ -36620,6 +36445,10 @@
       {
         "date": "2026-12-18",
         "close": 822.92
+      },
+      {
+        "date": "2026-12-21",
+        "close": 819.41
       }
     ],
     "V": [
@@ -37130,6 +36959,10 @@
       {
         "date": "2026-12-18",
         "close": 428.21
+      },
+      {
+        "date": "2026-12-21",
+        "close": 432.75
       }
     ],
     "MA": [
@@ -37640,6 +37473,10 @@
       {
         "date": "2026-12-18",
         "close": 654.8
+      },
+      {
+        "date": "2026-12-21",
+        "close": 659.5411
       }
     ],
     "BRK-B": [
@@ -38150,6 +37987,10 @@
       {
         "date": "2026-12-18",
         "close": 576.17
+      },
+      {
+        "date": "2026-12-21",
+        "close": 576.1702
       }
     ],
     "UNH": [
@@ -38660,6 +38501,10 @@
       {
         "date": "2026-12-18",
         "close": 347.28
+      },
+      {
+        "date": "2026-12-21",
+        "close": 348.105
       }
     ],
     "JNJ": [
@@ -39170,6 +39015,10 @@
       {
         "date": "2026-12-18",
         "close": 254.11
+      },
+      {
+        "date": "2026-12-21",
+        "close": 254.015
       }
     ],
     "LLY": [
@@ -39680,6 +39529,10 @@
       {
         "date": "2026-12-18",
         "close": 1315.0
+      },
+      {
+        "date": "2026-12-21",
+        "close": 1302.5
       }
     ],
     "ABBV": [
@@ -40190,6 +40043,10 @@
       {
         "date": "2026-12-18",
         "close": 285.17
+      },
+      {
+        "date": "2026-12-21",
+        "close": 286.065
       }
     ],
     "MRK": [
@@ -40700,6 +40557,10 @@
       {
         "date": "2026-12-18",
         "close": 136.02
+      },
+      {
+        "date": "2026-12-21",
+        "close": 136.025
       }
     ],
     "PFE": [
@@ -41210,6 +41071,10 @@
       {
         "date": "2026-12-18",
         "close": 25.79
+      },
+      {
+        "date": "2026-12-21",
+        "close": 26.0
       }
     ],
     "XOM": [
@@ -41720,6 +41585,10 @@
       {
         "date": "2026-12-18",
         "close": 154.31
+      },
+      {
+        "date": "2026-12-21",
+        "close": 155.565
       }
     ],
     "CVX": [
@@ -42230,6 +42099,10 @@
       {
         "date": "2026-12-18",
         "close": 200.57
+      },
+      {
+        "date": "2026-12-21",
+        "close": 203.47
       }
     ],
     "COP": [
@@ -42740,6 +42613,10 @@
       {
         "date": "2026-12-18",
         "close": 129.81
+      },
+      {
+        "date": "2026-12-21",
+        "close": 131.6
       }
     ],
     "SLB": [
@@ -43250,6 +43127,10 @@
       {
         "date": "2026-12-18",
         "close": 44.82
+      },
+      {
+        "date": "2026-12-21",
+        "close": 45.84
       }
     ],
     "CAT": [
@@ -43760,6 +43641,10 @@
       {
         "date": "2026-12-18",
         "close": 571.11
+      },
+      {
+        "date": "2026-12-21",
+        "close": 577.715
       }
     ],
     "GE": [
@@ -44270,6 +44155,10 @@
       {
         "date": "2026-12-18",
         "close": 339.44
+      },
+      {
+        "date": "2026-12-21",
+        "close": 347.59
       }
     ],
     "HON": [
@@ -44780,6 +44669,10 @@
       {
         "date": "2026-12-18",
         "close": 227.5
+      },
+      {
+        "date": "2026-12-21",
+        "close": 228.86
       }
     ],
     "BA": [
@@ -45290,6 +45183,10 @@
       {
         "date": "2026-12-18",
         "close": 156.34
+      },
+      {
+        "date": "2026-12-21",
+        "close": 160.0
       }
     ],
     "NEE": [
@@ -45800,6 +45697,10 @@
       {
         "date": "2026-12-18",
         "close": 82.24
+      },
+      {
+        "date": "2026-12-21",
+        "close": 82.4013
       }
     ],
     "DUK": [
@@ -46310,6 +46211,10 @@
       {
         "date": "2026-12-18",
         "close": 125.48
+      },
+      {
+        "date": "2026-12-21",
+        "close": 125.305
       }
     ],
     "LIN": [
@@ -46820,6 +46725,10 @@
       {
         "date": "2026-12-18",
         "close": 494.15
+      },
+      {
+        "date": "2026-12-21",
+        "close": 498.12
       }
     ],
     "FCX": [
@@ -47330,6 +47239,10 @@
       {
         "date": "2026-12-18",
         "close": 50.89
+      },
+      {
+        "date": "2026-12-21",
+        "close": 51.345
       }
     ],
     "AMT": [
@@ -47840,6 +47753,10 @@
       {
         "date": "2026-12-18",
         "close": 198.26
+      },
+      {
+        "date": "2026-12-21",
+        "close": 198.85
       }
     ],
     "PLD": [
@@ -48350,6 +48267,10 @@
       {
         "date": "2026-12-18",
         "close": 128.86
+      },
+      {
+        "date": "2026-12-21",
+        "close": 129.44
       }
     ]
   }
