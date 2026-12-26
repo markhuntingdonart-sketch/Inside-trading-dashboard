@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:52:10.913606+00:00",
+  "updated_at": "2026-12-26T15:03:17.152529+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -12633,122 +12633,6 @@
         {
           "id": "F3",
           "text": "Shares held of record by Christopher K. Cox, Trustee of The Christopher K. Cox Revocable Trust."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000950103-26-014061-0",
-      "ticker": "META",
-      "insider": "Olivan Javier",
-      "role": "Chief Operating Officer, Officer",
-      "side": "sell",
-      "shares": 946.0,
-      "price_per_share": 657.73,
-      "value": 622212.58,
-      "transaction_date": "2026-09-14",
-      "filed_at": "2026-09-16",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326014061/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000950103-26-014061-1",
-      "ticker": "META",
-      "insider": "Olivan Javier",
-      "role": "Chief Operating Officer, Officer",
-      "side": "sell",
-      "shares": 82.0,
-      "price_per_share": 657.73,
-      "value": 53933.86,
-      "transaction_date": "2026-09-14",
-      "filed_at": "2026-09-16",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326014061/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
-        },
-        {
-          "id": "F2",
-          "text": "Shares held of record by the reporting person, manager of Olivan D LLC."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000950103-26-014061-2",
-      "ticker": "META",
-      "insider": "Olivan Javier",
-      "role": "Chief Operating Officer, Officer",
-      "side": "sell",
-      "shares": 57.0,
-      "price_per_share": 657.73,
-      "value": 37490.61,
-      "transaction_date": "2026-09-14",
-      "filed_at": "2026-09-16",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326014061/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held of record by the reporting person and his spouse, managers of Olivan Reinhold D LLC."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000950103-26-014061-3",
-      "ticker": "META",
-      "insider": "Olivan Javier",
-      "role": "Chief Operating Officer, Officer",
-      "side": "sell",
-      "shares": 82.0,
-      "price_per_share": 657.73,
-      "value": 53933.86,
-      "transaction_date": "2026-09-14",
-      "filed_at": "2026-09-16",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326014061/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
-        },
-        {
-          "id": "F4",
-          "text": "Shares held of record by the reporting person's spouse, manager of Reinhold D LLC."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0000950103-26-014061-4",
-      "ticker": "META",
-      "insider": "Olivan Javier",
-      "role": "Chief Operating Officer, Officer",
-      "side": "sell",
-      "shares": 408.0,
-      "price_per_share": 657.73,
-      "value": 268353.84,
-      "transaction_date": "2026-09-14",
-      "filed_at": "2026-09-16",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1326801/000095010326014061/ownership.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale reported was effected pursuant to a Rule 10b5-1 trading plan adopted by the reporting person on November 17, 2025."
-        },
-        {
-          "id": "F5",
-          "text": "Shares held of record by the reporting person and his spouse, Co-Trustees of the Olivan Reinhold Family Revocable Trust u/a/d 10/16/12."
         }
       ],
       "plan_10b5_1": true
