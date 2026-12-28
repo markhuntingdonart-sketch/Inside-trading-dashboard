@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:29:49.218109+00:00",
+  "updated_at": "2026-12-28T19:13:51.028660+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -1700,78 +1700,6 @@
         }
       ],
       "plan_10b5_1": false
-    },
-    {
-      "id": "0001588670-26-000014-1",
-      "ticker": "NVDA",
-      "insider": "Kress Colette",
-      "role": "EVP & Chief Financial Officer, Officer",
-      "side": "sell",
-      "shares": 4681.0,
-      "price_per_share": 218.0144,
-      "value": 1020525.41,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000014/wk-form4_1789765959.xml",
-      "footnotes": [
-        {
-          "id": "F3",
-          "text": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on June 16, 2026."
-        },
-        {
-          "id": "F4",
-          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $217.42 to $218.40. The Reporting Person will provide upon request, to the Securities and Exchange Commission (the \"SEC\"), the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001588670-26-000014-2",
-      "ticker": "NVDA",
-      "insider": "Kress Colette",
-      "role": "EVP & Chief Financial Officer, Officer",
-      "side": "sell",
-      "shares": 20369.0,
-      "price_per_share": 219.0172,
-      "value": 4461161.35,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000014/wk-form4_1789765959.xml",
-      "footnotes": [
-        {
-          "id": "F3",
-          "text": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on June 16, 2026."
-        },
-        {
-          "id": "F5",
-          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $218.42 to $219.415. The Reporting Person will provide upon request, to the SEC, the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001588670-26-000014-3",
-      "ticker": "NVDA",
-      "insider": "Kress Colette",
-      "role": "EVP & Chief Financial Officer, Officer",
-      "side": "sell",
-      "shares": 9868.0,
-      "price_per_share": 219.5932,
-      "value": 2166945.7,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000158867026000014/wk-form4_1789765959.xml",
-      "footnotes": [
-        {
-          "id": "F3",
-          "text": "The reported transaction was effected pursuant to a Rule 10b5-1 trading plan adopted by the Reporting Person on June 16, 2026."
-        },
-        {
-          "id": "F6",
-          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $219.42 to $219.865. The Reporting Person will provide upon request, to the SEC, the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
-        }
-      ],
-      "plan_10b5_1": true
     },
     {
       "id": "0000002488-26-000231-0",
@@ -5022,342 +4950,6 @@
         {
           "id": "F12",
           "text": "This transaction was executed in multiple trades at prices ranging from $201.33 to $201.675. The price reported above reflects the weighted average sales price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-0",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 8358.0,
-      "price_per_share": 250.2245,
-      "value": 2091376.37,
-      "transaction_date": "2026-09-16",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F2",
-          "text": "This transaction was executed in multiple trades at prices ranging from $249.53 to $250.52. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-1",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 33001.0,
-      "price_per_share": 251.0333,
-      "value": 8284349.93,
-      "transaction_date": "2026-09-16",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F4",
-          "text": "This transaction was executed in multiple trades at prices ranging from $250.53 to $251.525. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-2",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 20716.0,
-      "price_per_share": 252.0287,
-      "value": 5221026.55,
-      "transaction_date": "2026-09-16",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F5",
-          "text": "This transaction was executed in multiple trades at prices ranging from $251.53 to $252.52. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-3",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 11495.0,
-      "price_per_share": 253.0598,
-      "value": 2908922.4,
-      "transaction_date": "2026-09-16",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F6",
-          "text": "This transaction was executed in multiple trades at prices ranging from $252.555 to $253.53. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-4",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 930.0,
-      "price_per_share": 253.6366,
-      "value": 235882.04,
-      "transaction_date": "2026-09-16",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F7",
-          "text": "This transaction was executed in multiple trades at prices ranging from $253.57 to $253.74. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-5",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 1378.0,
-      "price_per_share": 246.0861,
-      "value": 339106.65,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F8",
-          "text": "This transaction was executed in multiple trades at prices ranging from $245.595 to $246.2986. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-6",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 3430.0,
-      "price_per_share": 247.3596,
-      "value": 848443.43,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F9",
-          "text": "This transaction was executed in multiple trades at prices ranging from $246.645 to $247.6443. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-7",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 7168.0,
-      "price_per_share": 248.1427,
-      "value": 1778686.87,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F10",
-          "text": "This transaction was executed in multiple trades at prices ranging from $247.645 to $248.64. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-8",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 10313.0,
-      "price_per_share": 249.1717,
-      "value": 2569707.74,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F11",
-          "text": "This transaction was executed in multiple trades at prices ranging from $248.65 to $249.64. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-9",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 17595.0,
-      "price_per_share": 250.1868,
-      "value": 4402036.75,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F12",
-          "text": "This transaction was executed in multiple trades at prices ranging from $249.672 to $250.67. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-10",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 9978.0,
-      "price_per_share": 251.0237,
-      "value": 2504714.48,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F13",
-          "text": "This transaction was executed in multiple trades at prices ranging from $250.68 to $251.59. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
-        },
-        {
-          "id": "F3",
-          "text": "Shares held by The Narayen Family Trust, dtd 11/30/00 of which reporting person is a trustee."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001224154-26-000003-11",
-      "ticker": "ADBE",
-      "insider": "NARAYEN SHANTANU",
-      "role": "Chair and CEO, Officer, Director",
-      "side": "sell",
-      "shares": 638.0,
-      "price_per_share": 251.7602,
-      "value": 160623.01,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/796343/000122415426000003/wk-form4_1789769889.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "The sale was primarily made for the reporting person's tax and estate planning purposes."
-        },
-        {
-          "id": "F14",
-          "text": "This transaction was executed in multiple trades at prices ranging from $251.72 to $251.81. The price reported above reflects the weighted average execution price. The reporting person hereby undertakes to provide upon request by the SEC staff, the issuer, or a security holder of the issuer, full information regarding the number of shares sold at each separate price within the range."
         },
         {
           "id": "F3",
@@ -14613,102 +14205,6 @@
       "plan_10b5_1": true
     },
     {
-      "id": "0001696737-26-000019-0",
-      "ticker": "WMT",
-      "insider": "Furner John R.",
-      "role": "President & CEO, Officer, Director",
-      "side": "sell",
-      "shares": 7080.0,
-      "price_per_share": 106.498,
-      "value": 754005.84,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000169673726000019/wk-form4_1789764067.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 10-Q on August 28, 2026."
-        },
-        {
-          "id": "F2",
-          "text": "This sale was executed in multiple trades at prices ranging from $106.17 to $106.635, inclusive. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001696737-26-000019-1",
-      "ticker": "WMT",
-      "insider": "Furner John R.",
-      "role": "President & CEO, Officer, Director",
-      "side": "sell",
-      "shares": 6045.0,
-      "price_per_share": 106.844,
-      "value": 645871.98,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000169673726000019/wk-form4_1789764067.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 10-Q on August 28, 2026."
-        },
-        {
-          "id": "F3",
-          "text": "This sale was executed in multiple trades at prices ranging from $106.64 to $107.52, inclusive. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001992808-26-000027-0",
-      "ticker": "WMT",
-      "insider": "Nicholas Christopher James",
-      "role": "Executive Vice President, Officer",
-      "side": "sell",
-      "shares": 1505.0,
-      "price_per_share": 106.4876,
-      "value": 160263.84,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000027/wk-form4_1789763762.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 8-K on December 29, 2025."
-        },
-        {
-          "id": "F2",
-          "text": "This sale was executed in multiple trades at prices ranging from $106.16 to $106.615, inclusive. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
-      "id": "0001992808-26-000027-1",
-      "ticker": "WMT",
-      "insider": "Nicholas Christopher James",
-      "role": "Executive Vice President, Officer",
-      "side": "sell",
-      "shares": 1395.0,
-      "price_per_share": 106.8258,
-      "value": 149021.99,
-      "transaction_date": "2026-09-17",
-      "filed_at": "2026-09-18",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000199280826000027/wk-form4_1789763762.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open trading window and disclosed by the Issuer on Form 8-K on December 29, 2025."
-        },
-        {
-          "id": "F3",
-          "text": "This sale was executed in multiple trades at prices ranging from $106.62 to $107.49, inclusive. The price reported above reflects the weighted average sale price. The Reporting Person undertakes to provide to the Issuer, any security holder of the Issuer, or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares and prices at which the transaction was effected."
-        }
-      ],
-      "plan_10b5_1": true
-    },
-    {
       "id": "0000909832-26-000197-0",
       "ticker": "COST",
       "insider": "Rubanenko Yoram",
@@ -21307,14 +20803,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-25",
-        "close": 275.15
-      },
-      {
-        "date": "2026-06-26",
-        "close": 283.78
-      },
-      {
         "date": "2026-06-29",
         "close": 281.74
       },
@@ -21817,17 +21305,13 @@
       {
         "date": "2026-12-24",
         "close": 345.67
+      },
+      {
+        "date": "2026-12-28",
+        "close": 344.28
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-25",
-        "close": 352.83
-      },
-      {
-        "date": "2026-06-26",
-        "close": 372.97
-      },
       {
         "date": "2026-06-29",
         "close": 368.57
@@ -22331,17 +21815,13 @@
       {
         "date": "2026-12-24",
         "close": 466.63
+      },
+      {
+        "date": "2026-12-28",
+        "close": 464.895
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-25",
-        "close": 195.74
-      },
-      {
-        "date": "2026-06-26",
-        "close": 192.53
-      },
       {
         "date": "2026-06-29",
         "close": 194.97
@@ -22845,17 +22325,13 @@
       {
         "date": "2026-12-24",
         "close": 141.83
+      },
+      {
+        "date": "2026-12-28",
+        "close": 140.665
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-25",
-        "close": 532.57
-      },
-      {
-        "date": "2026-06-26",
-        "close": 521.58
-      },
       {
         "date": "2026-06-29",
         "close": 539.49
@@ -23359,17 +22835,13 @@
       {
         "date": "2026-12-24",
         "close": 481.1
+      },
+      {
+        "date": "2026-12-28",
+        "close": 475.76
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-25",
-        "close": 132.87
-      },
-      {
-        "date": "2026-06-26",
-        "close": 128.32
-      },
       {
         "date": "2026-06-29",
         "close": 131.72
@@ -23873,17 +23345,13 @@
       {
         "date": "2026-12-24",
         "close": 57.07
+      },
+      {
+        "date": "2026-12-28",
+        "close": 57.59
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-25",
-        "close": 378.91
-      },
-      {
-        "date": "2026-06-26",
-        "close": 365.02
-      },
       {
         "date": "2026-06-29",
         "close": 372.45
@@ -24387,17 +23855,13 @@
       {
         "date": "2026-12-24",
         "close": 398.38
+      },
+      {
+        "date": "2026-12-28",
+        "close": 400.05
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-25",
-        "close": 152.46
-      },
-      {
-        "date": "2026-06-26",
-        "close": 148.53
-      },
       {
         "date": "2026-06-29",
         "close": 147.76
@@ -24901,17 +24365,13 @@
       {
         "date": "2026-12-24",
         "close": 120.04
+      },
+      {
+        "date": "2026-12-28",
+        "close": 117.08
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-25",
-        "close": 150.19
-      },
-      {
-        "date": "2026-06-26",
-        "close": 158.37
-      },
       {
         "date": "2026-06-29",
         "close": 157.93
@@ -25415,17 +24875,13 @@
       {
         "date": "2026-12-24",
         "close": 156.67
+      },
+      {
+        "date": "2026-12-28",
+        "close": 154.955
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-25",
-        "close": 193.41
-      },
-      {
-        "date": "2026-06-26",
-        "close": 202.73
-      },
       {
         "date": "2026-06-29",
         "close": 206.43
@@ -25929,17 +25385,13 @@
       {
         "date": "2026-12-24",
         "close": 209.3
+      },
+      {
+        "date": "2026-12-28",
+        "close": 208.1618
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-25",
-        "close": 107.27
-      },
-      {
-        "date": "2026-06-26",
-        "close": 112.93
-      },
       {
         "date": "2026-06-29",
         "close": 115.7
@@ -26443,17 +25895,13 @@
       {
         "date": "2026-12-24",
         "close": 208.16
+      },
+      {
+        "date": "2026-12-28",
+        "close": 207.04
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-25",
-        "close": 204.9
-      },
-      {
-        "date": "2026-06-26",
-        "close": 189.39
-      },
       {
         "date": "2026-06-29",
         "close": 188.72
@@ -26957,17 +26405,13 @@
       {
         "date": "2026-12-24",
         "close": 164.86
+      },
+      {
+        "date": "2026-12-28",
+        "close": 162.99
       }
     ],
     "META": [
-      {
-        "date": "2026-06-25",
-        "close": 542.87
-      },
-      {
-        "date": "2026-06-26",
-        "close": 550.25
-      },
       {
         "date": "2026-06-29",
         "close": 562.6
@@ -27471,17 +26915,13 @@
       {
         "date": "2026-12-24",
         "close": 736.89
+      },
+      {
+        "date": "2026-12-28",
+        "close": 730.07
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-25",
-        "close": 343.71
-      },
-      {
-        "date": "2026-06-26",
-        "close": 337.39
-      },
       {
         "date": "2026-06-29",
         "close": 353.65
@@ -27985,17 +27425,13 @@
       {
         "date": "2026-12-24",
         "close": 292.91
+      },
+      {
+        "date": "2026-12-28",
+        "close": 290.35
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-25",
-        "close": 70.9
-      },
-      {
-        "date": "2026-06-26",
-        "close": 73.81
-      },
       {
         "date": "2026-06-29",
         "close": 73.78
@@ -28499,17 +27935,13 @@
       {
         "date": "2026-12-24",
         "close": 65.59
+      },
+      {
+        "date": "2026-12-28",
+        "close": 64.77
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-25",
-        "close": 98.05
-      },
-      {
-        "date": "2026-06-26",
-        "close": 98.79
-      },
       {
         "date": "2026-06-29",
         "close": 98.63
@@ -29013,17 +28445,13 @@
       {
         "date": "2026-12-24",
         "close": 136.27
+      },
+      {
+        "date": "2026-12-28",
+        "close": 135.52
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-25",
-        "close": 181.57
-      },
-      {
-        "date": "2026-06-26",
-        "close": 182.68
-      },
       {
         "date": "2026-06-29",
         "close": 173.97
@@ -29527,17 +28955,13 @@
       {
         "date": "2026-12-24",
         "close": 172.89
+      },
+      {
+        "date": "2026-12-28",
+        "close": 172.08
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-25",
-        "close": 227.01
-      },
-      {
-        "date": "2026-06-26",
-        "close": 232.69
-      },
       {
         "date": "2026-06-29",
         "close": 240.14
@@ -30041,17 +29465,13 @@
       {
         "date": "2026-12-24",
         "close": 274.21
+      },
+      {
+        "date": "2026-12-28",
+        "close": 273.95
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-25",
-        "close": 375.12
-      },
-      {
-        "date": "2026-06-26",
-        "close": 379.71
-      },
       {
         "date": "2026-06-29",
         "close": 411.84
@@ -30555,17 +29975,13 @@
       {
         "date": "2026-12-24",
         "close": 393.52
+      },
+      {
+        "date": "2026-12-28",
+        "close": 383.7042
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-25",
-        "close": 345.0
-      },
-      {
-        "date": "2026-06-26",
-        "close": 348.86
-      },
       {
         "date": "2026-06-29",
         "close": 350.81
@@ -31069,17 +30485,13 @@
       {
         "date": "2026-12-24",
         "close": 332.4
+      },
+      {
+        "date": "2026-12-28",
+        "close": 331.6518
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-25",
-        "close": 264.54
-      },
-      {
-        "date": "2026-06-26",
-        "close": 269.76
-      },
       {
         "date": "2026-06-29",
         "close": 267.18
@@ -31583,17 +30995,13 @@
       {
         "date": "2026-12-24",
         "close": 287.03
+      },
+      {
+        "date": "2026-12-28",
+        "close": 289.26
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-25",
-        "close": 40.9
-      },
-      {
-        "date": "2026-06-26",
-        "close": 40.75
-      },
       {
         "date": "2026-06-29",
         "close": 41.48
@@ -32097,17 +31505,13 @@
       {
         "date": "2026-12-24",
         "close": 33.29
+      },
+      {
+        "date": "2026-12-28",
+        "close": 33.625
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-25",
-        "close": 115.78
-      },
-      {
-        "date": "2026-06-26",
-        "close": 115.69
-      },
       {
         "date": "2026-06-29",
         "close": 114.6
@@ -32611,17 +32015,13 @@
       {
         "date": "2026-12-24",
         "close": 124.71
+      },
+      {
+        "date": "2026-12-28",
+        "close": 124.565
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-25",
-        "close": 942.24
-      },
-      {
-        "date": "2026-06-26",
-        "close": 952.54
-      },
       {
         "date": "2026-06-29",
         "close": 946.68
@@ -33125,17 +32525,13 @@
       {
         "date": "2026-12-24",
         "close": 1051.8101
+      },
+      {
+        "date": "2026-12-28",
+        "close": 1055.455
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-25",
-        "close": 148.5
-      },
-      {
-        "date": "2026-06-26",
-        "close": 149.02
-      },
       {
         "date": "2026-06-29",
         "close": 148.45
@@ -33639,17 +33035,13 @@
       {
         "date": "2026-12-24",
         "close": 176.49
+      },
+      {
+        "date": "2026-12-28",
+        "close": 175.74
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-25",
-        "close": 80.42
-      },
-      {
-        "date": "2026-06-26",
-        "close": 82.63
-      },
       {
         "date": "2026-06-29",
         "close": 82.65
@@ -34153,17 +33545,13 @@
       {
         "date": "2026-12-24",
         "close": 94.07
+      },
+      {
+        "date": "2026-12-28",
+        "close": 95.04
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-25",
-        "close": 335.12
-      },
-      {
-        "date": "2026-06-26",
-        "close": 329.05
-      },
       {
         "date": "2026-06-29",
         "close": 329.39
@@ -34667,17 +34055,13 @@
       {
         "date": "2026-12-24",
         "close": 311.5
+      },
+      {
+        "date": "2026-12-28",
+        "close": 311.25
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-25",
-        "close": 58.19
-      },
-      {
-        "date": "2026-06-26",
-        "close": 57.88
-      },
       {
         "date": "2026-06-29",
         "close": 57.88
@@ -35181,17 +34565,13 @@
       {
         "date": "2026-12-24",
         "close": 47.45
+      },
+      {
+        "date": "2026-12-28",
+        "close": 47.145
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-25",
-        "close": 1065.09
-      },
-      {
-        "date": "2026-06-26",
-        "close": 1019.61
-      },
       {
         "date": "2026-06-29",
         "close": 1020.21
@@ -35695,17 +35075,13 @@
       {
         "date": "2026-12-24",
         "close": 819.19
+      },
+      {
+        "date": "2026-12-28",
+        "close": 816.31
       }
     ],
     "V": [
-      {
-        "date": "2026-06-25",
-        "close": 330.52
-      },
-      {
-        "date": "2026-06-26",
-        "close": 336.23
-      },
       {
         "date": "2026-06-29",
         "close": 341.65
@@ -36209,17 +35585,13 @@
       {
         "date": "2026-12-24",
         "close": 447.41
+      },
+      {
+        "date": "2026-12-28",
+        "close": 447.18
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-25",
-        "close": 488.92
-      },
-      {
-        "date": "2026-06-26",
-        "close": 499.02
-      },
       {
         "date": "2026-06-29",
         "close": 509.64
@@ -36723,17 +36095,13 @@
       {
         "date": "2026-12-24",
         "close": 685.49
+      },
+      {
+        "date": "2026-12-28",
+        "close": 683.61
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-25",
-        "close": 487.81
-      },
-      {
-        "date": "2026-06-26",
-        "close": 498.66
-      },
       {
         "date": "2026-06-29",
         "close": 496.0
@@ -37237,17 +36605,13 @@
       {
         "date": "2026-12-24",
         "close": 587.84
+      },
+      {
+        "date": "2026-12-28",
+        "close": 590.36
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-25",
-        "close": 415.53
-      },
-      {
-        "date": "2026-06-26",
-        "close": 427.89
-      },
       {
         "date": "2026-06-29",
         "close": 419.82
@@ -37751,17 +37115,13 @@
       {
         "date": "2026-12-24",
         "close": 350.35
+      },
+      {
+        "date": "2026-12-28",
+        "close": 353.76
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-25",
-        "close": 244.88
-      },
-      {
-        "date": "2026-06-26",
-        "close": 254.66
-      },
       {
         "date": "2026-06-29",
         "close": 258.51
@@ -38265,17 +37625,13 @@
       {
         "date": "2026-12-24",
         "close": 257.76
+      },
+      {
+        "date": "2026-12-28",
+        "close": 260.2
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-25",
-        "close": 1127.6899
-      },
-      {
-        "date": "2026-06-26",
-        "close": 1208.12
-      },
       {
         "date": "2026-06-29",
         "close": 1229.9301
@@ -38779,17 +38135,13 @@
       {
         "date": "2026-12-24",
         "close": 1349.8101
+      },
+      {
+        "date": "2026-12-28",
+        "close": 1348.9113
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-25",
-        "close": 243.14
-      },
-      {
-        "date": "2026-06-26",
-        "close": 253.35
-      },
       {
         "date": "2026-06-29",
         "close": 254.31
@@ -39293,17 +38645,13 @@
       {
         "date": "2026-12-24",
         "close": 292.62
+      },
+      {
+        "date": "2026-12-28",
+        "close": 293.66
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-25",
-        "close": 125.45
-      },
-      {
-        "date": "2026-06-26",
-        "close": 128.66
-      },
       {
         "date": "2026-06-29",
         "close": 129.38
@@ -39807,17 +39155,13 @@
       {
         "date": "2026-12-24",
         "close": 138.86
+      },
+      {
+        "date": "2026-12-28",
+        "close": 138.23
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-25",
-        "close": 23.67
-      },
-      {
-        "date": "2026-06-26",
-        "close": 24.29
-      },
       {
         "date": "2026-06-29",
         "close": 24.37
@@ -40321,17 +39665,13 @@
       {
         "date": "2026-12-24",
         "close": 26.71
+      },
+      {
+        "date": "2026-12-28",
+        "close": 26.745
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-25",
-        "close": 137.55
-      },
-      {
-        "date": "2026-06-26",
-        "close": 136.54
-      },
       {
         "date": "2026-06-29",
         "close": 136.06
@@ -40835,17 +40175,13 @@
       {
         "date": "2026-12-24",
         "close": 160.16
+      },
+      {
+        "date": "2026-12-28",
+        "close": 161.06
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-25",
-        "close": 172.24
-      },
-      {
-        "date": "2026-06-26",
-        "close": 171.06
-      },
       {
         "date": "2026-06-29",
         "close": 168.47
@@ -41349,17 +40685,13 @@
       {
         "date": "2026-12-24",
         "close": 209.73
+      },
+      {
+        "date": "2026-12-28",
+        "close": 212.54
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-25",
-        "close": 106.41
-      },
-      {
-        "date": "2026-06-26",
-        "close": 105.96
-      },
       {
         "date": "2026-06-29",
         "close": 104.2
@@ -41863,17 +41195,13 @@
       {
         "date": "2026-12-24",
         "close": 136.24
+      },
+      {
+        "date": "2026-12-28",
+        "close": 137.13
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-25",
-        "close": 47.42
-      },
-      {
-        "date": "2026-06-26",
-        "close": 47.0
-      },
       {
         "date": "2026-06-29",
         "close": 46.38
@@ -42377,17 +41705,13 @@
       {
         "date": "2026-12-24",
         "close": 47.03
+      },
+      {
+        "date": "2026-12-28",
+        "close": 47.175
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-25",
-        "close": 1057.01
-      },
-      {
-        "date": "2026-06-26",
-        "close": 997.47
-      },
       {
         "date": "2026-06-29",
         "close": 1033.1899
@@ -42891,17 +42215,13 @@
       {
         "date": "2026-12-24",
         "close": 588.78
+      },
+      {
+        "date": "2026-12-28",
+        "close": 586.48
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-25",
-        "close": 371.36
-      },
-      {
-        "date": "2026-06-26",
-        "close": 369.0
-      },
       {
         "date": "2026-06-29",
         "close": 373.71
@@ -43405,17 +42725,13 @@
       {
         "date": "2026-12-24",
         "close": 360.12
+      },
+      {
+        "date": "2026-12-28",
+        "close": 359.88
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-25",
-        "close": 242.517
-      },
-      {
-        "date": "2026-06-26",
-        "close": 243.5343
-      },
       {
         "date": "2026-06-29",
         "close": 227.8
@@ -43919,17 +43235,13 @@
       {
         "date": "2026-12-24",
         "close": 234.48
+      },
+      {
+        "date": "2026-12-28",
+        "close": 235.5178
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-25",
-        "close": 218.12
-      },
-      {
-        "date": "2026-06-26",
-        "close": 217.25
-      },
       {
         "date": "2026-06-29",
         "close": 214.69
@@ -44433,17 +43745,13 @@
       {
         "date": "2026-12-24",
         "close": 162.22
+      },
+      {
+        "date": "2026-12-28",
+        "close": 161.29
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-25",
-        "close": 87.7
-      },
-      {
-        "date": "2026-06-26",
-        "close": 88.56
-      },
       {
         "date": "2026-06-29",
         "close": 88.66
@@ -44947,17 +44255,13 @@
       {
         "date": "2026-12-24",
         "close": 83.95
+      },
+      {
+        "date": "2026-12-28",
+        "close": 84.15
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-25",
-        "close": 127.11
-      },
-      {
-        "date": "2026-06-26",
-        "close": 128.4
-      },
       {
         "date": "2026-06-29",
         "close": 128.33
@@ -45461,17 +44765,13 @@
       {
         "date": "2026-12-24",
         "close": 129.14
+      },
+      {
+        "date": "2026-12-28",
+        "close": 129.37
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-25",
-        "close": 522.28
-      },
-      {
-        "date": "2026-06-26",
-        "close": 519.62
-      },
       {
         "date": "2026-06-29",
         "close": 511.06
@@ -45975,17 +45275,13 @@
       {
         "date": "2026-12-24",
         "close": 508.25
+      },
+      {
+        "date": "2026-12-28",
+        "close": 510.72
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-25",
-        "close": 62.8
-      },
-      {
-        "date": "2026-06-26",
-        "close": 62.45
-      },
       {
         "date": "2026-06-29",
         "close": 61.62
@@ -46489,17 +45785,13 @@
       {
         "date": "2026-12-24",
         "close": 51.18
+      },
+      {
+        "date": "2026-12-28",
+        "close": 51.2173
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-25",
-        "close": 168.72
-      },
-      {
-        "date": "2026-06-26",
-        "close": 175.59
-      },
       {
         "date": "2026-06-29",
         "close": 168.67
@@ -47003,17 +46295,13 @@
       {
         "date": "2026-12-24",
         "close": 204.29
+      },
+      {
+        "date": "2026-12-28",
+        "close": 204.91
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-25",
-        "close": 140.53
-      },
-      {
-        "date": "2026-06-26",
-        "close": 139.97
-      },
       {
         "date": "2026-06-29",
         "close": 138.89
@@ -47517,6 +46805,10 @@
       {
         "date": "2026-12-24",
         "close": 133.04
+      },
+      {
+        "date": "2026-12-28",
+        "close": 133.345
       }
     ]
   }
