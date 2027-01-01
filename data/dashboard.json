@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:35:31.689923+00:00",
+  "updated_at": "2027-01-01T16:48:30.588285+00:00",
   "tickers": [
     "AAPL",
     "MSFT",
@@ -1672,54 +1672,6 @@
         }
       ],
       "plan_10b5_1": true
-    },
-    {
-      "id": "0001199039-26-000016-0",
-      "ticker": "NVDA",
-      "insider": "STEVENS MARK A",
-      "role": "Director",
-      "side": "sell",
-      "shares": 1356000.0,
-      "price_per_share": 219.7219,
-      "value": 297942896.4,
-      "transaction_date": "2026-09-18",
-      "filed_at": "2026-09-22",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000016/wk-form4_1790110579.xml",
-      "footnotes": [
-        {
-          "id": "F1",
-          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $219.40 to $220.35. The Reporting Person will provide upon request, to the Securities and Exchange Commission (the \"SEC\"), the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
-        },
-        {
-          "id": "F2",
-          "text": "Held by the Third Millennium Trust, of which the Reporting Person and his wife are co-trustees."
-        }
-      ],
-      "plan_10b5_1": false
-    },
-    {
-      "id": "0001199039-26-000016-1",
-      "ticker": "NVDA",
-      "insider": "STEVENS MARK A",
-      "role": "Director",
-      "side": "sell",
-      "shares": 10000.0,
-      "price_per_share": 220.4199,
-      "value": 2204199.0,
-      "transaction_date": "2026-09-18",
-      "filed_at": "2026-09-22",
-      "filing_url": "https://www.sec.gov/Archives/edgar/data/1045810/000119903926000016/wk-form4_1790110579.xml",
-      "footnotes": [
-        {
-          "id": "F3",
-          "text": "Represents weighted average sales price. The shares were sold at prices ranging from $220.41 to $220.48. The Reporting Person will provide upon request, to the SEC, the Issuer or security holder of the Issuer, full information regarding the number of shares sold at each separate price."
-        },
-        {
-          "id": "F2",
-          "text": "Held by the Third Millennium Trust, of which the Reporting Person and his wife are co-trustees."
-        }
-      ],
-      "plan_10b5_1": false
     },
     {
       "id": "0000002488-26-000231-0",
@@ -11898,6 +11850,21 @@
       "plan_10b5_1": true
     },
     {
+      "id": "0001193125-26-516472-0",
+      "ticker": "GOOGL",
+      "insider": "ARNOLD FRANCES",
+      "role": "Other",
+      "side": "sell",
+      "shares": 82.0,
+      "price_per_share": 277.24,
+      "value": 22733.68,
+      "transaction_date": "2026-12-31",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/ownership.xml",
+      "footnotes": [],
+      "plan_10b5_1": null
+    },
+    {
       "id": "0001193125-26-485640-0",
       "ticker": "GOOGL",
       "insider": "ARNOLD FRANCES",
@@ -13874,6 +13841,30 @@
       "plan_10b5_1": null
     },
     {
+      "id": "0002058309-26-000025-0",
+      "ticker": "WMT",
+      "insider": "Dallaire Seth",
+      "role": "Executive Vice President, Officer",
+      "side": "sell",
+      "shares": 1150.0,
+      "price_per_share": 124.0,
+      "value": 142600.0,
+      "transaction_date": "2026-12-29",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/104169/000205830926000025/wk-form4_1798770671.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This sale was executed pursuant to a Rule 10b5-1 plan that was entered into by the Reporting Person during an open window on September 29, 2026 and disclosed by the Issuer on Form 10-Q on November 30, 2026."
+        },
+        {
+          "id": "F2",
+          "text": "The balances reported herein have been updated to reflect adjustments to the Reporting Person's holdings and transfers between accounts."
+        }
+      ],
+      "plan_10b5_1": true
+    },
+    {
       "id": "0001992808-26-000032-0",
       "ticker": "WMT",
       "insider": "Nicholas Christopher James",
@@ -14924,6 +14915,133 @@
         {
           "id": "F2",
           "text": "The price is the weighted average sale price of the aggregate number of shares that were sold by the reporting person. These shares were sold in multiple transactions at prices ranging from $95.00 to $95.07. The reporting person undertakes to provide to the issuer, any security holder of the issuer or the staff of the Securities and Exchange Commission, upon request, full information regarding the number of shares sold at each separate price."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000630-0",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "buy",
+      "shares": 2.0,
+      "price_per_share": 6.42,
+      "value": 12.84,
+      "transaction_date": "2026-12-29",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000630/primary_doc.xml",
+      "footnotes": [],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000629-0",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "buy",
+      "shares": 3519.0,
+      "price_per_share": 8.84,
+      "value": 31107.96,
+      "transaction_date": "2026-12-30",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000629-1",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "buy",
+      "shares": 1.0,
+      "price_per_share": 8.84,
+      "value": 8.84,
+      "transaction_date": "2026-12-30",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000629-2",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "buy",
+      "shares": 1480.0,
+      "price_per_share": 8.84,
+      "value": 13083.2,
+      "transaction_date": "2026-12-30",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer."
+        }
+      ],
+      "plan_10b5_1": false
+    },
+    {
+      "id": "0000070858-26-000629-3",
+      "ticker": "BAC",
+      "insider": "BANK OF AMERICA CORP /DE/; MERRILL LYNCH, PIERCE, FENNER & SMITH INC.",
+      "role": "10% owner",
+      "side": "sell",
+      "shares": 5000.0,
+      "price_per_share": 8.91,
+      "value": 44550.0,
+      "transaction_date": "2026-12-29",
+      "filed_at": "2026-12-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/70858/000007085826000629/primary_doc.xml",
+      "footnotes": [
+        {
+          "id": "F1",
+          "text": "This statement is jointly filed by Bank of America Corporation and Merrill Lynch, Pierce, Fenner & Smith Incorporated (\"Merrill Lynch\") (collectively, the \"Reporting Persons\"). Bank of America Corporation holds an indirect interest in the securities listed in this Report by virtue of its 100% ownership of its subsidiary Merrill Lynch. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its pecuniary interest therein, if any, and this report shall not be deemed an admission that any such Reporting Person is the beneficial owner of, or has any pecuniary interest in, such securities for purposes of Securities Exchange Act of 1934 (the \"Exchange Act\"), or for any other purpose."
+        },
+        {
+          "id": "F2",
+          "text": "Each Reporting Person declares that neither the filing of this statement nor anything herein shall be construed as an admission that such person is, for the purposes of Section13(d) of the Exchange Act or any other purpose, (i) acting (or has agreed or is agreeing to act together with any other person) as a partnership, limited partnership, syndicate or other group for the purpose of acquiring, holding or disposing of securities of the Issuer or otherwise with respect to the Issuer or any securities of the Issuer or (ii) a member of any group with respect to the Issuer or any securities of the Issuer."
+        },
+        {
+          "id": "F3",
+          "text": "Without conceding its status as a greater than 10% beneficial owner or that the reported transactions are subject to disclosure under Section 16(a) of the Exchange Act or short-swing profit recovery under Section 16(b) of the Exchange Act, the amount of profit potentially recoverable by the Issuer from the reported transactions in the event that the Reporting Persons were greater than 10% beneficial owners and the transactions were subject to Section 16(b) has been or will be remitted to the Issuer."
         }
       ],
       "plan_10b5_1": false
@@ -20570,10 +20688,6 @@
   "prices": {
     "AAPL": [
       {
-        "date": "2026-06-30",
-        "close": 289.36
-      },
-      {
         "date": "2026-07-01",
         "close": 294.38
       },
@@ -21083,14 +21197,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 336.35
+        "close": 337.33
       }
     ],
     "MSFT": [
-      {
-        "date": "2026-06-30",
-        "close": 373.02
-      },
       {
         "date": "2026-07-01",
         "close": 384.28
@@ -21601,14 +21711,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 455.46
+        "close": 457.31
       }
     ],
     "NVDA": [
-      {
-        "date": "2026-06-30",
-        "close": 200.09
-      },
       {
         "date": "2026-07-01",
         "close": 197.58
@@ -22119,14 +22225,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 134.8899
+        "close": 134.85
       }
     ],
     "AMD": [
-      {
-        "date": "2026-06-30",
-        "close": 580.91
-      },
       {
         "date": "2026-07-01",
         "close": 540.88
@@ -22637,14 +22739,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 462.4399
+        "close": 466.37
       }
     ],
     "INTC": [
-      {
-        "date": "2026-06-30",
-        "close": 139.63
-      },
       {
         "date": "2026-07-01",
         "close": 127.02
@@ -23155,14 +23253,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 55.535
+        "close": 55.52
       }
     ],
     "AVGO": [
-      {
-        "date": "2026-06-30",
-        "close": 377.75
-      },
       {
         "date": "2026-07-01",
         "close": 369.34
@@ -23673,14 +23767,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 386.46
+        "close": 386.85
       }
     ],
     "ORCL": [
-      {
-        "date": "2026-06-30",
-        "close": 146.55
-      },
       {
         "date": "2026-07-01",
         "close": 142.5
@@ -24191,14 +24281,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 110.5
+        "close": 111.04
       }
     ],
     "CRM": [
-      {
-        "date": "2026-06-30",
-        "close": 156.66
-      },
       {
         "date": "2026-07-01",
         "close": 163.23
@@ -24709,14 +24795,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 150.48
+        "close": 152.53
       }
     ],
     "ADBE": [
-      {
-        "date": "2026-06-30",
-        "close": 205.02
-      },
       {
         "date": "2026-07-01",
         "close": 210.98
@@ -25227,14 +25309,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 200.0
+        "close": 202.2
       }
     ],
     "PLTR": [
-      {
-        "date": "2026-06-30",
-        "close": 116.67
-      },
       {
         "date": "2026-07-01",
         "close": 125.73
@@ -25745,14 +25823,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 208.94
+        "close": 210.54
       }
     ],
     "QCOM": [
-      {
-        "date": "2026-06-30",
-        "close": 184.79
-      },
       {
         "date": "2026-07-01",
         "close": 181.92
@@ -26263,14 +26337,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 158.235
+        "close": 158.28
       }
     ],
     "META": [
-      {
-        "date": "2026-06-30",
-        "close": 563.29
-      },
       {
         "date": "2026-07-01",
         "close": 612.91
@@ -26781,14 +26851,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 695.585
+        "close": 703.13
       }
     ],
     "GOOGL": [
-      {
-        "date": "2026-06-30",
-        "close": 357.37
-      },
       {
         "date": "2026-07-01",
         "close": 361.21
@@ -27299,14 +27365,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 278.875
+        "close": 281.25
       }
     ],
     "NFLX": [
-      {
-        "date": "2026-06-30",
-        "close": 71.4
-      },
       {
         "date": "2026-07-01",
         "close": 74.19
@@ -27817,14 +27879,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 61.77
+        "close": 62.34
       }
     ],
     "DIS": [
-      {
-        "date": "2026-06-30",
-        "close": 96.25
-      },
       {
         "date": "2026-07-01",
         "close": 95.71
@@ -28335,14 +28393,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 132.65
+        "close": 133.12
       }
     ],
     "TMUS": [
-      {
-        "date": "2026-06-30",
-        "close": 167.73
-      },
       {
         "date": "2026-07-01",
         "close": 173.06
@@ -28853,14 +28907,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 168.0
+        "close": 168.82
       }
     ],
     "AMZN": [
-      {
-        "date": "2026-06-30",
-        "close": 238.34
-      },
       {
         "date": "2026-07-01",
         "close": 241.7
@@ -29371,14 +29421,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 268.1849
+        "close": 270.02
       }
     ],
     "TSLA": [
-      {
-        "date": "2026-06-30",
-        "close": 420.6
-      },
       {
         "date": "2026-07-01",
         "close": 425.3
@@ -29889,14 +29935,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 384.0112
+        "close": 389.99
       }
     ],
     "HD": [
-      {
-        "date": "2026-06-30",
-        "close": 352.68
-      },
       {
         "date": "2026-07-01",
         "close": 350.84
@@ -30407,14 +30449,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 318.4
+        "close": 319.86
       }
     ],
     "MCD": [
-      {
-        "date": "2026-06-30",
-        "close": 270.31
-      },
       {
         "date": "2026-07-01",
         "close": 269.43
@@ -30925,14 +30963,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 286.735
+        "close": 288.55
       }
     ],
     "NKE": [
-      {
-        "date": "2026-06-30",
-        "close": 41.05
-      },
       {
         "date": "2026-07-01",
         "close": 43.06
@@ -31443,14 +31477,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 32.13
+        "close": 32.44
       }
     ],
     "WMT": [
-      {
-        "date": "2026-06-30",
-        "close": 113.26
-      },
       {
         "date": "2026-07-01",
         "close": 108.82
@@ -31961,14 +31991,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 122.92
+        "close": 123.21
       }
     ],
     "COST": [
-      {
-        "date": "2026-06-30",
-        "close": 935.47
-      },
       {
         "date": "2026-07-01",
         "close": 924.67
@@ -32479,14 +32505,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 1046.8101
+        "close": 1051.37
       }
     ],
     "PG": [
-      {
-        "date": "2026-06-30",
-        "close": 146.64
-      },
       {
         "date": "2026-07-01",
         "close": 147.43
@@ -32997,14 +33019,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 172.33
+        "close": 172.63
       }
     ],
     "KO": [
-      {
-        "date": "2026-06-30",
-        "close": 81.27
-      },
       {
         "date": "2026-07-01",
         "close": 81.29
@@ -33515,14 +33533,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 93.36
+        "close": 93.24
       }
     ],
     "JPM": [
-      {
-        "date": "2026-06-30",
-        "close": 327.33
-      },
       {
         "date": "2026-07-01",
         "close": 334.07
@@ -34033,14 +34047,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 305.4
+        "close": 305.29
       }
     ],
     "BAC": [
-      {
-        "date": "2026-06-30",
-        "close": 56.98
-      },
       {
         "date": "2026-07-01",
         "close": 58.36
@@ -34551,14 +34561,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 46.425
+        "close": 46.49
       }
     ],
     "GS": [
-      {
-        "date": "2026-06-30",
-        "close": 1011.37
-      },
       {
         "date": "2026-07-01",
         "close": 1019.61
@@ -35069,14 +35075,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 797.53
+        "close": 797.02
       }
     ],
     "V": [
-      {
-        "date": "2026-06-30",
-        "close": 343.09
-      },
       {
         "date": "2026-07-01",
         "close": 351.08
@@ -35587,14 +35589,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 434.52
+        "close": 434.24
       }
     ],
     "MA": [
-      {
-        "date": "2026-06-30",
-        "close": 513.6
-      },
       {
         "date": "2026-07-01",
         "close": 522.44
@@ -36105,14 +36103,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 664.74
+        "close": 663.6
       }
     ],
     "BRK-B": [
-      {
-        "date": "2026-06-30",
-        "close": 500.39
-      },
       {
         "date": "2026-07-01",
         "close": 499.74
@@ -36623,14 +36617,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 585.8
+        "close": 587.01
       }
     ],
     "UNH": [
-      {
-        "date": "2026-06-30",
-        "close": 415.63
-      },
       {
         "date": "2026-07-01",
         "close": 426.54
@@ -37141,14 +37131,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 349.015
+        "close": 350.1
       }
     ],
     "JNJ": [
-      {
-        "date": "2026-06-30",
-        "close": 253.97
-      },
       {
         "date": "2026-07-01",
         "close": 253.98
@@ -37659,14 +37645,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 256.41
+        "close": 257.09
       }
     ],
     "LLY": [
-      {
-        "date": "2026-06-30",
-        "close": 1199.4301
-      },
       {
         "date": "2026-07-01",
         "close": 1191.74
@@ -38177,14 +38159,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 1324.65
+        "close": 1326.73
       }
     ],
     "ABBV": [
-      {
-        "date": "2026-06-30",
-        "close": 251.64
-      },
       {
         "date": "2026-07-01",
         "close": 251.06
@@ -38695,14 +38673,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 290.72
+        "close": 290.78
       }
     ],
     "MRK": [
-      {
-        "date": "2026-06-30",
-        "close": 128.5
-      },
       {
         "date": "2026-07-01",
         "close": 125.37
@@ -39213,14 +39187,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 136.535
+        "close": 137.39
       }
     ],
     "PFE": [
-      {
-        "date": "2026-06-30",
-        "close": 24.08
-      },
       {
         "date": "2026-07-01",
         "close": 23.88
@@ -39731,14 +39701,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 26.32
+        "close": 26.41
       }
     ],
     "XOM": [
-      {
-        "date": "2026-06-30",
-        "close": 136.72
-      },
       {
         "date": "2026-07-01",
         "close": 136.28
@@ -40249,14 +40215,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 162.3
+        "close": 163.73
       }
     ],
     "CVX": [
-      {
-        "date": "2026-06-30",
-        "close": 165.76
-      },
       {
         "date": "2026-07-01",
         "close": 165.69
@@ -40767,14 +40729,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 214.084
+        "close": 215.87
       }
     ],
     "COP": [
-      {
-        "date": "2026-06-30",
-        "close": 103.96
-      },
       {
         "date": "2026-07-01",
         "close": 103.22
@@ -41285,14 +41243,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 138.63
+        "close": 139.42
       }
     ],
     "SLB": [
-      {
-        "date": "2026-06-30",
-        "close": 46.49
-      },
       {
         "date": "2026-07-01",
         "close": 45.09
@@ -41803,14 +41757,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 46.625
+        "close": 46.65
       }
     ],
     "CAT": [
-      {
-        "date": "2026-06-30",
-        "close": 1064.9
-      },
       {
         "date": "2026-07-01",
         "close": 991.41
@@ -42321,14 +42271,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 568.1275
+        "close": 567.74
       }
     ],
     "GE": [
-      {
-        "date": "2026-06-30",
-        "close": 373.73
-      },
       {
         "date": "2026-07-01",
         "close": 374.94
@@ -42839,14 +42785,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 340.49
+        "close": 340.96
       }
     ],
     "HON": [
-      {
-        "date": "2026-06-30",
-        "close": 223.9
-      },
       {
         "date": "2026-07-01",
         "close": 221.75
@@ -43357,14 +43299,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 228.06
+        "close": 227.27
       }
     ],
     "BA": [
-      {
-        "date": "2026-06-30",
-        "close": 216.47
-      },
       {
         "date": "2026-07-01",
         "close": 218.58
@@ -43875,14 +43813,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 158.6
+        "close": 158.98
       }
     ],
     "NEE": [
-      {
-        "date": "2026-06-30",
-        "close": 87.77
-      },
       {
         "date": "2026-07-01",
         "close": 86.37
@@ -44393,14 +44327,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 82.215
+        "close": 82.25
       }
     ],
     "DUK": [
-      {
-        "date": "2026-06-30",
-        "close": 126.58
-      },
       {
         "date": "2026-07-01",
         "close": 125.77
@@ -44911,14 +44841,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 127.14
+        "close": 127.08
       }
     ],
     "LIN": [
-      {
-        "date": "2026-06-30",
-        "close": 518.94
-      },
       {
         "date": "2026-07-01",
         "close": 533.55
@@ -45429,14 +45355,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 501.33
+        "close": 499.12
       }
     ],
     "FCX": [
-      {
-        "date": "2026-06-30",
-        "close": 62.89
-      },
       {
         "date": "2026-07-01",
         "close": 60.53
@@ -45947,14 +45869,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 56.525
+        "close": 56.3
       }
     ],
     "AMT": [
-      {
-        "date": "2026-06-30",
-        "close": 163.57
-      },
       {
         "date": "2026-07-01",
         "close": 166.08
@@ -46465,14 +46383,10 @@
       },
       {
         "date": "2026-12-31",
-        "close": 195.79
+        "close": 195.84
       }
     ],
     "PLD": [
-      {
-        "date": "2026-06-30",
-        "close": 135.47
-      },
       {
         "date": "2026-07-01",
         "close": 136.8
@@ -46983,7 +46897,7 @@
       },
       {
         "date": "2026-12-31",
-        "close": 128.47
+        "close": 127.84
       }
     ]
   }
